@@ -1,3 +1,0 @@
-# The projects, then one project's issues.
-wait = 0
-openSlug = "web"

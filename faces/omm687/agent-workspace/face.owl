@@ -6,437 +6,20 @@ face "agent-workspace" {
   // keeps it alive in the background, and Stop ends it. Sans carries the
   // structure, mono only the data.
 
-    meta { owl: 29; description: "An opencode workspace: service, sessions, plugins, agents, skills, models, usage and config files, with service start and stop, plugin and skill management, and a session one tap away."; version: "1.4.9"; license: "MIT"; category: "dev" }
+    meta { owl: 29; description: "An opencode workspace: service, sessions, plugins, agents, skills, models, usage and config files, with service start and stop, plugin and skill management, and a session one tap away."; version: "1.4.5"; license: "MIT"; category: "dev" }
 
 
   requires { pacman: ["opencode", "python", "findutils"] }
-
-  strings {
-    en {
-      overview: "Overview"
-      sessions: "Sessions"
-      projects: "Projects"
-      agents: "Agents"
-      plugins: "Plugins"
-      skills: "Skills"
-      models: "Models"
-      files: "Files"
-      tabOverviewNote: "The live setup, one tap from the editor."
-      tabSessionsNote: "Resume, search, or delete a saved session."
-      tabAgentsNote: "Built-in agents and what they can do."
-      tabPluginsNote: "What opencode loads at startup."
-      tabSkillsNote: "The capabilities opencode can reach for."
-      tabModelsNote: "The models this install can use, and its default."
-      tabProjectsNote: "Your project folders, one tap from a new session."
-      tabFilesNote: "The config behind all of it."
-      resume: "Resume"
-      start: "Start"
-      resumeSession: "Resume session"
-      startSession: "Start session"
-      stop: "Stop"
-      untitledSession: "Untitled session"
-      working: "working"
-      edit: "Edit"
-      internal: "internal"
-      agentRules: (id, perms) => "${id} · ${perms} rules"
-      ago: (t, now) => fmtAgo(t, now)
-      copyId: "Copy id"
-      offLower: "off"
-      onLower: "on"
-      manage: "Manage"
-      deactivate: "Deactivate"
-      activate: "Activate"
-      editConfig: "Edit config"
-      removePackage: "Remove package"
-      removePluginQ: id => "Remove ${id}?"
-      removePluginBody: "It leaves opencode.json; the installed package files stay. You can add it back with Add plugin."
-      cancel: "Cancel"
-      remove: "Remove"
-      open: "Open"
-      openSkill: "Open skill"
-      copyPath: "Copy path"
-      deleteSkill: "Delete skill"
-      deleteSkillQ: name => "Delete ${name}?"
-      deleteSkillBody: "Its folder moves to skills/.trash, so it can be recovered from the file manager. It leaves opencode's skill list right away."
-      delete: "Delete"
-      copy: "Copy"
-      defaultBadge: "Default"
-      localVersion: "local"
-      use: "Use"
-      restart: "Restart"
-      stopServiceQ: "Stop the service?"
-      restartServiceQ: "Restart the service?"
-      stopServiceBody: "This stops opencode's shared background service and the session opened from this workspace, so nothing starts the service again. Start it here when you need it."
-      restartServiceBody: "This restarts opencode's shared background service, not your TUI. A turn in progress may pause; configuration is reloaded on the way back."
-      startingService: "Starting the service…"
-      stoppingService: "Stopping the service…"
-      restartingService: "Restarting the service…"
-      autoModel: "auto · opencode picks a model"
-      autoShort: "auto"
-      serviceRunning: "Service running"
-      serviceStopped: "Service stopped"
-      tapStartToLaunch: "tap Start to launch"
-      dismiss: "Dismiss"
-      version: "Version"
-      theme: "Theme"
-      updates: "Updates"
-      autoupdate: "autoupdate"
-      active: "active"
-      defaultModel: "DEFAULT MODEL"
-      change: "Change"
-      usage: "Usage"
-      usageRange: (days, refreshed) => "last ${days} days · updated ${refreshed}"
-      prompts: "Prompts"
-      tokens: "Tokens"
-      cachedNote: pct => "${pct}% cached"
-      tools: "Tools"
-      failedNote: n => "${n} failed"
-      stepsPerDay: "steps per day"
-      stepsStreak: (streak, active) => "steps per day · ${streak}-day streak · ${active} active"
-      stepsActiveDays: active => "steps per day · ${active} active days"
-      recentSessions: "Recent sessions"
-      allSessions: "All sessions"
-      noSessionsYet: "No sessions yet — start one from the button above."
-      copyFolder: "Copy folder"
-      openFolder: "Open folder"
-      sessionInTerminal: "This session is open in the terminal."
-      deleteSession: "Delete session"
-      deleteSessionQ: "Delete this session?"
-      deleteSessionBody: "Its child sessions go too, and this can't be undone. The rest of the history stays."
-      searchSessions: "Search sessions"
-      clear: "Clear"
-      workingShowAll: (count, label) => "Working ${count} · show all ${label}"
-      allWorking: (label, count) => "All ${label} · ${count} working"
-      allCount: label => "All ${label}"
-      nothingRunning: "Nothing running now"
-      noSessionsYetShort: "No sessions yet"
-      noSessionsMatch: "No sessions match"
-      nothingRunningHint: "Tap All to see the saved history."
-      startSessionHint: "Start one from the button above; it will show up here."
-      clearSearchHistory: "Clear the search to see the whole history again."
-      chooseProject: "Choose a project folder"
-      fromRecentSessions: "FROM RECENT SESSIONS"
-      add: "Add"
-      parentFolder: "Parent folder"
-      noSubfolders: "No subfolders here"
-      alreadyAdded: "Already added"
-      useFolder: "Use this folder"
-      noProjects: "No projects yet"
-      addFolderHint: "Add a folder, then Open starts a session there."
-      addFolder: "Add folder"
-      projectsSaved: n => "${n} project${n == 1 ? "" : "s"} saved on this phone"
-      on: "On"
-      offState: "Off"
-      customizeFace: "Customize face"
-      customizeSubtitle: "Overview sections and appearance. Saved on this phone."
-      overviewSections: "OVERVIEW SECTIONS"
-      configFiles: "Config files"
-      serviceLabel: "Service"
-      actionsSettings: "Actions & settings"
-      tabCounts: "Tab counts"
-      statusBar: "Status bar"
-      appearance: "APPEARANCE"
-      frostedGlass: "Frosted glass"
-      terminalTextSize: "Terminal text size"
-      startTab: "Start tab"
-      copySummary: "Copy summary"
-      summary: (v, s, m, p, k, j) => "opencode ${v} · ${s} · model ${m} · ${p} plugins · ${k} skills · ${j} projects"
-      done: "Done"
-      allFiles: "All files"
-      noConfigFilesFound: "No config files found."
-      actions: "Actions"
-      editOpencodeJson: "Edit opencode.json"
-      mainConfig: "main config"
-      editAgentsMd: "Edit AGENTS.md"
-      globalInstructions: "global instructions"
-      openConfigFolder: "Open config folder"
-      reloadConfig: "Reload configuration"
-      settings: "Settings"
-      contextPruning: "Context pruning"
-      notifier: "Notifier"
-      soundLabel: "Sound"
-      phoneLabel: "Phone"
-      workingNow: n => "${n} session${n == 1 ? "" : "s"} working now"
-      viewSessions: "  ·  view sessions"
-      sessionBackground: "Session running in background"
-      setupFirst: "Set up opencode first"
-      setupBody: "This face shows a local opencode setup, and the opencode CLI isn't installed or isn't on PATH yet."
-      setupCommand: "pacman -S opencode"
-      setupHint: "Then pull to refresh, or reopen the face."
-      readingConfig: "Reading the opencode config"
-      notAnswering: "opencode is not answering · open a session to see why"
-      showLess: "Show less"
-      agentsHint: "Tap an agent to read it in full · Copy id gives the id for --agent."
-      primary: "Primary"
-      subagents: "Subagents"
-      internalTitle: "Internal"
-      hiddenFromPicker: "hidden from the picker"
-      noAgents: "No agents reported"
-      noAgentsHint: "Check that opencode is installed and its config loads."
-      pluginsCount: (on, off) => "${on} active · ${off} off"
-      addPlugin: "Add plugin"
-      addPackagePlugin: "Add a package plugin"
-      addPluginBody: "An npm package, as opencode plugin add takes it. opencode installs it and writes it to opencode.json."
-      activePlugins: "Active plugins"
-      noActivePlugins: "No active plugins"
-      noActivePluginsHint: "Add one with the package name above, or activate a deactivated one below."
-      deactivated: "Deactivated"
-      searchSkills: "Search skills"
-      skillsFound: (f, total) => "${f} of ${total} skills"
-      newSkill: "New skill"
-      newSkillBody: "Creates a SKILL.md with the description opencode matches on, then opens it in the editor."
-      skillNamePlaceholder: "skill-name"
-      skillDescPlaceholder: "when should opencode use it?"
-      createSkill: "Create skill"
-      noSkills: "No skills installed"
-      noSkillsMatch: q => "No skills match \"${q}\""
-      noSkillsHint: "Use New skill to make one, or add a skill folder under ~/.config/opencode/skills."
-      noSkillsMatchHint: "Try a shorter word, or clear the search."
-      searchModels: "Search models"
-      modelsFound: (f, total) => "${f} of ${total} models · tap a name to copy it, Use to make it the default"
-      noModels: "No models reported"
-      noModelsMatch: "No models match"
-      noModelsHint: "Check the provider in opencode.json, then reload."
-      noModelsMatchHint: "Clear the search to see all models again."
-      searchConfigFiles: "Search config files"
-      configuration: "Configuration"
-      noConfigFilesMatch: "No config files match."
-      backups: "Backups"
-      restoreBackup: "Restore the last managed backup"
-      restore: "Restore"
-      restoreQ: "Restore opencode.json?"
-      restoreBody: "It replaces the current config with the backup taken before the last managed change. The current file is saved as opencode.json.before-restore. Deactivated plugins and deleted skills are not undone."
-      serviceManaged: "service.json and the notifier state are managed by opencode."
-      workspace: "Workspace"
-      opencodeConfig: "OPENCODE CONFIG"
-      noService: "no service"
-      versionUpdated: (v, refreshed) => "v${v == "" ? "—" : v} · updated ${refreshed}"
-      customize: "Customize"
-      continueLast: "Continue last"
-      lastShort: "Last"
-      newSession: "New session"
-      refresh: "Refresh"
-      newShort: "New"
-      serviceStatus: (up, v) => "${up ? "service up" : "service down"} · v${v == "" ? "—" : v}"
-    }
-    ru {
-      overview: "Обзор"
-      sessions: "Сессии"
-      projects: "Проекты"
-      agents: "Агенты"
-      plugins: "Плагины"
-      skills: "Навыки"
-      models: "Модели"
-      files: "Файлы"
-      tabOverviewNote: "Живая конфигурация в одном касании от редактора."
-      tabSessionsNote: "Возобновляйте, ищите и удаляйте сохранённые сессии."
-      tabAgentsNote: "Встроенные агенты и их возможности."
-      tabPluginsNote: "Что opencode загружает при запуске."
-      tabSkillsNote: "Возможности, к которым может обратиться opencode."
-      tabModelsNote: "Модели, доступные этой установке, и модель по умолчанию."
-      tabProjectsNote: "Папки проектов — один тап от новой сессии."
-      tabFilesNote: "Конфигурация, стоящая за всем этим."
-      resume: "Продолжить"
-      start: "Запустить"
-      resumeSession: "Продолжить сессию"
-      startSession: "Начать сессию"
-      stop: "Остановить"
-      untitledSession: "Без названия"
-      working: "работает"
-      edit: "Изменить"
-      internal: "внутренний"
-      agentRules: (id, perms) => "${id} · правил: ${perms}"
-      ago: (t, now) => (now - t) < 60 ? "сейчас" : (now - t) < 3600 ? "${floor((now - t) / 60)} мин" : (now - t) < 86400 ? "${floor((now - t) / 3600)} ч" : (now - t) < 604800 ? "${floor((now - t) / 86400)} дн" : (now - t) < 31536000 ? "${floor((now - t) / 604800)} нед" : "${floor((now - t) / 31536000)} г"
-      copyId: "Копировать id"
-      offLower: "выкл"
-      onLower: "вкл"
-      manage: "Управление"
-      deactivate: "Отключить"
-      activate: "Включить"
-      editConfig: "Изменить конфиг"
-      removePackage: "Удалить пакет"
-      removePluginQ: id => "Удалить ${id}?"
-      removePluginBody: "Плагин будет убран из opencode.json; установленные файлы пакета останутся. Его можно вернуть через «Добавить плагин»."
-      cancel: "Отмена"
-      remove: "Удалить"
-      open: "Открыть"
-      openSkill: "Открыть навык"
-      copyPath: "Копировать путь"
-      deleteSkill: "Удалить навык"
-      deleteSkillQ: name => "Удалить ${name}?"
-      deleteSkillBody: "Папка перемещается в skills/.trash, поэтому её можно восстановить через файловый менеджер. Из списка навыков opencode она исчезает сразу."
-      delete: "Удалить"
-      copy: "Копировать"
-      defaultBadge: "По умолчанию"
-      localVersion: "локальный"
-      use: "Выбрать"
-      restart: "Перезапустить"
-      stopServiceQ: "Остановить сервис?"
-      restartServiceQ: "Перезапустить сервис?"
-      stopServiceBody: "Это остановит общий фоновый сервис opencode и сессию, открытую из этой рабочей области, и сервис больше не запустится сам. Запускайте его здесь, когда понадобится."
-      restartServiceBody: "Это перезапустит общий фоновый сервис opencode, а не ваш TUI. Текущий ход может приостановиться; конфигурация перезагрузится при возврате."
-      startingService: "Запуск сервиса…"
-      stoppingService: "Остановка сервиса…"
-      restartingService: "Перезапуск сервиса…"
-      autoModel: "авто · opencode выбирает модель"
-      autoShort: "авто"
-      serviceRunning: "Сервис работает"
-      serviceStopped: "Сервис остановлен"
-      tapStartToLaunch: "нажмите «Запустить»"
-      dismiss: "Скрыть"
-      version: "Версия"
-      theme: "Тема"
-      updates: "Обновления"
-      autoupdate: "автообновление"
-      active: "активно"
-      defaultModel: "МОДЕЛЬ ПО УМОЛЧАНИЮ"
-      change: "Изменить"
-      usage: "Расход"
-      usageRange: (days, refreshed) => "за ${days} дн. · обновлено ${refreshed}"
-      prompts: "Запросы"
-      tokens: "Токены"
-      cachedNote: pct => "${pct}% из кеша"
-      tools: "Инструменты"
-      failedNote: n => "ошибок: ${n}"
-      stepsPerDay: "шагов в день"
-      stepsStreak: (streak, active) => "шагов в день · серия ${streak} дн. · активно дней: ${active}"
-      stepsActiveDays: active => "шагов в день · активно дней: ${active}"
-      recentSessions: "Недавние сессии"
-      allSessions: "Все сессии"
-      noSessionsYet: "Сессий пока нет — начните её кнопкой выше."
-      copyFolder: "Копировать папку"
-      openFolder: "Открыть папку"
-      sessionInTerminal: "Эта сессия открыта в терминале."
-      deleteSession: "Удалить сессию"
-      deleteSessionQ: "Удалить эту сессию?"
-      deleteSessionBody: "Дочерние сессии тоже удалятся, отменить это нельзя. Остальная история сохранится."
-      searchSessions: "Поиск сессий"
-      clear: "Очистить"
-      workingShowAll: (count, label) => "Работают: ${count} · показать все (${label})"
-      allWorking: (label, count) => "Все (${label}) · работают: ${count}"
-      allCount: label => "Все (${label})"
-      nothingRunning: "Сейчас ничего не выполняется"
-      noSessionsYetShort: "Сессий пока нет"
-      noSessionsMatch: "Сессии не найдены"
-      nothingRunningHint: "Нажмите «Все», чтобы увидеть сохранённую историю."
-      startSessionHint: "Начните сессию кнопкой выше — она появится здесь."
-      clearSearchHistory: "Очистите поиск, чтобы снова увидеть всю историю."
-      chooseProject: "Выберите папку проекта"
-      fromRecentSessions: "ИЗ НЕДАВНИХ СЕССИЙ"
-      add: "Добавить"
-      parentFolder: "Родительская папка"
-      noSubfolders: "Здесь нет вложенных папок"
-      alreadyAdded: "Уже добавлена"
-      useFolder: "Выбрать эту папку"
-      noProjects: "Проектов пока нет"
-      addFolderHint: "Добавьте папку, а затем «Открыть» запустит там сессию."
-      addFolder: "Добавить папку"
-      projectsSaved: n => "Сохранено проектов на телефоне: ${n}"
-      on: "Вкл"
-      offState: "Выкл"
-      customizeFace: "Настроить интерфейс"
-      customizeSubtitle: "Разделы обзора и оформление. Сохраняется на телефоне."
-      overviewSections: "РАЗДЕЛЫ ОБЗОРА"
-      configFiles: "Файлы конфигурации"
-      serviceLabel: "Сервис"
-      actionsSettings: "Действия и настройки"
-      tabCounts: "Счётчики вкладок"
-      statusBar: "Строка состояния"
-      appearance: "ОФОРМЛЕНИЕ"
-      frostedGlass: "Матовое стекло"
-      terminalTextSize: "Размер текста терминала"
-      startTab: "Стартовая вкладка"
-      copySummary: "Копировать сводку"
-      summary: (v, s, m, p, k, j) => "opencode ${v} · ${s} · модель ${m} · плагинов: ${p} · навыков: ${k} · проектов: ${j}"
-      done: "Готово"
-      allFiles: "Все файлы"
-      noConfigFilesFound: "Файлы конфигурации не найдены."
-      actions: "Действия"
-      editOpencodeJson: "Редактировать opencode.json"
-      mainConfig: "основной конфиг"
-      editAgentsMd: "Редактировать AGENTS.md"
-      globalInstructions: "общие инструкции"
-      openConfigFolder: "Открыть папку конфигурации"
-      reloadConfig: "Перезагрузить конфигурацию"
-      settings: "Настройки"
-      contextPruning: "Сжатие контекста"
-      notifier: "Уведомления"
-      soundLabel: "Звук"
-      phoneLabel: "Телефон"
-      workingNow: n => "Сейчас работают сессии: ${n}"
-      viewSessions: "  ·  открыть сессии"
-      sessionBackground: "Сессия работает в фоне"
-      setupFirst: "Сначала установите opencode"
-      setupBody: "Этот экран показывает локальную конфигурацию opencode, но opencode CLI ещё не установлен или отсутствует в PATH."
-      setupCommand: "pacman -S opencode"
-      setupHint: "Затем потяните для обновления или откройте экран заново."
-      readingConfig: "Чтение конфигурации opencode"
-      notAnswering: "opencode не отвечает · откройте сессию, чтобы узнать причину"
-      showLess: "Свернуть"
-      agentsHint: "Нажмите на агента, чтобы прочитать полностью · «Копировать id» даёт id для --agent."
-      primary: "Основные"
-      subagents: "Субагенты"
-      internalTitle: "Служебные"
-      hiddenFromPicker: "скрыты из выбора"
-      noAgents: "Нет данных об агентах"
-      noAgentsHint: "Проверьте, что opencode установлен и его конфигурация загружается."
-      pluginsCount: (on, off) => "включено: ${on} · отключено: ${off}"
-      addPlugin: "Добавить плагин"
-      addPackagePlugin: "Добавить плагин из пакета"
-      addPluginBody: "npm-пакет в формате команды opencode plugin add. opencode установит его и пропишет в opencode.json."
-      activePlugins: "Активные плагины"
-      noActivePlugins: "Нет активных плагинов"
-      noActivePluginsHint: "Добавьте плагин по имени пакета выше или включите отключённый ниже."
-      deactivated: "Отключённые"
-      searchSkills: "Поиск навыков"
-      skillsFound: (f, total) => "Найдено навыков: ${f} из ${total}"
-      newSkill: "Новый навык"
-      newSkillBody: "Создаёт SKILL.md с описанием, по которому opencode выбирает навык, и открывает его в редакторе."
-      skillNamePlaceholder: "название-навыка"
-      skillDescPlaceholder: "когда opencode должен его использовать?"
-      createSkill: "Создать навык"
-      noSkills: "Навыки не установлены"
-      noSkillsMatch: q => "Нет навыков по запросу «${q}»"
-      noSkillsHint: "Нажмите «Новый навык» или добавьте папку навыка в ~/.config/opencode/skills."
-      noSkillsMatchHint: "Попробуйте более короткий запрос или очистите поиск."
-      searchModels: "Поиск моделей"
-      modelsFound: (f, total) => "Показано моделей: ${f} из ${total} · нажмите на название, чтобы скопировать, «Выбрать» делает её моделью по умолчанию"
-      noModels: "Нет данных о моделях"
-      noModelsMatch: "Модели не найдены по запросу"
-      noModelsHint: "Проверьте провайдера в opencode.json и перезагрузите."
-      noModelsMatchHint: "Очистите поиск, чтобы снова увидеть все модели."
-      searchConfigFiles: "Поиск файлов конфигурации"
-      configuration: "Конфигурация"
-      noConfigFilesMatch: "Файлы конфигурации не найдены по запросу."
-      backups: "Резервные копии"
-      restoreBackup: "Восстановить последнюю управляемую копию"
-      restore: "Восстановить"
-      restoreQ: "Восстановить opencode.json?"
-      restoreBody: "Текущая конфигурация заменится копией, снятой перед последним управляемым изменением. Текущий файл сохранится как opencode.json.before-restore. Отключённые плагины и удалённые навыки не восстановятся."
-      serviceManaged: "service.json и состояние уведомлений управляются opencode."
-      workspace: "Рабочая область"
-      opencodeConfig: "КОНФИГ OPENCODE"
-      noService: "нет сервиса"
-      versionUpdated: (v, refreshed) => "v${v == "" ? "—" : v} · обновлено ${refreshed}"
-      customize: "Настроить"
-      continueLast: "Продолжить последнюю"
-      lastShort: "Последняя"
-      newSession: "Новая сессия"
-      refresh: "Обновить"
-      newShort: "Новая"
-      serviceStatus: (up, v) => "${up ? "сервис работает" : "сервис остановлен"} · v${v == "" ? "—" : v}"
-    }
-  }
-
 
 
   statusBar: !hideStatusBar
   page: 0
   padding: 0
   background: frosted ? radial(0.85, 0.0, 1.2, [mix(background, accent, 0.10), alpha(background, 0.6)]) : radial(0.85, 0.0, 1.2, [mix(background, accent, 0.14), mix(background, surface, 0.35), background])
-  // Frame budget: 12 in the Terminal, 6 only while the config-loading
-  // spinner is showing, 1 otherwise. Battery saver drops them to 5 and 3.
-  fps: running ? (modes.saver ? 5 : 12) : (ws == null ? (modes.saver ? 3 : 6) : 1)
+  // Frame budget: 12 in the Terminal, 10 while a spinner is showing (the
+  // config loading, or a session working in the background), 1 otherwise.
+  // Tweens rise after a tap on their own; battery saver drops both to 5.
+  fps: running ? (modes.saver ? 5 : 12) : (ws == null || (started && !running) ? (modes.saver ? 5 : 10) : 1)
 
   state started = false
   state running = false
@@ -505,17 +88,14 @@ face "agent-workspace" {
   down.
   '''
 
-  import base64
   import json
   import os
   import re
   import subprocess
   import time
-  import urllib.request
 
   HOME = os.path.expanduser("~")
   CFG = os.path.join(HOME, ".config", "opencode")
-  RU = os.environ.get("AW_LANG") == "ru"
 
 
   def run(cmd, timeout=3):
@@ -571,48 +151,21 @@ face "agent-workspace" {
       return os.path.join(state, "opencode", "service.json")
 
 
-  def service_ready(svc):
-      '''True when the service answers HTTP 200 on /api/info.
-
-      A CLI call during shutdown would wake a fresh service, so a live pid is
-      not enough: the server must still answer.
-      '''
-      url = str(svc.get("url", "") or "").strip().rstrip("/")
-      if not url:
-          return False
-      auth = base64.b64encode(
-          ("opencode:" + str(svc.get("password", "") or "")).encode()
-      ).decode()
-      req = urllib.request.Request(
-          url + "/api/info", headers={"Authorization": "Basic " + auth}
-      )
-      try:
-          with urllib.request.urlopen(req, timeout=1.5) as resp:
-              return resp.status == 200
-      except Exception:
-          return False
-
-
-  _service_cache = []
-
   def service():
-      if _service_cache:
-          return _service_cache[0]
-      result = ""
       svc = read_json(state_file())
       url = str(svc.get("url", "") or "").strip()
       pid = svc.get("pid")
-      if url and isinstance(pid, int) and pid > 1:
-          try:
-              os.kill(pid, 0)
-              with open("/proc/%d/cmdline" % pid, "rb") as f:
-                  cmdline = f.read()
-              if b"serve" in cmdline and b"--service" in cmdline:
-                  result = url if service_ready(svc) else ""
-          except Exception:
-              pass
-      _service_cache.append(result)
-      return result
+      if not url or not isinstance(pid, int) or pid <= 1:
+          return ""
+      try:
+          os.kill(pid, 0)
+          with open("/proc/%d/cmdline" % pid, "rb") as f:
+              cmdline = f.read()
+          if b"serve" in cmdline and b"--service" in cmdline:
+              return url
+      except Exception:
+          pass
+      return ""
 
 
   def put_cache(key, out):
@@ -705,17 +258,17 @@ face "agent-workspace" {
 
   def plugin_note(plugin_id):
       if plugin_id == "opencode-dcp":
-          return ("сжатие контекста · вопрос при лимите" if RU else "prunes context · ask at the limit"), os.path.join(CFG, "dcp.jsonc")
+          return "prunes context · ask at the limit", os.path.join(CFG, "dcp.jsonc")
       if plugin_id == "opencode-notifier":
-          return ("уведомления и звук на телефоне" if RU else "phone notifications and sound"), os.path.join(CFG, "opencode-notifier.json")
+          return "phone notifications and sound", os.path.join(CFG, "opencode-notifier.json")
       if plugin_id == "opencode-agent-browser":
           return (
-              "локальный плагин автоматизации браузера" if RU else "local browser automation plugin",
+              "local browser automation plugin",
               os.path.join(CFG, "plugins", "opencode-agent-browser", "index.ts"),
           )
       if plugin_id == "knikolov.simple-memory":
-          return ("помнит между сессиями" if RU else "remembers across sessions"), ""
-      return ("установленный плагин" if RU else "installed plugin"), ""
+          return "remembers across sessions", ""
+      return "installed plugin", ""
 
 
   def disabled_plugins():
@@ -904,22 +457,22 @@ face "agent-workspace" {
 
   def files():
       wanted = [
-          ("opencode.json", "main config", "основной конфиг"),
-          ("tui.json", "TUI theme", "тема TUI"),
-          ("cli.json", "CLI theme", "тема CLI"),
-          ("dcp.jsonc", "context pruning", "сжатие контекста"),
-          ("opencode-notifier.json", "notifications", "уведомления"),
-          ("AGENTS.md", "global instructions", "общие инструкции"),
-          ("plugins/opencode-agent-browser/index.ts", "local browser plugin", "локальный плагин браузера"),
-          ("skills/SOURCES.txt", "where the skills came from", "источник навыков"),
-          ("opencode.json.bak", "backup", "резервная копия"),
-          ("opencode.json.bak-dcp", "backup before DCP", "копия перед DCP"),
-          ("opencode.json.agent-workspace.bak", "backup before managed change", "копия перед управляемым изменением"),
-          ("opencode.json.oc-manage.bak", "backup before managed change (old)", "копия перед управляемым изменением (старая)"),
-          ("opencode.json.before-restore", "backup before restore", "копия перед восстановлением"),
+          ("opencode.json", "main config"),
+          ("tui.json", "TUI theme"),
+          ("cli.json", "CLI theme"),
+          ("dcp.jsonc", "context pruning"),
+          ("opencode-notifier.json", "notifications"),
+          ("AGENTS.md", "global instructions"),
+          ("plugins/opencode-agent-browser/index.ts", "local browser plugin"),
+          ("skills/SOURCES.txt", "where the skills came from"),
+          ("opencode.json.bak", "backup"),
+          ("opencode.json.bak-dcp", "backup before DCP"),
+          ("opencode.json.agent-workspace.bak", "backup before managed change"),
+          ("opencode.json.oc-manage.bak", "backup before managed change (old)"),
+          ("opencode.json.before-restore", "backup before restore"),
       ]
       rows = []
-      for name, note, note_ru in wanted:
+      for name, note in wanted:
           path = os.path.join(CFG, name)
           try:
               stat = os.stat(path)
@@ -928,8 +481,7 @@ face "agent-workspace" {
           rows.append(
               {
                   "name": name,
-                  "note": note_ru if RU else note,
-                  "backup": "backup" in note,
+                  "note": note,
                   "path": path,
                   "size": stat.st_size,
                   "mtime": int(stat.st_mtime),
@@ -1026,9 +578,6 @@ face "agent-workspace" {
 
   HOME = os.path.expanduser("~")
   CFG = os.path.join(HOME, ".config", "opencode")
-  RU = os.environ.get("AW_LANG") == "ru"
-  def tr(en, ru):
-      return ru if RU else en
   CONFIG = os.path.join(CFG, "opencode.json")
   CLI_CONFIG = os.path.join(CFG, "cli.json")
   PLUGINS = os.path.join(CFG, "plugins")
@@ -1044,18 +593,18 @@ face "agent-workspace" {
       return target == cfg or target.startswith(cfg + os.sep)
 
 
-  def reject_dotdot(value, message=None):
+  def reject_dotdot(value, message="That path goes outside the opencode config folder."):
       if ".." in str(value).replace("\\", "/").split("/"):
-          fail(message or tr("That path goes outside the opencode config folder.", "Этот путь ведёт за пределы папки конфигурации opencode."))
+          fail(message)
 
   NOTES = {
-      "opencode-dcp": (tr("prunes context · ask at the limit", "сжатие контекста · вопрос при лимите"), "dcp.jsonc"),
-      "opencode-notifier": (tr("phone notifications and sound", "уведомления и звук на телефоне"), "opencode-notifier.json"),
+      "opencode-dcp": ("prunes context · ask at the limit", "dcp.jsonc"),
+      "opencode-notifier": ("phone notifications and sound", "opencode-notifier.json"),
       "opencode-agent-browser": (
-          tr("local browser automation plugin", "локальный плагин автоматизации браузера"),
+          "local browser automation plugin",
           "plugins/opencode-agent-browser/index.ts",
       ),
-      "knikolov.simple-memory": (tr("remembers across sessions", "помнит между сессиями"), ""),
+      "knikolov.simple-memory": ("remembers across sessions", ""),
   }
 
 
@@ -1096,7 +645,7 @@ face "agent-workspace" {
       '''opencode.json as a map, or stop rather than rewrite a file that won't read.'''
       config = read_json(CONFIG, None)
       if not isinstance(config, dict):
-          fail(tr("opencode.json could not be read as JSON; fix it before changing the config.", "Не удалось прочитать opencode.json как JSON; исправьте файл перед изменением конфигурации."))
+          fail("opencode.json could not be read as JSON; fix it before changing the config.")
       return config
 
 
@@ -1288,7 +837,7 @@ face "agent-workspace" {
   def plugin_disable(plugin_id):
       plugin_id = plugin_id.strip()
       if not plugin_id:
-          fail(tr("No plugin id.", "Не указан id плагина."))
+          fail("No plugin id.")
       active = active_plugin(plugin_id)
       specs = all_specs()
       spec = match_spec(plugin_id, specs, str(active.get("source", "")))
@@ -1308,7 +857,7 @@ face "agent-workspace" {
               }
           )
           reload_opencode()
-          print(tr(f"Deactivated {plugin_id}. Its package was left installed.", f"Плагин {plugin_id} отключён. Пакет оставлен установленным."))
+          print(f"Deactivated {plugin_id}. Its package was left installed.")
           return
 
       local = find_local(plugin_id)
@@ -1316,7 +865,7 @@ face "agent-workspace" {
           os.makedirs(DISABLED, exist_ok=True)
           dest = os.path.join(DISABLED, os.path.basename(local))
           if os.path.exists(dest):
-              fail(tr(f"{plugin_id} is already in {DISABLED}.", f"{plugin_id} уже есть в {DISABLED}."))
+              fail(f"{plugin_id} is already in {DISABLED}.")
           shutil.move(local, dest)
           registry_put(
               {
@@ -1330,14 +879,14 @@ face "agent-workspace" {
               }
           )
           reload_opencode()
-          print(tr(f"Deactivated {plugin_id}. Its folder moved to {dest}.", f"Плагин {plugin_id} отключён. Папка перемещена в {dest}."))
+          print(f"Deactivated {plugin_id}. Its folder moved to {dest}.")
           return
 
       disabled = next((row for row in registry_read() if row["id"] == plugin_id), None)
       if disabled:
-          print(tr(f"{plugin_id} is already deactivated.", f"{plugin_id} уже отключён."))
+          print(f"{plugin_id} is already deactivated.")
           return
-      fail(tr(f"No plugin named {plugin_id}.", f"Плагин с именем {plugin_id} не найден."))
+      fail(f"No plugin named {plugin_id}.")
 
 
   def plugin_enable(plugin_id):
@@ -1345,15 +894,15 @@ face "agent-workspace" {
       entry = registry_get(plugin_id)
       if not entry:
           if active_plugin(plugin_id):
-              print(tr(f"{plugin_id} is already active.", f"{plugin_id} уже активен."))
+              print(f"{plugin_id} is already active.")
               return
-          fail(tr(f"No deactivated plugin named {plugin_id}.", f"Отключённый плагин с именем {plugin_id} не найден."))
+          fail(f"No deactivated plugin named {plugin_id}.")
 
       kind = entry.get("kind", "")
       if kind == "package":
           spec = str(entry.get("spec", ""))
           if not spec:
-              fail(tr(f"{plugin_id} has no package spec to restore.", f"У плагина {plugin_id} нет спецификации пакета для восстановления."))
+              fail(f"{plugin_id} has no package spec to restore.")
           if spec not in all_specs():
               config_data = load_config()
               specs = config_specs()
@@ -1362,7 +911,7 @@ face "agent-workspace" {
               save_config(config_data)
           registry_pop(plugin_id)
           reload_opencode()
-          print(tr(f"Activated {plugin_id}. opencode will load it again.", f"Плагин {plugin_id} включён. opencode загрузит его снова."))
+          print(f"Activated {plugin_id}. opencode will load it again.")
           return
 
       source = str(entry.get("source", ""))
@@ -1371,23 +920,23 @@ face "agent-workspace" {
       disabled_path = os.path.join(DISABLED, os.path.basename(source))
       if os.path.exists(disabled_path):
           if os.path.exists(source):
-              fail(tr(f"{source} already exists; {plugin_id} was not moved back.", f"{source} уже существует; {plugin_id} не был возвращён."))
+              fail(f"{source} already exists; {plugin_id} was not moved back.")
           shutil.move(disabled_path, source)
       elif not os.path.exists(source):
-          fail(tr(f"Could not find the folder for {plugin_id} in {DISABLED} or {PLUGINS}.", f"Не удалось найти папку {plugin_id} в {DISABLED} или {PLUGINS}."))
+          fail(f"Could not find the folder for {plugin_id} in {DISABLED} or {PLUGINS}.")
       registry_pop(plugin_id)
       reload_opencode()
-      print(tr(f"Activated {plugin_id}. Its folder is back in {PLUGINS}.", f"Плагин {plugin_id} включён. Папка возвращена в {PLUGINS}."))
+      print(f"Activated {plugin_id}. Its folder is back in {PLUGINS}.")
 
 
   def plugin_add(spec):
       spec = spec.strip()
       if not spec:
-          fail(tr("No package given.", "Не указан пакет."))
+          fail("No package given.")
       if spec.startswith("-") or not re.fullmatch(r"[A-Za-z0-9@/._:+~^#-]+", spec):
-          fail(tr("That does not look like an npm package.", "Это не похоже на npm-пакет."))
+          fail("That does not look like an npm package.")
       if spec in all_specs():
-          print(tr(f"{spec} is already configured.", f"{spec} уже настроен."))
+          print(f"{spec} is already configured.")
           return
       try:
           result = subprocess.run(
@@ -1397,9 +946,9 @@ face "agent-workspace" {
               timeout=25,
           )
       except subprocess.TimeoutExpired:
-          fail(tr("Installing the plugin took too long.", "Установка плагина заняла слишком много времени."))
+          fail("Installing the plugin took too long.")
       if result.returncode != 0:
-          fail((result.stderr or result.stdout or tr("opencode plugin add failed.", "opencode plugin add завершился с ошибкой.")).strip())
+          fail((result.stderr or result.stdout or "opencode plugin add failed.").strip())
       # A package that was only deactivated is now active again: drop its old record.
       rows = registry_read()
       kept = [
@@ -1413,28 +962,28 @@ face "agent-workspace" {
       if len(kept) != len(rows):
           registry_write(kept)
       reload_opencode()
-      print(tr(f"Added {spec}. opencode will load it on the next start.", f"Пакет {spec} добавлен. opencode загрузит его при следующем запуске."))
+      print(f"Added {spec}. opencode will load it on the next start.")
 
 
   def plugin_remove(plugin_id):
       plugin_id = plugin_id.strip()
-      reject_dotdot(plugin_id, tr("That plugin id goes outside the opencode config folder.", "Этот id плагина ведёт за пределы папки конфигурации opencode."))
+      reject_dotdot(plugin_id, "That plugin id goes outside the opencode config folder.")
       active = active_plugin(plugin_id)
       specs = all_specs()
       spec = match_spec(plugin_id, specs, str(active.get("source", "")))
       entry = next((row for row in registry_read() if row["id"] == plugin_id), None)
 
       if entry and entry.get("kind") == "local":
-          fail(tr("Local plugins are deactivated, not removed here; move the folder to delete it.", "Локальные плагины здесь отключаются, а не удаляются; переместите папку, чтобы удалить его."))
+          fail("Local plugins are deactivated, not removed here; move the folder to delete it.")
       if not spec:
           if entry and entry.get("kind") == "package":
               spec = str(entry.get("spec", ""))
           elif find_local(plugin_id):
-              fail(tr("Local plugins are deactivated, not removed here; move the folder to delete it.", "Локальные плагины здесь отключаются, а не удаляются; переместите папку, чтобы удалить его."))
+              fail("Local plugins are deactivated, not removed here; move the folder to delete it.")
           elif active.get("version") == "local":
-              fail(tr("Local plugins are deactivated, not removed here; move the folder to delete it.", "Локальные плагины здесь отключаются, а не удаляются; переместите папку, чтобы удалить его."))
+              fail("Local plugins are deactivated, not removed here; move the folder to delete it.")
       if not spec:
-          fail(tr(f"No removable package plugin named {plugin_id}.", f"Удаляемый плагин-пакет с именем {plugin_id} не найден."))
+          fail(f"No removable package plugin named {plugin_id}.")
 
       removed_from = remove_spec(spec)
       if entry:
@@ -1442,9 +991,9 @@ face "agent-workspace" {
       if removed_from:
           reload_opencode()
           where = " and ".join(removed_from)
-          print(tr(f"Removed {plugin_id} from {where}. Its package files are left alone.", f"Плагин {plugin_id} удалён из {where}. Файлы пакета оставлены."))
+          print(f"Removed {plugin_id} from {where}. Its package files are left alone.")
       else:
-          print(tr(f"Forgot {plugin_id}, which was already out of the config. Its package files are left alone.", f"Плагин {plugin_id} забыт: его уже не было в конфигурации. Файлы пакета оставлены."))
+          print(f"Forgot {plugin_id}, which was already out of the config. Its package files are left alone.")
 
 
   def model_set(model_id):
@@ -1454,7 +1003,7 @@ face "agent-workspace" {
           or model_id.startswith("-")
           or not re.fullmatch(r"[A-Za-z0-9@/._:+~#-]+", model_id)
       ):
-          fail(tr("That is not a model id like provider/model.", "Это не id модели вида provider/model."))
+          fail("That is not a model id like provider/model.")
       try:
           out = subprocess.run(
               ["opencode", "models"], text=True, capture_output=True, timeout=8
@@ -1463,15 +1012,15 @@ face "agent-workspace" {
           out = ""
       known = [line.strip() for line in out.splitlines() if "/" in line]
       if known and model_id not in known:
-          fail(tr(f"{model_id} is not one of the models opencode reports.", f"{model_id} отсутствует в списке моделей opencode."))
+          fail(f"{model_id} is not one of the models opencode reports.")
       config_data = load_config()
       if config_data.get("model") == model_id:
-          print(tr(f"{model_id} is already the default.", f"{model_id} уже является моделью по умолчанию."))
+          print(f"{model_id} is already the default.")
           return
       config_data["model"] = model_id
       save_config(config_data)
       reload_opencode()
-      print(tr(f"Default model set to {model_id}.", f"Модель по умолчанию: {model_id}."))
+      print(f"Default model set to {model_id}.")
 
 
   def config_restore():
@@ -1484,10 +1033,10 @@ face "agent-workspace" {
           CONFIG + ".agent-workspace.bak",
       )
       if not os.path.isfile(backup):
-          fail(tr("No managed backup to restore yet.", "Управляемой резервной копии для восстановления пока нет."))
+          fail("No managed backup to restore yet.")
       data = read_json(backup, None)
       if not isinstance(data, dict):
-          fail(tr("The managed backup is not valid JSON; nothing was restored.", "Управляемая резервная копия не является корректным JSON; ничего не восстановлено."))
+          fail("The managed backup is not valid JSON; nothing was restored.")
       try:
           shutil.copy2(CONFIG, CONFIG + ".before-restore")
       except Exception:
@@ -1495,7 +1044,8 @@ face "agent-workspace" {
       write_json(CONFIG, data)
       reload_opencode()
       print(
-tr("Restored opencode.json from its managed backup. The old file is at opencode.json.before-restore.", "opencode.json восстановлен из управляемой резервной копии. Старый файл сохранён как opencode.json.before-restore.")
+          "Restored opencode.json from its managed backup. "
+          "The old file is at opencode.json.before-restore."
       )
 
 
@@ -1503,7 +1053,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       slug = re.sub(r"[^a-z0-9]+", "-", name.strip().lower()).strip("-")
       slug = re.sub(r"-{2,}", "-", slug)[:64].strip("-")
       if not slug:
-          fail(tr("Give the skill a name with letters or numbers.", "Название навыка должно содержать буквы или цифры."))
+          fail("Give the skill a name with letters or numbers.")
       return slug
 
 
@@ -1512,7 +1062,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       folder = os.path.join(SKILLS, slug)
       path = os.path.join(folder, "SKILL.md")
       if os.path.exists(folder):
-          fail(tr(f"A skill named {slug} already exists.", f"Навык с именем {slug} уже существует."))
+          fail(f"A skill named {slug} already exists.")
       os.makedirs(folder, exist_ok=False)
       description = description.strip() or "Describe when opencode should use this skill."
       description = re.sub(r"\s+", " ", description)
@@ -1529,7 +1079,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       )
       with open(path, "w", encoding="utf-8") as f:
           f.write(text)
-      print(tr(f"Created ~/.config/opencode/skills/{slug}/SKILL.md", f"Создан ~/.config/opencode/skills/{slug}/SKILL.md"))
+      print(f"Created ~/.config/opencode/skills/{slug}/SKILL.md")
       if edit:
           try:
               subprocess.Popen(
@@ -1539,26 +1089,26 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                   start_new_session=True,
               )
           except Exception:
-              print(tr("Open the file to edit its steps.", "Откройте файл, чтобы отредактировать шаги."))
+              print("Open the file to edit its steps.")
 
 
   def skill_delete(folder):
       folder = folder.strip()
-      reject_dotdot(folder, tr("That is not a skill folder.", "Это не папка навыка."))
+      reject_dotdot(folder, "That is not a skill folder.")
       if not folder or os.path.basename(folder) != folder or folder in (".", ".."):
-          fail(tr("That is not a skill folder.", "Это не папка навыка."))
+          fail("That is not a skill folder.")
       source = os.path.join(SKILLS, folder)
       if not inside_cfg(source) or os.path.dirname(os.path.realpath(source)) != os.path.realpath(SKILLS):
-          fail(tr("That skill folder is outside the opencode config folder.", "Эта папка навыка находится за пределами папки конфигурации opencode."))
+          fail("That skill folder is outside the opencode config folder.")
       if not os.path.isdir(source):
-          fail(tr(f"No skill folder named {folder}.", f"Папка навыка с именем {folder} не найдена."))
+          fail(f"No skill folder named {folder}.")
       if not os.path.exists(os.path.join(source, "SKILL.md")):
-          fail(tr(f"{folder} is not a skill; it has no SKILL.md.", f"{folder} не является навыком: в ней нет SKILL.md."))
+          fail(f"{folder} is not a skill; it has no SKILL.md.")
       trash = os.path.join(SKILLS, ".trash")
       os.makedirs(trash, exist_ok=True)
       dest = os.path.join(trash, f"{folder}-{int(time.time())}")
       shutil.move(source, dest)
-      print(tr(f"Deleted {folder}. It is recoverable in skills/.trash/{os.path.basename(dest)}.", f"Навык {folder} удалён. Его можно восстановить из skills/.trash/{os.path.basename(dest)}."))
+      print(f"Deleted {folder}. It is recoverable in skills/.trash/{os.path.basename(dest)}.")
 
 
   def main():
@@ -1605,7 +1155,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                   edit = True
                   i += 1
               else:
-                  fail(tr(f"Unknown option {rest[i]}.", f"Неизвестный параметр {rest[i]}."))
+                  fail(f"Unknown option {rest[i]}.")
           skill_add(name, description, edit)
       elif command == "skill-delete" and len(rest) == 1:
           skill_delete(rest[0])
@@ -1752,66 +1302,47 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   // the service only when its process is up, so a stopped service stays
   // stopped instead of being woken by a poll.
   let activePy = """
-  import base64, json, os, urllib.request
+  import json, os, subprocess
+
+  def run(cmd, timeout=6):
+      try:
+          return subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=timeout).stdout
+      except Exception:
+          return ""
 
   state = os.path.expanduser(
       os.environ.get("XDG_STATE_HOME") or os.path.join(os.path.expanduser("~"), ".local", "state")
   )
   svcfile = os.path.join(state, "opencode", "service.json")
 
-  def service():
-      # Returns the state record only while the service process is alive and
-      # has not started shutting down: /api/info must still answer 200.
+  def service_up():
       try:
           with open(svcfile, encoding="utf-8") as f:
               svc = json.load(f)
           pid = svc.get("pid")
-          url = str(svc.get("url", "") or "").strip()
-          if not url or not isinstance(pid, int) or pid <= 1:
-              return None
+          if not isinstance(pid, int) or pid <= 1:
+              return False
           os.kill(pid, 0)
           with open("/proc/%d/cmdline" % pid, "rb") as f:
               cmdline = f.read()
-          if b"serve" not in cmdline or b"--service" not in cmdline:
-              return None
-          return svc
+          return b"serve" in cmdline and b"--service" in cmdline
       except Exception:
-          return None
-
-  def get(svc, path):
-      # Direct HTTP, never the opencode CLI: a CLI call would wake a stopped
-      # service, and during shutdown this poll must not start a new one.
-      auth = base64.b64encode(
-          ("opencode:" + str(svc.get("password", "") or "")).encode()
-      ).decode()
-      req = urllib.request.Request(
-          svc["url"].strip().rstrip("/") + path,
-          headers={"Authorization": "Basic " + auth},
-      )
-      with urllib.request.urlopen(req, timeout=4) as resp:
-          return json.loads(resp.read().decode("utf-8"))
+          return False
 
   out = {"ok": False, "ids": [], "count": 0}
-  svc = service()
-  if svc:
+  if service_up():
       try:
-          info = get(svc, "/api/info")
+          data = json.loads(run("opencode api GET /api/session/active", 6) or "{}")
       except Exception:
-          info = None
-      if isinstance(info, dict):
-          try:
-              data = get(svc, "/api/session/active")
-          except Exception:
-              data = None
-          if isinstance(data, dict):
-              ids = sorted((data.get("data") or {}).keys())
-              out = {"ok": True, "ids": ids, "count": len(ids)}
+          data = {}
+      ids = sorted((data.get("data") or {}).keys()) if isinstance(data, dict) else []
+      out = {"ok": True, "ids": ids, "count": len(ids)}
   print(json.dumps(out))
   """
   // Cached session list: same file as the workspace cache, so a managed
   // change or a session delete clears it and the next refresh reads fresh.
   let sessPy = """
-  import base64, json, os, subprocess, sys, time, urllib.request
+  import json, os, subprocess, sys, time
 
   home = os.path.expanduser("~")
   cache_dir = os.path.expanduser(os.environ.get("XDG_CACHE_HOME") or os.path.join(home, ".cache"))
@@ -1832,29 +1363,16 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   svcfile = os.path.join(state, "opencode", "service.json")
 
   def service_up():
-      # A live pid is not enough: during shutdown the service still has a pid
-      # for a moment, and a CLI call then would wake a fresh one. Require
-      # /api/info to answer 200 first.
       try:
           with open(svcfile, encoding="utf-8") as f:
               svc = json.load(f)
           pid = svc.get("pid")
-          url = str(svc.get("url", "") or "").strip().rstrip("/")
-          if not url or not isinstance(pid, int) or pid <= 1:
+          if not isinstance(pid, int) or pid <= 1:
               return False
           os.kill(pid, 0)
           with open("/proc/%d/cmdline" % pid, "rb") as f:
               cmdline = f.read()
-          if b"serve" not in cmdline or b"--service" not in cmdline:
-              return False
-          auth = base64.b64encode(
-              ("opencode:" + str(svc.get("password", "") or "")).encode()
-          ).decode()
-          req = urllib.request.Request(
-              url + "/api/info", headers={"Authorization": "Basic " + auth}
-          )
-          with urllib.request.urlopen(req, timeout=1.5) as resp:
-              return resp.status == 200
+          return b"serve" in cmdline and b"--service" in cmdline
       except Exception:
           return False
 
@@ -1888,13 +1406,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   let serviceOpsPy = """
   import json, os, subprocess, sys, time
 
-  RU = os.environ.get("AW_LANG") == "ru"
-  def tr(en, ru):
-      return ru if RU else en
-
   action = sys.argv[1] if len(sys.argv) > 1 else ""
   if action not in ("start", "stop", "restart"):
-      print(tr("Unknown service action", "Неизвестное действие сервиса"))
+      print("Unknown service action")
       raise SystemExit
 
   state = os.path.expanduser(
@@ -1959,13 +1473,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               pass
           out = ""
       if alive(old_pid):
-          print(tr("Service is still stopping", "Сервис всё ещё останавливается"))
+          print("Service is still stopping")
       else:
           after = read_svc()
           if after.get("url"):
-              print(tr("Service was restarted by a running opencode session", "Сервис перезапущен работающей сессией opencode"))
+              print("Service was restarted by a running opencode session")
           else:
-              print(tr("Service stopped", "Сервис остановлен"))
+              print("Service stopped")
       raise SystemExit
 
   try:
@@ -1976,21 +1490,21 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           timeout=25,
       )
   except Exception as e:
-      print(tr("Service %s failed: %s" % (action, e), "Сбой сервиса (%s): %s" % (action, e))[:160])
+      print(("Service %s failed: %s" % (action, e))[:160])
       raise SystemExit
 
   out = (proc.stdout + proc.stderr).strip()
   if proc.returncode != 0:
-      print((out or tr("Service %s failed" % action, "Сбой сервиса (%s)" % action)).splitlines()[-1][:160])
+      print((out or ("Service %s failed" % action)).splitlines()[-1][:160])
   else:
-      print(tr("Service started" if action == "start" else "Service restarted", "Сервис запущен" if action == "start" else "Сервис перезапущен"))
+      print("Service started" if action == "start" else "Service restarted")
   """
-  source now = clock every 15m
+  source now = clock every 1m
   source modes = android.modes
-  source ws = cmd("AW_LANG=${sh(lang())} python3 -c ${sh(workspacePy)}") every 4h json timeout 30s
-  source sess = cmd("python3 -c ${sh(sessPy)}") every 4h json timeout 30s
-  source ocbin = cmd("command -v opencode >/dev/null 2>&1 && echo yes || true") every 12h
-  source projDirs = cmd(projPicking ? "find ${sh(projBrowse)} -mindepth 1 -maxdepth 1 -type d -printf '%f\\n' 2>/dev/null | sort" : null) every 4h
+  source ws = cmd("python3 -c ${sh(workspacePy)}") every 30m json timeout 30s
+  source sess = cmd("python3 -c ${sh(sessPy)}") every 30m json timeout 30s
+  source ocbin = cmd("command -v opencode >/dev/null 2>&1 && echo yes || true") every 30m
+  source projDirs = cmd("find ${sh(projBrowse)} -mindepth 1 -maxdepth 1 -type d -printf '%f\\n' 2>/dev/null | sort") every 15m
 
     
   // The theme, not a palette: one ink, two steps back from it, one hairline,
@@ -2000,14 +1514,11 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   let faint = alpha(foreground, 0.68)
   let hair = alpha(foreground, 0.18)
   let chip = alpha(foreground, 0.06)
-  let panel = frosted && !modes.saver ? alpha(mix(surface, foreground, 0.04), 0.6) : surface
-  let panelFrost = frosted && !modes.saver ? 16 : 0
+  let panel = frosted ? alpha(mix(surface, foreground, 0.04), 0.6) : surface
+  let panelFrost = frosted ? 24 : 0
   let accentSoft = alpha(accent, 0.1)
   let accentLine = alpha(accent, 0.32)
   let wide = (tileWidth ?? 0) > (tileHeight ?? 1) * 1.15
-  // A phone held sideways: less air, and the sidebar's sections scroll. On a small one the sidebar is narrower too.
-  let lowView = wide && (tileHeight ?? 900) < 500
-  let slimView = lowView && (tileWidth ?? 900) < 760
 
   // The embedded workspace script always answers with this shape; every
   // field has a fallback so the page still draws when opencode is down.
@@ -2037,11 +1548,11 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   let projSuggestions = unique(sessions.map(s => s.directory ?? "")).filter(d => d != "" && !contains(projects, d)).take(3)
   let serviceUp = svc != ""
   // Asked only while the service is up (see activePy), so nothing runs while it's down.
-  source active = cmd(serviceUp && !running ? "python3 -c ${sh(activePy)}" : null) every 15m json timeout 20s
+  source active = cmd(serviceUp ? "python3 -c ${sh(activePy)}" : null) every 60s json timeout 20s
   let activeIds = active.ids ?? []
   let activeCount = active.count ?? 0
   let activeSessions = sessions.filter(s => indexOf(activeIds, s.id) >= 0)
-  let refreshed = (D.generated ?? 0) > 0 ? str.ago(D.generated, now) : "—"
+  let refreshed = (D.generated ?? 0) > 0 ? fmtAgo(D.generated, now) : "—"
   let found = q == "" ? skills : skills.filter(s => contains(lower(s.name), lower(q)) || contains(lower(s.description), lower(q)))
   let sqSessions = sq == "" ? sessions : sessions.filter(s => contains(lower(s.title ?? ""), lower(sq)) || contains(lower(s.directory ?? ""), lower(sq)))
   let foundSessions = sActiveOnly ? sqSessions.filter(s => indexOf(activeIds, s.id) >= 0) : sqSessions
@@ -2050,8 +1561,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   let primaryAgents = agents.filter(a => a.mode == "primary" && !a.hidden)
   let subAgents = agents.filter(a => a.mode == "subagent" && !a.hidden)
   let internalAgents = agents.filter(a => a.hidden)
-  let configFiles = files.filter(f => !(f.backup ?? false))
-  let backupFiles = files.filter(f => f.backup ?? false)
+  let configFiles = files.filter(f => !contains(lower(f.note), "backup"))
+  let backupFiles = files.filter(f => contains(lower(f.note), "backup"))
   let foundConfigFiles = fq == "" ? configFiles : configFiles.filter(f => contains(lower(f.name), lower(fq)) || contains(lower(f.note), lower(fq)))
   let foundBackupFiles = fq == "" ? backupFiles : backupFiles.filter(f => contains(lower(f.name), lower(fq)) || contains(lower(f.note), lower(fq)))
   let hasManagedBackup = len(backupFiles.filter(f => contains(lower(f.name), "agent-workspace.bak") || contains(lower(f.name), "oc-manage.bak"))) > 0
@@ -2062,9 +1573,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   // generation makes each start a fresh Terminal, never a stopped one.
   let lastDir = len(sessions) > 0 ? (sessions[0].directory ?? "") : ""
   let dcpText = dcpCfg.permission != "" ? "${dcpCfg.permission} · ${dcpCfg.min}–${dcpCfg.max}" : "—"
-  let notifText = "${str.soundLabel}: ${notifCfg.sound ? str.onLower : str.offLower} · ${str.phoneLabel}: ${notifCfg.command ? str.onLower : str.offLower}"
-  let tabTitle = tab == "overview" ? str.overview : tab == "sessions" ? str.sessions : tab == "agents" ? str.agents : tab == "plugins" ? str.plugins : tab == "skills" ? str.skills : tab == "models" ? str.models : tab == "projects" ? str.projects : str.files
-  let tabNote = tab == "overview" ? str.tabOverviewNote : tab == "sessions" ? str.tabSessionsNote : tab == "agents" ? str.tabAgentsNote : tab == "plugins" ? str.tabPluginsNote : tab == "skills" ? str.tabSkillsNote : tab == "models" ? str.tabModelsNote : tab == "projects" ? str.tabProjectsNote : str.tabFilesNote
+  let notifText = "Sound ${notifCfg.sound ? "on" : "off"} · Phone ${notifCfg.command ? "on" : "off"}"
+  let tabTitle = tab == "overview" ? "Overview" : tab == "sessions" ? "Sessions" : tab == "agents" ? "Agents" : tab == "plugins" ? "Plugins" : tab == "skills" ? "Skills" : tab == "models" ? "Models" : tab == "projects" ? "Projects" : "Files"
+  let tabNote = tab == "overview" ? "The live setup, one tap from the editor." : tab == "sessions" ? "Resume, search, or delete a saved session." : tab == "agents" ? "Built-in agents and what they can do." : tab == "plugins" ? "What opencode loads at startup." : tab == "skills" ? "The capabilities opencode can reach for." : tab == "models" ? "The models this install can use, and its default." : tab == "projects" ? "Your project folders, one tap from a new session." : "The config behind all of it."
 
   component LogoMark(size = 36) {
     Row {
@@ -2226,7 +1737,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         haptic("light")
       }
       Text {
-        text: compact ? (started ? str.resume : str.start) : (started ? str.resumeSession : str.startSession)
+        text: compact ? (started ? "Resume" : "Start") : (started ? "Resume session" : "Start session")
         font: sans
         fontSize: compact ? 11 : 12
         fontWeight: 600
@@ -2266,7 +1777,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         haptic("medium")
       }
       Box { width: compact ? 6 : 8; height: compact ? 6 : 8; radius: 1; background: red }
-      Text { text: str.stop; font: sans; fontSize: compact ? 10 : 12; fontWeight: compact ? 500 : 600; color: red; maxLines: 1 }
+      Text { text: "Stop"; font: sans; fontSize: compact ? 10 : 12; fontWeight: compact ? 500 : 600; color: red; maxLines: 1 }
     }
   }
 
@@ -2315,19 +1826,19 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         haptic("medium")
       }
       if started && chosen == item.id {
-        Box { width: 8; height: 8; radius: 4; background: accent }
+        Spinner { size: 12 }
       } else {
         Box { width: 6; height: 6; radius: 3; background: isActive ? accent : alpha(accent, 0.45) }
       }
       Column {
         weight: 1
         gap: 2
-        Text { text: item.title ?? str.untitledSession; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+        Text { text: item.title ?? "Untitled session"; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
         if (item.directory ?? "") != "" && replace(item.directory, "/root", "~") != "~" {
           Text { text: replace(item.directory, "/root", "~"); font: mono; fontSize: 9; color: faint; maxLines: 1 }
         }
       }
-      Text { text: isActive ? str.working : item.updated != null ? str.ago(item.updated / 1000, now) : ""; font: mono; fontSize: 9; color: isActive ? accent : dim; maxLines: 1 }
+      Text { text: isActive ? "working" : item.updated != null ? fmtAgo(item.updated / 1000, now) : ""; font: mono; fontSize: 9; color: isActive ? accent : dim; maxLines: 1 }
       Chevron { tint: faint; size: 11 }
     }
   }
@@ -2349,8 +1860,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         Text { text: f.note; font: sans; fontSize: 9; color: dim; maxLines: 1 }
       }
       Text { text: fmtBytes(f.size); font: mono; fontSize: 9; color: faint; maxLines: 1 }
-      Text { text: str.ago(f.mtime, now); font: mono; fontSize: 9; color: faint; maxLines: 1 }
-      Text { text: str.edit; font: sans; fontSize: 10; color: accent; maxLines: 1 }
+      Text { text: fmtAgo(f.mtime, now); font: mono; fontSize: 9; color: faint; maxLines: 1 }
+      Text { text: "Edit"; font: sans; fontSize: 10; color: accent; maxLines: 1 }
     }
   }
 
@@ -2375,17 +1886,17 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             align: center
             Text { text: a.name; font: sans; fontSize: 13; fontWeight: 600; color: a.hidden ? dim : ink; maxLines: 1 }
             if a.hidden {
-              Text { text: str.internal; font: sans; fontSize: 9; color: accent; padding: [6, 3]; radius: 4; background: accentSoft; maxLines: 1 }
+              Text { text: "internal"; font: sans; fontSize: 9; color: accent; padding: [6, 3]; radius: 4; background: accentSoft; maxLines: 1 }
             }
           }
           if a.description != "" {
             Text { text: a.description; font: sans; fontSize: 10; color: dim; maxLines: expandedAgent == a.id ? 14 : 2 }
           }
-          Text { text: str.agentRules(a.id, a.perms); font: mono; fontSize: 9; color: faint; maxLines: 1 }
+          Text { text: "${a.id} · ${a.perms} rules"; font: mono; fontSize: 9; color: faint; maxLines: 1 }
         }
       }
       Text {
-        text: str.copyId
+        text: "Copy id"
         font: sans
         fontSize: 10
         color: accent
@@ -2425,9 +1936,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           gap: 8
           align: center
           Text { text: p.id; font: sans; fontSize: 13; fontWeight: 600; color: (p.enabled ?? true) ? ink : dim; maxLines: 1 }
-          Text { text: p.version == "local" ? str.localVersion : p.version; font: mono; fontSize: 9; color: faint; maxLines: 1 }
+          Text { text: p.version; font: mono; fontSize: 9; color: faint; maxLines: 1 }
           if !(p.enabled ?? true) {
-            Text { text: str.offLower; font: sans; fontSize: 9; color: accent; padding: [6, 3]; radius: 4; background: accentSoft; maxLines: 1 }
+            Text { text: "off"; font: sans; fontSize: 9; color: accent; padding: [6, 3]; radius: 4; background: accentSoft; maxLines: 1 }
           }
         }
           Text { text: p.note; font: sans; fontSize: 10; color: dim; maxLines: 1 }
@@ -2437,7 +1948,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
       }
       Text {
-        text: str.manage
+        text: "Manage"
         font: sans
         fontSize: 9
         color: accent
@@ -2470,14 +1981,14 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             Text { text: p.note; font: sans; fontSize: 9; color: dim; padding: [0, 10, 10, 10]; maxLines: 2 }
             if p.enabled ?? true {
               Text {
-                text: str.deactivate
+                text: "Deactivate"
                 font: sans
                 fontSize: 12
                 color: ink
                 padding: [11, 10]
                 maxLines: 1
                 onTap: {
-                  pluginMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} plugin-disable ${sh(p.id)} 2>&1")
+                  pluginMsg = run("python3 -c ${sh(managePy)} plugin-disable ${sh(p.id)} 2>&1")
                   refresh()
                   pluginMenu = ""
                   haptic("light")
@@ -2485,7 +1996,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               }
             } else {
               Text {
-                text: str.activate
+                text: "Activate"
                 font: sans
                 fontSize: 12
                 fontWeight: 500
@@ -2493,7 +2004,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 padding: [11, 10]
                 maxLines: 1
                 onTap: {
-                  pluginMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} plugin-enable ${sh(p.id)} 2>&1")
+                  pluginMsg = run("python3 -c ${sh(managePy)} plugin-enable ${sh(p.id)} 2>&1")
                   refresh()
                   pluginMenu = ""
                   haptic("light")
@@ -2502,7 +2013,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             }
             if p.config != "" {
               Text {
-                text: str.editConfig
+                text: "Edit config"
                 font: sans
                 fontSize: 12
                 color: ink
@@ -2516,7 +2027,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               }
             }
             Text {
-              text: str.copyId
+              text: "Copy id"
               font: sans
               fontSize: 12
               color: ink
@@ -2530,7 +2041,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             }
             if p.kind == "package" {
               Text {
-                text: str.removePackage
+                text: "Remove package"
                 font: sans
                 fontSize: 12
                 color: red
@@ -2557,13 +2068,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Column {
             gap: 9
             width: 280
-            Text { text: str.removePluginQ(p.id); font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 2 }
-            Text { text: str.removePluginBody; font: sans; fontSize: 10; color: dim; maxLines: 3 }
+            Text { text: "Remove ${p.id}?"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 2 }
+            Text { text: "It leaves opencode.json; the installed package files stay. You can add it back with Add plugin."; font: sans; fontSize: 10; color: dim; maxLines: 3 }
             Row {
               gap: 8
               align: center
               Text {
-                text: str.cancel
+                text: "Cancel"
                 font: sans
                 fontSize: 11
                 color: dim
@@ -2580,7 +2091,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 }
               }
               Text {
-                text: str.remove
+                text: "Remove"
                 font: sans
                 fontSize: 11
                 fontWeight: 500
@@ -2591,7 +2102,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 weight: 1
                 maxLines: 1
                 onTap: {
-                  pluginMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} plugin-remove ${sh(p.id)} 2>&1")
+                  pluginMsg = run("python3 -c ${sh(managePy)} plugin-remove ${sh(p.id)} 2>&1")
                   refresh()
                   pluginAsk = ""
                   pluginMenu = ""
@@ -2628,10 +2139,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             haptic("light")
           }
           Text { text: s.name; font: sans; fontSize: 12; fontWeight: 600; color: ink; weight: 1; maxLines: 1 }
-          Text { text: str.open; font: sans; fontSize: 9; color: faint; maxLines: 1 }
+          Text { text: "Open"; font: sans; fontSize: 9; color: faint; maxLines: 1 }
         }
         Text {
-          text: str.manage
+          text: "Manage"
           font: sans
           fontSize: 9
           color: accent
@@ -2679,7 +2190,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               Text { text: s.description; font: sans; fontSize: 9; color: dim; padding: [0, 10, 10, 10]; maxLines: 3 }
             }
             Text {
-              text: str.openSkill
+              text: "Open skill"
               font: sans
               fontSize: 12
               color: ink
@@ -2692,7 +2203,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               }
             }
             Text {
-              text: str.copyPath
+              text: "Copy path"
               font: sans
               fontSize: 12
               color: ink
@@ -2705,7 +2216,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               }
             }
             Text {
-              text: str.deleteSkill
+              text: "Delete skill"
               font: sans
               fontSize: 12
               color: red
@@ -2731,13 +2242,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Column {
             gap: 9
             width: 280
-            Text { text: str.deleteSkillQ(s.name); font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 2 }
-            Text { text: str.deleteSkillBody; font: sans; fontSize: 10; color: dim; maxLines: 4 }
+            Text { text: "Delete ${s.name}?"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 2 }
+            Text { text: "Its folder moves to skills/.trash, so it can be recovered from the file manager. It leaves opencode's skill list right away."; font: sans; fontSize: 10; color: dim; maxLines: 4 }
             Row {
               gap: 8
               align: center
               Text {
-                text: str.cancel
+                text: "Cancel"
                 font: sans
                 fontSize: 11
                 color: dim
@@ -2754,7 +2265,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 }
               }
               Text {
-                text: str.delete
+                text: "Delete"
                 font: sans
                 fontSize: 11
                 fontWeight: 500
@@ -2765,7 +2276,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 weight: 1
                 maxLines: 1
                 onTap: {
-                  skillMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} skill-delete ${sh(s.folder)} 2>&1")
+                  skillMsg = run("python3 -c ${sh(managePy)} skill-delete ${sh(s.folder)} 2>&1")
                   refresh()
                   skillAsk = ""
                   skillMenu = ""
@@ -2803,13 +2314,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           haptic("light")
         }
         Text { text: m.name; font: mono; fontSize: 11; color: ink; weight: 1; maxLines: 1 }
-        Text { text: str.copy; font: sans; fontSize: 9; color: accent; maxLines: 1 }
+        Text { text: "Copy"; font: sans; fontSize: 9; color: accent; maxLines: 1 }
       }
       if isDefault {
-        Text { text: str.defaultBadge; font: sans; fontSize: 9; fontWeight: 500; color: accent; padding: [12, 14]; radius: 5 * corners; background: accentSoft; maxLines: 1 }
+        Text { text: "Default"; font: sans; fontSize: 9; fontWeight: 500; color: accent; padding: [12, 14]; radius: 5 * corners; background: accentSoft; maxLines: 1 }
       } else {
         Text {
-          text: str.use
+          text: "Use"
           font: sans
           fontSize: 9
           color: accent
@@ -2818,7 +2329,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           background: accentSoft
           maxLines: 1
           onTap: {
-            modelMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} model-set ${sh(m.id)} 2>&1")
+            modelMsg = run("python3 -c ${sh(managePy)} model-set ${sh(m.id)} 2>&1")
             refresh()
             haptic("light")
           }
@@ -2867,7 +2378,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         Text { text: file; font: mono; fontSize: 9; color: faint; maxLines: 1 }
       }
       Text { text: value; font: mono; fontSize: 10; color: dim; maxLines: 1 }
-      Text { text: str.edit; font: sans; fontSize: 9; color: accent; maxLines: 1 }
+      Text { text: "Edit"; font: sans; fontSize: 9; color: accent; maxLines: 1 }
     }
   }
 
@@ -2875,7 +2386,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
     let isStop = action == "stop"
     let isRestart = action == "restart"
     Text {
-      text: isStop ? str.stop : isRestart ? str.restart : str.start
+      text: isStop ? "Stop" : isRestart ? "Restart" : "Start"
       font: sans
       fontSize: 11
       fontWeight: 600
@@ -2894,8 +2405,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         } else if isRestart {
           serviceAsk = "restart"
         } else {
-          serviceMsg = str.startingService
-          serviceMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(serviceOpsPy)} start 2>&1")
+          serviceMsg = "Starting the service…"
+          serviceMsg = run("python3 -c ${sh(serviceOpsPy)} start 2>&1")
         }
         haptic("light")
       }
@@ -2916,13 +2427,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       Column {
         gap: 9
         width: 286
-        Text { text: serviceAsk == "stop" ? str.stopServiceQ : str.restartServiceQ; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
-        Text { text: serviceAsk == "stop" ? str.stopServiceBody : str.restartServiceBody; font: sans; fontSize: 10; color: dim; maxLines: 5 }
+        Text { text: serviceAsk == "stop" ? "Stop the service?" : "Restart the service?"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
+        Text { text: serviceAsk == "stop" ? "This stops opencode's shared background service and the session opened from this workspace, so nothing starts the service again. Start it here when you need it." : "This restarts opencode's shared background service, not your TUI. A turn in progress may pause; configuration is reloaded on the way back."; font: sans; fontSize: 10; color: dim; maxLines: 5 }
         Row {
           gap: 8
           align: center
           Text {
-            text: str.cancel
+            text: "Cancel"
             font: sans
             fontSize: 11
             color: dim
@@ -2939,7 +2450,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             }
           }
           Text {
-            text: serviceAsk == "stop" ? str.stop : str.restart
+            text: serviceAsk == "stop" ? "Stop" : "Restart"
             font: sans
             fontSize: 11
             fontWeight: 600
@@ -2954,8 +2465,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               let gen = generation
               serviceAsk = ""
               if act == "stop" {
-                serviceMsg = str.stoppingService
-                serviceMsg = run("AGENT_WORKSPACE_GEN=${int(gen)} sh -c ${sh(stopSh)} >/dev/null 2>&1; AW_LANG=${sh(lang())} python3 -c ${sh(serviceOpsPy)} stop 2>&1")
+                serviceMsg = "Stopping the service…"
+                serviceMsg = run("AGENT_WORKSPACE_GEN=${int(gen)} sh -c ${sh(stopSh)} >/dev/null 2>&1; python3 -c ${sh(serviceOpsPy)} stop 2>&1")
                 started = false
                 running = false
                 chosen = ""
@@ -2964,8 +2475,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 generation = generation + 1
                 sessionBarOpen = false
               } else {
-                serviceMsg = act == "restart" ? str.restartingService : str.startingService
-                serviceMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(serviceOpsPy)} ${sh(act)} 2>&1")
+                serviceMsg = act == "restart" ? "Restarting the service…" : "Starting the service…"
+                serviceMsg = run("python3 -c ${sh(serviceOpsPy)} ${sh(act)} 2>&1")
               }
               haptic("medium")
             }
@@ -2978,7 +2489,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
   component ServicePanel() {
     let modelParts = split(modelDefault, "/")
     let modelProvider = modelDefault == "" ? "" : len(modelParts) > 1 ? modelParts[0] : "opencode"
-    let modelName = modelDefault == "" ? str.autoModel : len(modelParts) > 1 ? join(drop(modelParts, 1), "/") : modelDefault
+    let modelName = modelDefault == "" ? "auto · opencode picks a model" : len(modelParts) > 1 ? join(drop(modelParts, 1), "/") : modelDefault
     Column {
       fill: width
       radius: 14 * corners
@@ -3000,10 +2511,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           border: 1
           borderColor: serviceUp ? accentLine : alpha(red, 0.3)
           Box { width: 7; height: 7; radius: 4; background: serviceUp ? accent : red }
-          Text { text: serviceUp ? str.serviceRunning : str.serviceStopped; font: sans; fontSize: 12; fontWeight: 600; color: ink; maxLines: 1 }
+          Text { text: serviceUp ? "Service running" : "Service stopped"; font: sans; fontSize: 12; fontWeight: 600; color: ink; maxLines: 1 }
         }
         Text {
-          text: serviceUp ? replace(svc, "http://", "") : str.tapStartToLaunch
+          text: serviceUp ? replace(svc, "http://", "") : "tap Start to launch"
           font: mono
           fontSize: 10
           color: serviceUp ? dim : faint
@@ -3046,7 +2557,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Box { width: 2; height: 16; radius: 1; background: accent }
           Text { text: serviceMsg; font: sans; fontSize: 10; color: ink; weight: 1; maxLines: 3 }
           Text {
-            text: str.dismiss
+            text: "Dismiss"
             font: sans
             fontSize: 9
             padding: [8, 11]
@@ -3064,13 +2575,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         fill: width
         align: center
         padding: [14, 12, 14, 10]
-        Stat { label: str.version; figure: "v${ver == "" ? "—" : ver}"; note: "opencode" }
+        Stat { label: "Version"; figure: "v${ver == "" ? "—" : ver}"; note: "opencode" }
         Box { width: 1; height: 32; background: hair }
-        Stat { label: str.theme; figure: cfg.theme ?? "—" }
+        Stat { label: "Theme"; figure: cfg.theme ?? "—" }
         Box { width: 1; height: 32; background: hair }
-        Stat { label: str.updates; figure: cfg.update != "" ? (cfg.update == "on" ? str.onLower : cfg.update == "off" ? str.offLower : cfg.update) : "—"; note: str.autoupdate }
+        Stat { label: "Updates"; figure: cfg.update != "" ? cfg.update : "—"; note: "autoupdate" }
         Box { width: 1; height: 32; background: hair }
-        Stat { label: str.plugins; figure: str(len(pluginsOn)); note: str.active }
+        Stat { label: "Plugins"; figure: str(len(pluginsOn)); note: "active" }
       }
       Box { fill: width; height: 1; background: hair }
       Row {
@@ -3081,7 +2592,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         Column {
           weight: 1
           gap: 2
-          Text { text: str.defaultModel; font: sans; fontSize: 9; color: faint; letterSpacing: 0.6; maxLines: 1 }
+          Text { text: "DEFAULT MODEL"; font: sans; fontSize: 9; color: faint; letterSpacing: 0.6; maxLines: 1 }
           Text {
             spans: [{text: modelProvider == "" ? "" : "${modelProvider} "; fontSize: 9; color: accent; fontWeight: 700}, modelName]
             font: mono
@@ -3092,7 +2603,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           }
         }
         Text {
-          text: str.change
+          text: "Change"
           font: sans
           fontSize: 10
           fontWeight: 500
@@ -3124,21 +2635,21 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         align: center
         gap: 8
         padding: [14, 12, 14, 2]
-        Text { text: str.usage; font: sans; fontSize: 13; fontWeight: 600; color: ink; letterSpacing: 0.2; maxLines: 1 }
-        Text { text: str.usageRange(usage.days ?? 7, refreshed); font: mono; fontSize: 9; color: faint; weight: 1; maxLines: 1 }
+        Text { text: "Usage"; font: sans; fontSize: 13; fontWeight: 600; color: ink; letterSpacing: 0.2; maxLines: 1 }
+        Text { text: "last ${usage.days ?? 7} days · updated ${refreshed}"; font: mono; fontSize: 9; color: faint; weight: 1; maxLines: 1 }
       }
       Box { fill: width; height: 1; background: hair }
       Row {
         fill: width
         align: center
         padding: [14, 12, 14, 4]
-        Stat { label: str.sessions; figure: str(usage.sessions ?? 0) }
+        Stat { label: "Sessions"; figure: str(usage.sessions ?? 0) }
         Box { width: 1; height: 30; background: hair }
-        Stat { label: str.prompts; figure: str(usage.prompts ?? 0) }
+        Stat { label: "Prompts"; figure: str(usage.prompts ?? 0) }
         Box { width: 1; height: 30; background: hair }
-        Stat { label: str.tokens; figure: (usage.tokensIn ?? 0) + (usage.tokensOut ?? 0) >= 1000 ? fmtBytes((usage.tokensIn ?? 0) + (usage.tokensOut ?? 0)) : str((usage.tokensIn ?? 0) + (usage.tokensOut ?? 0)); note: str.cachedNote(usage.cachePct ?? 0) }
+        Stat { label: "Tokens"; figure: (usage.tokensIn ?? 0) + (usage.tokensOut ?? 0) >= 1000 ? fmtBytes((usage.tokensIn ?? 0) + (usage.tokensOut ?? 0)) : str((usage.tokensIn ?? 0) + (usage.tokensOut ?? 0)); note: "${usage.cachePct ?? 0}% cached" }
         Box { width: 1; height: 30; background: hair }
-        Stat { label: str.tools; figure: fmtNum(usage.toolCalls ?? 0); note: str.failedNote(usage.toolFailed ?? 0) }
+        Stat { label: "Tools"; figure: fmtNum(usage.toolCalls ?? 0); note: "${usage.toolFailed ?? 0} failed" }
       }
       if len(usage.activity ?? []) > 0 {
         Column {
@@ -3147,7 +2658,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           padding: [4, 14, 16, 14]
           Sparkline { values: usage.activity; min: 0; area: true; color: accent; fill: width; height: 44 }
           Text {
-            text: (usage.activeDays ?? 0) > 0 ? (usage.streak ?? 0) > 0 ? str.stepsStreak(usage.streak, usage.activeDays) : str.stepsActiveDays(usage.activeDays) : str.stepsPerDay
+            text: (usage.activeDays ?? 0) > 0 ? (usage.streak ?? 0) > 0 ? "steps per day · ${usage.streak}-day streak · ${usage.activeDays} active" : "steps per day · ${usage.activeDays} active days" : "steps per day"
             font: mono
             fontSize: 9
             color: (usage.streak ?? 0) > 0 ? accent : faint
@@ -3166,10 +2677,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         fill: width
         align: center
         justify: spaceBetween
-        SectionTitle { title: str.recentSessions }
+        SectionTitle { title: "Recent sessions" }
         if len(sessions) > 0 {
           Text {
-            text: str.allSessions
+            text: "All sessions"
             font: sans
             fontSize: 10
             color: accent
@@ -3193,7 +2704,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         border: 1
         borderColor: hair
         if len(sessions) == 0 {
-          Text { text: str.noSessionsYet; font: sans; fontSize: 11; color: dim; padding: [0, 16]; maxLines: 2 }
+          Text { text: "No sessions yet — start one from the button above."; font: sans; fontSize: 11; color: dim; padding: [0, 16]; maxLines: 2 }
         } else {
           for s in sessions.take(wide ? 4 : 3) key s.id {
             Box { fill: width; height: 1; background: hair }
@@ -3230,21 +2741,21 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           haptic("medium")
         }
         if started && chosen == item.id {
-          Box { width: 8; height: 8; radius: 4; background: accent }
+          Spinner { size: 12 }
         }
         Column {
           weight: 1
           gap: 2
-          Text { text: (item.title ?? "") == "" ? str.untitledSession : item.title; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+          Text { text: (item.title ?? "") == "" ? "Untitled session" : item.title; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
           if (item.directory ?? "") != "" && replace(item.directory, "/root", "~") != "~" {
             Text { text: replace(item.directory, "/root", "~"); font: mono; fontSize: 9; color: faint; maxLines: 1 }
           }
         }
-        Text { text: isActive ? str.working : item.updated != null ? str.ago(item.updated / 1000, now) : ""; font: mono; fontSize: 9; color: isActive ? accent : dim; maxLines: 1 }
+        Text { text: isActive ? "working" : item.updated != null ? fmtAgo(item.updated / 1000, now) : ""; font: mono; fontSize: 9; color: isActive ? accent : dim; maxLines: 1 }
         Chevron { tint: faint; size: 10 }
       }
       Text {
-        text: str.manage
+        text: "Manage"
         font: sans
         fontSize: 9
         color: accent
@@ -3272,10 +2783,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Column {
             gap: 0
             width: 256
-            Text { text: (item.title ?? "") == "" ? str.untitledSession : item.title; font: sans; fontSize: 12; fontWeight: 600; color: ink; padding: [10, 10]; maxLines: 2 }
+            Text { text: (item.title ?? "") == "" ? "Untitled session" : item.title; font: sans; fontSize: 12; fontWeight: 600; color: ink; padding: [10, 10]; maxLines: 2 }
             Text { text: item.id; font: mono; fontSize: 9; color: faint; padding: [0, 10, 10, 10]; maxLines: 1 }
             Text {
-              text: str.copyId
+              text: "Copy id"
               font: sans
               fontSize: 12
               color: ink
@@ -3289,7 +2800,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             }
             if (item.directory ?? "") != "" {
               Text {
-                text: str.copyFolder
+                text: "Copy folder"
                 font: sans
                 fontSize: 12
                 color: ink
@@ -3302,7 +2813,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 }
               }
               Text {
-                text: str.openFolder
+                text: "Open folder"
                 font: sans
                 fontSize: 12
                 color: ink
@@ -3316,10 +2827,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               }
             }
             if started && chosen == item.id {
-              Text { text: str.sessionInTerminal; font: sans; fontSize: 10; color: dim; padding: [8, 10, 10, 10]; maxLines: 2 }
+              Text { text: "This session is open in the terminal."; font: sans; fontSize: 10; color: dim; padding: [8, 10, 10, 10]; maxLines: 2 }
             } else {
               Text {
-                text: str.deleteSession
+                text: "Delete session"
                 font: sans
                 fontSize: 12
                 color: red
@@ -3346,13 +2857,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Column {
             gap: 9
             width: 288
-            Text { text: str.deleteSessionQ; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
-            Text { text: str.deleteSessionBody; font: sans; fontSize: 10; color: dim; maxLines: 3 }
+            Text { text: "Delete this session?"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
+            Text { text: "Its child sessions go too, and this can't be undone. The rest of the history stays."; font: sans; fontSize: 10; color: dim; maxLines: 3 }
             Row {
               gap: 8
               align: center
               Text {
-                text: str.cancel
+                text: "Cancel"
                 font: sans
                 fontSize: 11
                 color: dim
@@ -3369,7 +2880,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 }
               }
               Text {
-                text: str.delete
+                text: "Delete"
                 font: sans
                 fontSize: 11
                 fontWeight: 500
@@ -3407,7 +2918,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         gap: 8
         Input {
           text: sq
-          placeholder: str.searchSessions
+          placeholder: "Search sessions"
           font: sans
           fontSize: 12
           color: ink
@@ -3422,7 +2933,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
         if sq != "" {
           Text {
-            text: str.clear
+            text: "Clear"
             font: sans
             fontSize: 10
             color: dim
@@ -3440,7 +2951,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
       }
       Text {
-        text: sActiveOnly ? str.workingShowAll(activeCount, sessionsLabel) : activeCount > 0 ? str.allWorking(sessionsLabel, activeCount) : str.allCount(sessionsLabel)
+        text: sActiveOnly ? "Working ${activeCount} · show all ${sessionsLabel}" : activeCount > 0 ? "All ${sessionsLabel} · ${activeCount} working" : "All ${sessionsLabel}"
         font: sans
         fontSize: 10
         fontWeight: 500
@@ -3472,7 +2983,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Box { width: 2; height: 16; radius: 1; background: accent }
           Text { text: sessionMsg; font: sans; fontSize: 10; color: ink; weight: 1; maxLines: 4 }
           Text {
-            text: str.dismiss
+            text: "Dismiss"
             font: sans
             fontSize: 9
             padding: [8, 11]
@@ -3503,8 +3014,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             Column {
               gap: 3
               padding: [0, 16]
-              Text { text: sq == "" ? sActiveOnly ? str.nothingRunning : str.noSessionsYetShort : str.noSessionsMatch; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
-              Text { text: sq == "" ? sActiveOnly ? str.nothingRunningHint : str.startSessionHint : str.clearSearchHistory; font: sans; fontSize: 10; color: dim; maxLines: 2 }
+              Text { text: sq == "" ? sActiveOnly ? "Nothing running now" : "No sessions yet" : "No sessions match"; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+              Text { text: sq == "" ? sActiveOnly ? "Tap All to see the saved history." : "Start one from the button above; it will show up here." : "Clear the search to see the whole history again."; font: sans; fontSize: 10; color: dim; maxLines: 2 }
             }
           } else {
             for s in foundSessions key s.id {
@@ -3531,7 +3042,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         Text { text: replace(p, "/root", "~"); font: mono; fontSize: 9; color: faint; maxLines: 1 }
       }
       Text {
-        text: str.open
+        text: "Open"
         font: sans
         fontSize: 11
         fontWeight: 600
@@ -3550,7 +3061,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
       }
       Text {
-        text: str.remove
+        text: "Remove"
         font: sans
         fontSize: 10
         color: dim
@@ -3578,10 +3089,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       Column {
         gap: 9
         width: 300
-        Text { text: str.chooseProject; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
+        Text { text: "Choose a project folder"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
         Text { text: projBrowse; font: mono; fontSize: 10; color: dim; maxLines: 2 }
         if len(projSuggestions) > 0 {
-          Text { text: str.fromRecentSessions; font: mono; fontSize: 9; color: faint; padding: [6, 4, 2, 4]; maxLines: 1 }
+          Text { text: "FROM RECENT SESSIONS"; font: mono; fontSize: 9; color: faint; padding: [6, 4, 2, 4]; maxLines: 1 }
           for d in projSuggestions key d {
             Row {
               fill: width
@@ -3594,7 +3105,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 haptic("light")
               }
               Text { text: d; font: mono; fontSize: 10; color: ink; weight: 1; maxLines: 1 }
-              Text { text: str.add; font: sans; fontSize: 11; fontWeight: 600; color: accent; maxLines: 1 }
+              Text { text: "Add"; font: sans; fontSize: 11; fontWeight: 600; color: accent; maxLines: 1 }
             }
           }
           Box { fill: width; height: 1; background: hair }
@@ -3615,11 +3126,11 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 haptic("light")
               }
               Text { text: ".."; font: mono; fontSize: 12; color: accent; maxLines: 1 }
-              Text { text: str.parentFolder; font: sans; fontSize: 12; color: dim; maxLines: 1 }
+              Text { text: "Parent folder"; font: sans; fontSize: 12; color: dim; maxLines: 1 }
             }
           }
           if len(projDirList) == 0 {
-            Text { text: str.noSubfolders; font: sans; fontSize: 11; color: faint; padding: [10, 12]; maxLines: 1 }
+            Text { text: "No subfolders here"; font: sans; fontSize: 11; color: faint; padding: [10, 12]; maxLines: 1 }
           } else {
             for d in projDirList key d {
               Row {
@@ -3641,7 +3152,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           gap: 8
           align: center
           Text {
-            text: str.cancel
+            text: "Cancel"
             font: sans
             fontSize: 11
             color: dim
@@ -3655,7 +3166,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             onTap: projPicking = false
           }
           Text {
-            text: contains(projects, projBrowse) ? str.alreadyAdded : str.useFolder
+            text: contains(projects, projBrowse) ? "Already added" : "Use this folder"
             font: sans
             fontSize: 11
             fontWeight: 600
@@ -3684,9 +3195,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         fill: width
         align: center
         justify: spaceBetween
-        SectionTitle { title: str.projects }
+        SectionTitle { title: "Projects" }
         Text {
-          text: str.add
+          text: "Add"
           font: sans
           fontSize: 10
           color: accent
@@ -3715,11 +3226,11 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             Column {
               weight: 1
               gap: 2
-              Text { text: str.noProjects; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
-              Text { text: str.addFolderHint; font: sans; fontSize: 10; color: dim; maxLines: 1 }
+              Text { text: "No projects yet"; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+              Text { text: "Add a folder, then Open starts a session there."; font: sans; fontSize: 10; color: dim; maxLines: 1 }
             }
             Text {
-              text: str.addFolder
+              text: "Add folder"
               font: sans
               fontSize: 10
               fontWeight: 500
@@ -3756,7 +3267,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       gap: 20
       padding: [0, 0, 0, 24]
       ProjectsSection { }
-      Text { text: str.projectsSaved(len(projects)); font: sans; fontSize: 10; color: faint; maxLines: 1 }
+      Text { text: "${len(projects)} project${len(projects) == 1 ? "" : "s"} saved on this phone"; font: sans; fontSize: 10; color: faint; maxLines: 1 }
     }
   }
 
@@ -3779,7 +3290,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         haptic("light")
       }
       Text { text: label; font: sans; fontSize: 12; color: ink; weight: 1; maxLines: 1 }
-      Text { text: on ? str.on : str.offState; font: sans; fontSize: 11; fontWeight: 600; color: on ? accent : dim; maxLines: 1 }
+      Text { text: on ? "On" : "Off"; font: sans; fontSize: 11; fontWeight: 600; color: on ? accent : dim; maxLines: 1 }
     }
   }
 
@@ -3797,31 +3308,31 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       Column {
         gap: 9
         width: 292
-        Text { text: str.customizeFace; font: sans; fontSize: 13; fontWeight: 600; color: ink; padding: [2, 4, 2, 4]; maxLines: 1 }
-        Text { text: str.customizeSubtitle; font: sans; fontSize: 9; color: dim; padding: [0, 4, 4, 4]; maxLines: 1 }
+        Text { text: "Customize face"; font: sans; fontSize: 13; fontWeight: 600; color: ink; padding: [2, 4, 2, 4]; maxLines: 1 }
+        Text { text: "Overview sections and appearance. Saved on this phone."; font: sans; fontSize: 9; color: dim; padding: [0, 4, 4, 4]; maxLines: 1 }
         Column {
           fill: width
           height: 380
           scroll: true
           gap: 4
-        Text { text: str.overviewSections; font: mono; fontSize: 9; color: faint; padding: [6, 4, 2, 4]; maxLines: 1 }
-        CockpitRow { label: str.recentSessions; key: "sessions"; on: secSessions }
-        CockpitRow { label: str.projects; key: "projects"; on: secProjects }
-        CockpitRow { label: str.configFiles; key: "config"; on: secConfig }
-        CockpitRow { label: str.serviceLabel; key: "service"; on: secService }
-        CockpitRow { label: str.usage; key: "usage"; on: secUsage }
-        CockpitRow { label: str.actionsSettings; key: "actions"; on: secActions }
-        CockpitRow { label: str.tabCounts; key: "counts"; on: showCounts }
-        CockpitRow { label: str.statusBar; key: "statusbar"; on: !hideStatusBar }
+        Text { text: "OVERVIEW SECTIONS"; font: mono; fontSize: 9; color: faint; padding: [6, 4, 2, 4]; maxLines: 1 }
+        CockpitRow { label: "Recent sessions"; key: "sessions"; on: secSessions }
+        CockpitRow { label: "Projects"; key: "projects"; on: secProjects }
+        CockpitRow { label: "Config files"; key: "config"; on: secConfig }
+        CockpitRow { label: "Service"; key: "service"; on: secService }
+        CockpitRow { label: "Usage"; key: "usage"; on: secUsage }
+        CockpitRow { label: "Actions & settings"; key: "actions"; on: secActions }
+        CockpitRow { label: "Tab counts"; key: "counts"; on: showCounts }
+        CockpitRow { label: "Status bar"; key: "statusbar"; on: !hideStatusBar }
         Box { fill: width; height: 1; background: hair }
-        Text { text: str.appearance; font: mono; fontSize: 9; color: faint; padding: [8, 4, 2, 4]; maxLines: 1 }
-        CockpitRow { label: str.frostedGlass; key: "frost"; on: frosted }
+        Text { text: "APPEARANCE"; font: mono; fontSize: 9; color: faint; padding: [8, 4, 2, 4]; maxLines: 1 }
+        CockpitRow { label: "Frosted glass"; key: "frost"; on: frosted }
         Row {
           fill: width
           align: center
           gap: 10
           padding: [7, 12]
-          Text { text: str.terminalTextSize; font: sans; fontSize: 12; color: ink; weight: 1; maxLines: 1 }
+          Text { text: "Terminal text size"; font: sans; fontSize: 12; color: ink; weight: 1; maxLines: 1 }
           
           Text {
             text: "-"
@@ -3862,7 +3373,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           align: center
           gap: 10
           padding: [7, 12]
-          Text { text: str.startTab; font: sans; fontSize: 12; color: ink; weight: 1; maxLines: 1 }
+          Text { text: "Start tab"; font: sans; fontSize: 12; color: ink; weight: 1; maxLines: 1 }
           Text {
             text: startTab
             font: mono
@@ -3881,7 +3392,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           gap: 8
           align: center
           Text {
-            text: str.copySummary
+            text: "Copy summary"
             font: sans
             fontSize: 11
             color: dim
@@ -3893,12 +3404,12 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             weight: 1
             maxLines: 1
             onTap: {
-              copy(str.summary(ver == "" ? "—" : ver, svc == "" ? str.noService : svc, modelDefault == "" ? str.autoShort : modelDefault, len(plugins), len(skills), len(projects)))
+              copy("opencode ${ver == "" ? "—" : ver} \u00b7 ${svc == "" ? "no service" : svc} \u00b7 model ${modelDefault == "" ? "auto" : modelDefault} \u00b7 ${len(plugins)} plugins \u00b7 ${len(skills)} skills \u00b7 ${len(projects)} projects")
               haptic("light")
             }
           }
           Text {
-            text: str.done
+            text: "Done"
             font: sans
             fontSize: 11
             fontWeight: 600
@@ -3923,9 +3434,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         fill: width
         align: center
         justify: spaceBetween
-        SectionTitle { title: str.configFiles }
+        SectionTitle { title: "Config files" }
         Text {
-          text: str.allFiles
+          text: "All files"
           font: sans
           fontSize: 10
           color: accent
@@ -3947,7 +3458,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         border: 1
         borderColor: hair
         if len(configFiles) == 0 {
-          Text { text: str.noConfigFilesFound; font: sans; fontSize: 10; color: dim; padding: [0, 16]; maxLines: 1 }
+          Text { text: "No config files found."; font: sans; fontSize: 10; color: dim; padding: [0, 16]; maxLines: 1 }
         } else {
           for f in configFiles.take(5) key f.path {
             Box { fill: width; height: 1; background: hair }
@@ -3962,7 +3473,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
     Column {
       fill: width
       gap: 8
-      SectionTitle { title: str.actions }
+      SectionTitle { title: "Actions" }
       Column {
         fill: width
         padding: [16, 0]
@@ -3971,13 +3482,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         frost: panelFrost
         border: 1
         borderColor: hair
-        ActionRow { label: str.editOpencodeJson; detail: str.mainConfig; action: "edit-config" }
+        ActionRow { label: "Edit opencode.json"; detail: "main config"; action: "edit-config" }
         Box { fill: width; height: 1; background: hair }
-        ActionRow { label: str.editAgentsMd; detail: str.globalInstructions; action: "edit-agents" }
+        ActionRow { label: "Edit AGENTS.md"; detail: "global instructions"; action: "edit-agents" }
         Box { fill: width; height: 1; background: hair }
-        ActionRow { label: str.openConfigFolder; detail: "~/.config/opencode"; action: "open-config" }
+        ActionRow { label: "Open config folder"; detail: "~/.config/opencode"; action: "open-config" }
         Box { fill: width; height: 1; background: hair }
-        ActionRow { label: str.reloadConfig; detail: "opencode reload"; action: "reload" }
+        ActionRow { label: "Reload configuration"; detail: "opencode reload"; action: "reload" }
       }
     }
   }
@@ -3986,7 +3497,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
     Column {
       fill: width
       gap: 8
-      SectionTitle { title: str.settings }
+      SectionTitle { title: "Settings" }
       Column {
         fill: width
         padding: [16, 0]
@@ -3995,9 +3506,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         frost: panelFrost
         border: 1
         borderColor: hair
-        SettingRow { label: str.contextPruning; value: dcpText; file: "dcp.jsonc" }
+        SettingRow { label: "Context pruning"; value: dcpText; file: "dcp.jsonc" }
         Box { fill: width; height: 1; background: hair }
-        SettingRow { label: str.notifier; value: notifText; file: "opencode-notifier.json" }
+        SettingRow { label: "Notifier"; value: notifText; file: "opencode-notifier.json" }
       }
     }
   }
@@ -4032,7 +3543,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
 
       if activeCount > 0 {
         Text {
-          spans: [{text: str.workingNow(activeCount), fontSize: 12, fontWeight: 600, color: ink}, {text: str.viewSessions, fontSize: 11, color: accent}]
+          spans: [{text: "${activeCount} session${activeCount == 1 ? "" : "s"} working now", fontSize: 12, fontWeight: 600, color: ink}, {text: "  ·  view sessions", fontSize: 11, color: accent}]
           font: sans
           fill: width
           padding: [12, 12]
@@ -4069,9 +3580,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               running = true
               haptic("light")
             }
-            Box { width: 8; height: 8; radius: 4; background: accent }
-            Text { text: str.sessionBackground; font: sans; fontSize: 12; fontWeight: 500; color: ink; weight: 1; maxLines: 1 }
-            Text { text: str.resume; font: sans; fontSize: 11; color: accent; maxLines: 1 }
+            Spinner { size: 13 }
+            Text { text: "Session running in background"; font: sans; fontSize: 12; fontWeight: 500; color: ink; weight: 1; maxLines: 1 }
+            Text { text: "Resume"; font: sans; fontSize: 11; color: accent; maxLines: 1 }
             Chevron { tint: accent; size: 10 }
           }
           StopSessionButton { compact: true }
@@ -4087,10 +3598,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           background: alpha(accent, 0.1)
           border: 1
           borderColor: alpha(accent, 0.4)
-          Text { text: str.setupFirst; font: sans; fontSize: 12; fontWeight: 600; color: ink; maxLines: 1 }
-          Text { text: str.setupBody; font: sans; fontSize: 11; color: dim; maxLines: 3 }
-          Text { text: str.setupCommand; font: mono; fontSize: 11; color: accent; maxLines: 1 }
-          Text { text: str.setupHint; font: sans; fontSize: 10; color: faint; maxLines: 1 }
+          Text { text: "Set up opencode first"; font: sans; fontSize: 12; fontWeight: 600; color: ink; maxLines: 1 }
+          Text { text: "This face shows a local opencode setup, and the opencode CLI isn't installed or isn't on PATH yet."; font: sans; fontSize: 11; color: dim; maxLines: 3 }
+          Text { text: "pacman -S opencode"; font: mono; fontSize: 11; color: accent; maxLines: 1 }
+          Text { text: "Then pull to refresh, or reopen the face."; font: sans; fontSize: 10; color: faint; maxLines: 1 }
         }
       } else if ws == null {
         Row {
@@ -4104,7 +3615,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           border: 1
           borderColor: hair
           Spinner { }
-          Text { text: str.readingConfig; font: sans; fontSize: 11; color: dim; maxLines: 1 }
+          Text { text: "Reading the opencode config"; font: sans; fontSize: 11; color: dim; maxLines: 1 }
         }
       } else if !ok {
         Row {
@@ -4114,7 +3625,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           background: alpha(accent, 0.1)
           border: 1
           borderColor: alpha(accent, 0.4)
-          Text { text: str.notAnswering; font: sans; fontSize: 11; color: ink; maxLines: 2 }
+          Text { text: "opencode is not answering · open a session to see why"; font: sans; fontSize: 11; color: ink; maxLines: 2 }
         }
       }
 
@@ -4124,7 +3635,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           align: center
           gap: 8
           Box { width: 7; height: 7; radius: 4; background: serviceUp ? accent : red }
-          Text { text: serviceUp ? str.serviceRunning : str.serviceStopped; font: sans; fontSize: 11; fontWeight: 500; color: serviceUp ? dim : red; maxLines: 1 }
+          Text { text: serviceUp ? "Service running" : "Service stopped"; font: sans; fontSize: 11; fontWeight: 500; color: serviceUp ? dim : red; maxLines: 1 }
           Text { text: "v${ver == "" ? "—" : ver}"; font: mono; fontSize: 9; color: faint; maxLines: 1 }
         }
       }
@@ -4174,7 +3685,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               ActionsSection { }
               SettingsSection { }
             }
-            OverviewMore { label: showActions ? str.showLess : str.actionsSettings }
+            OverviewMore { label: showActions ? "Show less" : "Actions & settings" }
           }
         }
       }
@@ -4189,10 +3700,10 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       onPull: refresh()
       gap: 14
       padding: [0, 0, 0, 24]
-      Text { text: str.agentsHint; font: sans; fontSize: 11; color: dim; maxLines: 2 }
+      Text { text: "Tap an agent to read it in full · Copy id gives the id for --agent."; font: sans; fontSize: 11; color: dim; maxLines: 2 }
 
       if len(primaryAgents) > 0 {
-        SectionTitle { title: str.primary; note: str(len(primaryAgents)) }
+        SectionTitle { title: "Primary"; note: str(len(primaryAgents)) }
         Column {
           fill: width
           padding: [16, 0]
@@ -4209,7 +3720,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       }
 
       if len(subAgents) > 0 {
-        SectionTitle { title: str.subagents; note: str(len(subAgents)) }
+        SectionTitle { title: "Subagents"; note: str(len(subAgents)) }
         Column {
           fill: width
           padding: [16, 0]
@@ -4226,7 +3737,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
       }
 
       if len(internalAgents) > 0 {
-        SectionTitle { title: str.internalTitle; note: str.hiddenFromPicker }
+        SectionTitle { title: "Internal"; note: "hidden from the picker" }
         Column {
           fill: width
           padding: [16, 0]
@@ -4252,8 +3763,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           frost: panelFrost
           border: 1
           borderColor: hair
-          Text { text: str.noAgents; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
-          Text { text: str.noAgentsHint; font: sans; fontSize: 10; color: dim; maxLines: 2 }
+          Text { text: "No agents reported"; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+          Text { text: "Check that opencode is installed and its config loads."; font: sans; fontSize: 10; color: dim; maxLines: 2 }
         }
       }
     }
@@ -4270,11 +3781,11 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         fill: width
         align: center
         gap: 8
-        Text { text: str.pluginsCount(len(pluginsOn), len(pluginsOff)); font: sans; fontSize: 11; color: dim; weight: 1; maxLines: 2 }
+        Text { text: "${len(pluginsOn)} active · ${len(pluginsOff)} off"; font: sans; fontSize: 11; color: dim; weight: 1; maxLines: 2 }
         Row {
           align: center
           Text {
-            text: str.addPlugin
+            text: "Add plugin"
             font: sans
             fontSize: 10
             fontWeight: 500
@@ -4303,8 +3814,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             Column {
               gap: 9
               width: 292
-              Text { text: str.addPackagePlugin; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
-              Text { text: str.addPluginBody; font: sans; fontSize: 10; color: dim; maxLines: 3 }
+              Text { text: "Add a package plugin"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
+              Text { text: "An npm package, as opencode plugin add takes it. opencode installs it and writes it to opencode.json."; font: sans; fontSize: 10; color: dim; maxLines: 3 }
               Input {
                 text: pluginSpec
                 placeholder: "@scope/plugin@latest"
@@ -4322,7 +3833,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 onSubmit: {
                   let spec = trim(pluginSpec)
                   if spec != "" {
-                    pluginMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} plugin-add ${sh(spec)} 2>&1")
+                    pluginMsg = run("python3 -c ${sh(managePy)} plugin-add ${sh(spec)} 2>&1")
                     refresh()
                   }
                   pluginAdd = false
@@ -4334,7 +3845,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 gap: 8
                 align: center
                 Text {
-                  text: str.cancel
+                  text: "Cancel"
                   font: sans
                   fontSize: 11
                   color: dim
@@ -4351,7 +3862,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                   }
                 }
                 Text {
-                  text: str.addPlugin
+                  text: "Add plugin"
                   font: sans
                   fontSize: 11
                   fontWeight: 500
@@ -4364,7 +3875,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                   onTap: {
                     let spec = trim(pluginSpec)
                     if spec != "" {
-                      pluginMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} plugin-add ${sh(spec)} 2>&1")
+                      pluginMsg = run("python3 -c ${sh(managePy)} plugin-add ${sh(spec)} 2>&1")
                       refresh()
                     }
                     pluginAdd = false
@@ -4393,7 +3904,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Box { width: 2; height: 16; radius: 1; background: accent }
           Text { text: pluginMsg; font: sans; fontSize: 10; color: ink; weight: 1; maxLines: 4 }
           Text {
-            text: str.dismiss
+            text: "Dismiss"
             font: sans
             fontSize: 9
             padding: [8, 11]
@@ -4413,7 +3924,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         scroll: true
         onPull: refresh()
         gap: 14
-        SectionTitle { title: str.activePlugins; note: str(len(pluginsOn)) }
+        SectionTitle { title: "Active plugins"; note: str(len(pluginsOn)) }
         Column {
           fill: width
           padding: [16, 0]
@@ -4426,8 +3937,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             Column {
               gap: 3
               padding: [0, 16]
-              Text { text: str.noActivePlugins; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
-              Text { text: str.noActivePluginsHint; font: sans; fontSize: 10; color: dim; maxLines: 2 }
+              Text { text: "No active plugins"; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+              Text { text: "Add one with the package name above, or activate a deactivated one below."; font: sans; fontSize: 10; color: dim; maxLines: 2 }
             }
           } else {
             for p in pluginsOn key p.id {
@@ -4438,7 +3949,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
 
         if len(pluginsOff) > 0 {
-          SectionTitle { title: str.deactivated; note: str(len(pluginsOff)) }
+          SectionTitle { title: "Deactivated"; note: str(len(pluginsOff)) }
           Column {
             fill: width
             padding: [16, 0]
@@ -4469,7 +3980,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         gap: 8
         Input {
           text: q
-          placeholder: str.searchSkills
+          placeholder: "Search skills"
           font: sans
           fontSize: 12
           color: ink
@@ -4484,7 +3995,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
         if q != "" {
           Text {
-            text: str.clear
+            text: "Clear"
             font: sans
             fontSize: 10
             color: dim
@@ -4505,11 +4016,11 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         fill: width
         align: center
         gap: 8
-        Text { text: str.skillsFound(len(found), len(skills)); font: sans; fontSize: 10; color: dim; weight: 1; maxLines: 1 }
+        Text { text: "${len(found)} of ${len(skills)} skills"; font: sans; fontSize: 10; color: dim; weight: 1; maxLines: 1 }
         Row {
           align: center
           Text {
-            text: str.newSkill
+            text: "New skill"
             font: sans
             fontSize: 10
             fontWeight: 500
@@ -4539,11 +4050,11 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             Column {
               gap: 9
               width: 292
-              Text { text: str.newSkill; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
-              Text { text: str.newSkillBody; font: sans; fontSize: 10; color: dim; maxLines: 3 }
+              Text { text: "New skill"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
+              Text { text: "Creates a SKILL.md with the description opencode matches on, then opens it in the editor."; font: sans; fontSize: 10; color: dim; maxLines: 3 }
               Input {
                 text: skillName
-                placeholder: str.skillNamePlaceholder
+                placeholder: "skill-name"
                 font: mono
                 fontSize: 11
                 color: ink
@@ -4558,7 +4069,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               }
               Input {
                 text: skillDesc
-                placeholder: str.skillDescPlaceholder
+                placeholder: "when should opencode use it?"
                 font: sans
                 fontSize: 11
                 color: ink
@@ -4572,7 +4083,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 onSubmit: {
                   let name = trim(skillName)
                   if name != "" {
-                    skillMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} skill-add ${sh(name)} --description ${sh(trim(skillDesc))} --edit 2>&1")
+                    skillMsg = run("python3 -c ${sh(managePy)} skill-add ${sh(name)} --description ${sh(trim(skillDesc))} --edit 2>&1")
                     refresh()
                   }
                   skillAdd = false
@@ -4585,7 +4096,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 gap: 8
                 align: center
                 Text {
-                  text: str.cancel
+                  text: "Cancel"
                   font: sans
                   fontSize: 11
                   color: dim
@@ -4603,7 +4114,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                   }
                 }
                 Text {
-                  text: str.createSkill
+                  text: "Create skill"
                   font: sans
                   fontSize: 11
                   fontWeight: 500
@@ -4616,7 +4127,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                   onTap: {
                     let name = trim(skillName)
                     if name != "" {
-                      skillMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} skill-add ${sh(name)} --description ${sh(trim(skillDesc))} --edit 2>&1")
+                      skillMsg = run("python3 -c ${sh(managePy)} skill-add ${sh(name)} --description ${sh(trim(skillDesc))} --edit 2>&1")
                       refresh()
                     }
                     skillAdd = false
@@ -4631,7 +4142,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           }
         }
         Text {
-          text: str.openFolder
+          text: "Open folder"
           font: sans
           fontSize: 10
           color: accent
@@ -4657,7 +4168,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Box { width: 2; height: 16; radius: 1; background: accent }
           Text { text: skillMsg; font: sans; fontSize: 10; color: ink; weight: 1; maxLines: 4 }
           Text {
-            text: str.dismiss
+            text: "Dismiss"
             font: sans
             fontSize: 9
             padding: [8, 11]
@@ -4685,8 +4196,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             frost: panelFrost
             border: 1
             borderColor: hair
-            Text { text: q == "" ? str.noSkills : str.noSkillsMatch(q); font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
-            Text { text: q == "" ? str.noSkillsHint : str.noSkillsMatchHint; font: sans; fontSize: 10; color: dim; maxLines: 2 }
+            Text { text: q == "" ? "No skills installed" : "No skills match \"${q}\""; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+            Text { text: q == "" ? "Use New skill to make one, or add a skill folder under ~/.config/opencode/skills." : "Try a shorter word, or clear the search."; font: sans; fontSize: 10; color: dim; maxLines: 2 }
           }
         } else {
           Grid {
@@ -4715,7 +4226,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         gap: 8
         Input {
           text: mq
-          placeholder: str.searchModels
+          placeholder: "Search models"
           font: sans
           fontSize: 12
           color: ink
@@ -4730,7 +4241,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
         if mq != "" {
           Text {
-            text: str.clear
+            text: "Clear"
             font: sans
             fontSize: 10
             color: dim
@@ -4747,7 +4258,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           }
         }
       }
-      Text { text: str.modelsFound(len(foundModels), len(models)); font: sans; fontSize: 11; color: dim; maxLines: 2 }
+      Text { text: "${len(foundModels)} of ${len(models)} models · tap a name to copy it, Use to make it the default"; font: sans; fontSize: 11; color: dim; maxLines: 2 }
       if modelMsg != "" {
         Row {
           fill: width
@@ -4762,7 +4273,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Box { width: 2; height: 16; radius: 1; background: accent }
           Text { text: modelMsg; font: sans; fontSize: 10; color: ink; weight: 1; maxLines: 4 }
           Text {
-            text: str.dismiss
+            text: "Dismiss"
             font: sans
             fontSize: 9
             padding: [8, 11]
@@ -4795,8 +4306,8 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           frost: panelFrost
           border: 1
           borderColor: hair
-          Text { text: mq == "" ? str.noModels : str.noModelsMatch; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
-          Text { text: mq == "" ? str.noModelsHint : str.noModelsMatchHint; font: sans; fontSize: 10; color: dim; maxLines: 2 }
+          Text { text: mq == "" ? "No models reported" : "No models match"; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+          Text { text: mq == "" ? "Check the provider in opencode.json, then reload." : "Clear the search to see all models again."; font: sans; fontSize: 10; color: dim; maxLines: 2 }
         }
       }
     }
@@ -4816,7 +4327,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         gap: 8
         Input {
           text: fq
-          placeholder: str.searchConfigFiles
+          placeholder: "Search config files"
           font: sans
           fontSize: 12
           color: ink
@@ -4831,7 +4342,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
         if fq != "" {
           Text {
-            text: str.clear
+            text: "Clear"
             font: sans
             fontSize: 10
             color: dim
@@ -4853,7 +4364,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         wrap: true
         gap: 7
         Text {
-          text: str.openConfigFolder
+          text: "Open config folder"
           font: sans
           fontSize: 10
           color: dim
@@ -4869,7 +4380,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           }
         }
         Text {
-          text: str.reloadConfig
+          text: "Reload configuration"
           font: sans
           fontSize: 10
           color: dim
@@ -4886,7 +4397,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
       }
 
-      SectionTitle { title: str.configuration; note: str(len(foundConfigFiles)) }
+      SectionTitle { title: "Configuration"; note: str(len(foundConfigFiles)) }
       Column {
         fill: width
         padding: [16, 0]
@@ -4896,7 +4407,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         border: 1
         borderColor: hair
         if len(foundConfigFiles) == 0 {
-          Text { text: fq == "" ? str.noConfigFilesFound : str.noConfigFilesMatch; font: sans; fontSize: 10; color: dim; padding: [0, 16]; maxLines: 1 }
+          Text { text: fq == "" ? "No config files found." : "No config files match."; font: sans; fontSize: 10; color: dim; padding: [0, 16]; maxLines: 1 }
         } else {
           for f in foundConfigFiles key f.path {
             Box { fill: width; height: 1; background: hair }
@@ -4919,7 +4430,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Box { width: 2; height: 16; radius: 1; background: accent }
           Text { text: restoreMsg; font: sans; fontSize: 10; color: ink; weight: 1; maxLines: 4 }
           Text {
-            text: str.dismiss
+            text: "Dismiss"
             font: sans
             fontSize: 9
             padding: [8, 11]
@@ -4933,7 +4444,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         }
       }
       if len(foundBackupFiles) > 0 {
-        SectionTitle { title: str.backups; note: str(len(foundBackupFiles)) }
+        SectionTitle { title: "Backups"; note: str(len(foundBackupFiles)) }
         Column {
           fill: width
           padding: [16, 0]
@@ -4958,9 +4469,9 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             frost: panelFrost
             border: 1
             borderColor: hair
-            Text { text: str.restoreBackup; font: sans; fontSize: 11; fontWeight: 500; color: ink; weight: 1; maxLines: 1 }
+            Text { text: "Restore the last managed backup"; font: sans; fontSize: 11; fontWeight: 500; color: ink; weight: 1; maxLines: 1 }
             Text {
-              text: str.restore
+              text: "Restore"
               font: sans
               fontSize: 10
               fontWeight: 500
@@ -4989,13 +4500,13 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               Column {
                 gap: 9
                 width: 286
-                Text { text: str.restoreQ; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
-                Text { text: str.restoreBody; font: sans; fontSize: 10; color: dim; maxLines: 5 }
+                Text { text: "Restore opencode.json?"; font: sans; fontSize: 13; fontWeight: 600; color: ink; maxLines: 1 }
+                Text { text: "It replaces the current config with the backup taken before the last managed change. The current file is saved as opencode.json.before-restore. Deactivated plugins and deleted skills are not undone."; font: sans; fontSize: 10; color: dim; maxLines: 5 }
                 Row {
                   gap: 8
                   align: center
                   Text {
-                    text: str.cancel
+                    text: "Cancel"
                     font: sans
                     fontSize: 11
                     color: dim
@@ -5012,7 +4523,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                     }
                   }
                   Text {
-                    text: str.restore
+                    text: "Restore"
                     font: sans
                     fontSize: 11
                     fontWeight: 500
@@ -5023,7 +4534,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                     weight: 1
                     maxLines: 1
                     onTap: {
-                      restoreMsg = run("AW_LANG=${sh(lang())} python3 -c ${sh(managePy)} config-restore 2>&1")
+                      restoreMsg = run("python3 -c ${sh(managePy)} config-restore 2>&1")
                       refresh()
                       restoreAsk = false
                       haptic("medium")
@@ -5036,7 +4547,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           }
         }
       }
-      Text { text: str.serviceManaged; font: sans; fontSize: 9; color: faint; maxLines: 2 }
+      Text { text: "service.json and the notifier state are managed by opencode."; font: sans; fontSize: 9; color: faint; maxLines: 2 }
     }
   }
 
@@ -5080,7 +4591,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
                 haptic("light")
               }
               Chevron { back: true; tint: ink; size: 11 }
-              Text { text: str.workspace; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
+              Text { text: "Workspace"; font: sans; fontSize: 12; fontWeight: 500; color: ink; maxLines: 1 }
             }
             StopSessionButton { }
             Row {
@@ -5090,6 +4601,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
               justify: center
               radius: 14 * corners
               background: alpha(surface, 0.85)
+              frost: panelFrost
               border: 1
               borderColor: alpha(ink, 0.22)
               scale: fontPressed ? 0.92 : 1
@@ -5111,6 +4623,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             justify: center
             radius: 14 * corners
             background: alpha(surface, 0.85)
+            frost: panelFrost
             border: 1
             borderColor: alpha(ink, 0.22)
             scale: barPressed ? 0.92 : 1
@@ -5135,59 +4648,52 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
 
       // The sidebar: identity, sections, and the state of the service.
       Column {
-        width: slimView ? 176 : 228
+        width: 228
         fill: height
         gap: 0
-        padding: slimView ? [10, 12, 8, 8] : lowView ? [20, 14, 16, 10] : [20, 22, 16, 16]
+        padding: [20, 22, 16, 16]
         background: alpha(surface, 0.3)
         frost: panelFrost
 
         Row {
           align: center
           gap: 11
-          padding: [0, 0, 0, lowView ? 10 : 24]
-          LogoMark { size: slimView ? 28 : 38 }
+          padding: [0, 0, 0, 24]
+          LogoMark { size: 38 }
           Column {
             gap: 1
-            Text { text: "agent workspace"; font: sans; fontSize: slimView ? 13 : 15; fontWeight: 700; color: ink; letterSpacing: -0.2; maxLines: 1 }
-            Text { text: str.opencodeConfig; font: mono; fontSize: 9; color: faint; letterSpacing: 1; maxLines: 1 }
+            Text { text: "agent workspace"; font: sans; fontSize: 15; fontWeight: 700; color: ink; letterSpacing: -0.2; maxLines: 1 }
+            Text { text: "OPENCODE CONFIG"; font: mono; fontSize: 9; color: faint; letterSpacing: 1; maxLines: 1 }
           }
         }
 
-        Column {
-          weight: 1
-          fill: width
-          scroll: true
-          gap: 0
-          Nav { tabName: "overview"; label: str.overview }
-          Nav { tabName: "sessions"; label: str.sessions; count: showCounts ? sessionsLabel : "" }
-          Nav { tabName: "projects"; label: str.projects; count: showCounts ? str(len(projects)) : "" }
-          Nav { tabName: "agents"; label: str.agents; count: showCounts ? str(len(agents)) : "" }
-          Nav { tabName: "plugins"; label: str.plugins; count: showCounts ? str(len(plugins)) : "" }
-          Nav { tabName: "skills"; label: str.skills; count: showCounts ? str(len(skills)) : "" }
-          Nav { tabName: "models"; label: str.models; count: showCounts ? str(len(models)) : "" }
-          Nav { tabName: "files"; label: str.files; count: showCounts ? str(len(configFiles)) : "" }
-        }
-        // The overview says how the service is doing too, so a low screen leaves it out here.
-        if !lowView {
-          Box { fill: width; height: 1; background: hair }
-          Spacer { height: 12 }
-          Text {
-            spans: [{text: "●  ", fontSize: 9, color: serviceUp ? accent : red}, {text: serviceUp ? str.serviceRunning : str.serviceStopped, fontSize: 11, fontWeight: 600, color: ink}]
-            font: sans
-            padding: [9, 6]
-            radius: 20 * corners
-            background: serviceUp ? accentSoft : alpha(red, 0.1)
-            border: 1
-            borderColor: serviceUp ? accentLine : alpha(red, 0.3)
-            maxLines: 1
-          }
-          Text { text: svc == "" ? str.noService : replace(svc, "http://", ""); font: mono; fontSize: 9; color: faint; padding: [0, 4, 0, 0]; maxLines: 1 ; onTap: { if serviceUp { copy(svc); haptic("light") } } }
-          Text { text: str.versionUpdated(ver, refreshed); font: mono; fontSize: 9; color: faint; maxLines: 2 }
-          Spacer { height: 10 }
-        }
+        Nav { tabName: "overview"; label: "Overview" }
+        Nav { tabName: "sessions"; label: "Sessions"; count: showCounts ? sessionsLabel : "" }
+        Nav { tabName: "projects"; label: "Projects"; count: showCounts ? str(len(projects)) : "" }
+        Nav { tabName: "agents"; label: "Agents"; count: showCounts ? str(len(agents)) : "" }
+        Nav { tabName: "plugins"; label: "Plugins"; count: showCounts ? str(len(plugins)) : "" }
+        Nav { tabName: "skills"; label: "Skills"; count: showCounts ? str(len(skills)) : "" }
+        Nav { tabName: "models"; label: "Models"; count: showCounts ? str(len(models)) : "" }
+        Nav { tabName: "files"; label: "Files"; count: showCounts ? str(len(configFiles)) : "" }
+
+        Spacer { weight: 1 }
+        Box { fill: width; height: 1; background: hair }
+        Spacer { height: 12 }
         Text {
-          text: str.customize
+          spans: [{text: "●  ", fontSize: 9, color: serviceUp ? accent : red}, {text: serviceUp ? "Service running" : "Service stopped", fontSize: 11, fontWeight: 600, color: ink}]
+          font: sans
+          padding: [9, 6]
+          radius: 20 * corners
+          background: serviceUp ? accentSoft : alpha(red, 0.1)
+          border: 1
+          borderColor: serviceUp ? accentLine : alpha(red, 0.3)
+          maxLines: 1
+        }
+        Text { text: svc == "" ? "no service" : replace(svc, "http://", ""); font: mono; fontSize: 9; color: faint; padding: [0, 4, 0, 0]; maxLines: 1 ; onTap: { if serviceUp { copy(svc); haptic("light") } } }
+        Text { text: "v${ver == "" ? "—" : ver} · updated ${refreshed}"; font: mono; fontSize: 9; color: faint; maxLines: 2 }
+        Spacer { height: 10 }
+        Text {
+          text: "Customize"
           font: sans
           fontSize: 10
           color: dim
@@ -5224,18 +4730,18 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           fill: width
           align: center
           gap: 12
-          padding: lowView ? [slimView ? 14 : 26, 12, slimView ? 14 : 26, 10] : [26, 24, 26, 18]
+          padding: [26, 24, 26, 18]
           background: panel
           frost: panelFrost
 
           Column {
             weight: 1
             gap: 3
-            Text { text: tabTitle; font: sans; fontSize: slimView ? 20 : 26; fontWeight: 700; color: ink; letterSpacing: -0.5; maxLines: 1 }
+            Text { text: tabTitle; font: sans; fontSize: 26; fontWeight: 700; color: ink; letterSpacing: -0.5; maxLines: 1 }
             Text { text: tabNote; font: sans; fontSize: 11; color: dim; maxLines: 1 }
           }
           Text {
-            text: slimView ? str.lastShort : str.continueLast
+            text: "Continue last"
             font: sans
             fontSize: 11
             color: accent
@@ -5259,7 +4765,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           }
           if started {
             Text {
-              text: str.newSession
+              text: "New session"
               font: sans
               fontSize: 11
               fontWeight: 500
@@ -5283,7 +4789,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
             }
           }
           Text {
-            text: str.refresh
+            text: "Refresh"
             font: sans
             fontSize: 11
             color: dim
@@ -5309,7 +4815,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         Column {
           weight: 1
           fill: width
-          padding: lowView ? [slimView ? 14 : 26, 12, slimView ? 14 : 26, 0] : [26, 24, 26, 0]
+          padding: [26, 24, 26, 0]
           if tab == "overview" {
             Overview { }
           } else if tab == "projects" {
@@ -5348,15 +4854,15 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         Column {
           weight: 1
           gap: 1
-          Text { text: "agent workspace"; font: sans; fontSize: (tileWidth ?? 400) < 360 ? 13 : 15; fontWeight: 700; color: ink; letterSpacing: -0.2; maxLines: 1 }
+          Text { text: "agent workspace"; font: sans; fontSize: 15; fontWeight: 700; color: ink; letterSpacing: -0.2; maxLines: 1 }
           Text {
-            spans: [{text: "● ", fontSize: 7, color: serviceUp ? accent : red}, {text: str.serviceStatus(serviceUp, ver), fontSize: 9, color: faint}]
+            spans: [{text: "● ", fontSize: 7, color: serviceUp ? accent : red}, {text: "${serviceUp ? "service up" : "service down"} · v${ver == "" ? "—" : ver}", fontSize: 9, color: faint}]
             font: mono
             maxLines: 1
           }
         }
         Text {
-          text: started ? str.newShort : str.lastShort
+          text: started ? "New" : "Last"
           font: sans
           fontSize: started ? 11 : 10
           fontWeight: 500
@@ -5395,14 +4901,14 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
         padding: [16, 0, 16, 6]
         background: panel
         frost: panelFrost
-        Chip { tabName: "overview"; label: str.overview }
-        Chip { tabName: "sessions"; label: str.sessions; count: showCounts ? sessionsLabel : "" }
-        Chip { tabName: "projects"; label: str.projects; count: showCounts ? str(len(projects)) : "" }
-        Chip { tabName: "agents"; label: str.agents; count: showCounts ? str(len(agents)) : "" }
-        Chip { tabName: "plugins"; label: str.plugins; count: showCounts ? str(len(plugins)) : "" }
-        Chip { tabName: "skills"; label: str.skills; count: showCounts ? str(len(skills)) : "" }
-        Chip { tabName: "models"; label: str.models; count: showCounts ? str(len(models)) : "" }
-        Chip { tabName: "files"; label: str.files; count: showCounts ? str(len(configFiles)) : "" }
+        Chip { tabName: "overview"; label: "Overview" }
+        Chip { tabName: "sessions"; label: "Sessions"; count: showCounts ? sessionsLabel : "" }
+        Chip { tabName: "projects"; label: "Projects"; count: showCounts ? str(len(projects)) : "" }
+        Chip { tabName: "agents"; label: "Agents"; count: showCounts ? str(len(agents)) : "" }
+        Chip { tabName: "plugins"; label: "Plugins"; count: showCounts ? str(len(plugins)) : "" }
+        Chip { tabName: "skills"; label: "Skills"; count: showCounts ? str(len(skills)) : "" }
+        Chip { tabName: "models"; label: "Models"; count: showCounts ? str(len(models)) : "" }
+        Chip { tabName: "files"; label: "Files"; count: showCounts ? str(len(configFiles)) : "" }
       }
 
       Row {
@@ -5417,7 +4923,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           Text { text: tabNote; font: sans; fontSize: 11; color: dim; maxLines: 2 }
         }
         Text {
-          text: str.customize
+          text: "Customize"
           font: sans
           fontSize: 10
           color: dim
@@ -5441,7 +4947,7 @@ tr("Restored opencode.json from its managed backup. The old file is at opencode.
           CockpitMenu { }
         }
         Text {
-          text: str.refresh
+          text: "Refresh"
           font: sans
           fontSize: 10
           color: dim

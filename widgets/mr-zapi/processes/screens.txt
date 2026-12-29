@@ -1,3 +1,0 @@
-# The tile, then the full-screen process manager.
-wait = 0
-screen = true

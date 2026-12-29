@@ -11,7 +11,7 @@ face "sleeve" {
   meta {
     owl: 24
     description: "A fifties record sleeve of a home page: time on side A or B, date, a VU battery meter, an album cover of guitars and a record, what's playing, search and apps as record labels"
-    version: "2.0.3"
+    version: "2.0.1"
     license: "MIT"
     category: "media"
   }
@@ -57,9 +57,8 @@ face "sleeve" {
   // The cover's colourway; a tap on it prints the next one.
   state look = 0 persist
 
-  // Not named "serif": that word is the launcher's own font name and would win over this file.
-  let display = "https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf"
-  let displayItalic = "https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf"
+  let serif = "https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Regular.ttf"
+  let serifItalic = "https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/DMSerifDisplay-Italic.ttf"
   let sans = "https://raw.githubusercontent.com/google/fonts/main/ofl/josefinsans/JosefinSans%5Bwght%5D.ttf"
   let kraft = #E8DCC3
   let cream = #F7F0E1
@@ -71,22 +70,15 @@ face "sleeve" {
   // The middle of a capital in a Canvas text() sits this much of its size under the y it's given.
   let sink = 0.045
 
-  // On a tablet the page is laid out for a screen zoom times smaller and drawn zoom times larger.
-  let zoom = clamp(min(min(tileWidth ?? 412, tileHeight ?? 915) / 570, max(tileWidth ?? 412, tileHeight ?? 915) / 860), 1, 1.6)
-  let W = (tileWidth ?? 412) / zoom
-  let H = (tileHeight ?? 915) / zoom
-  let padT = screenTop / zoom
-  let padL = screenLeft / zoom
-  let padR = screenRight / zoom
-  let padB = screenInset / zoom
-  let innerW = W - 32 - padL - padR
+  let W = tileWidth ?? 412
+  let H = tileHeight ?? 915
+  let innerW = W - 32 - screenLeft - screenRight
   let wide = W > H
   // Sideways the sleeve opens like a gatefold: the cover on the left, the deck and the labels on the right.
   let halfW = wide ? floor((innerW - 20) / 2) : innerW
   let short = !wide && H < 760
-  let tight = wide && H < 400
   // As big as the room left of the weekday, date and meter allows: "00:00" is about 2.35 of its size wide.
-  let timeSize = clamp(round(min(halfW * 0.23, (halfW - (bat.charging ? 206 : 180)) / 2.35, wide ? H * 0.17 : 104)), bat.charging ? 43 : 52, 104)
+  let timeSize = clamp(round(min(halfW * 0.23, (halfW - 180) / 2.35, wide ? H * 0.17 : 104)), 52, 104)
 
   // The cover's teal, rust, cream and woods, in three printings.
   let looks = [
@@ -137,15 +129,15 @@ face "sleeve" {
         gap: 0
         weight: 1
         onTap: if clockApp != null { androidApp(clockApp.key) }
-        if !tight { Text { text: upper(morning ? str.sideA : str.sideB); font: sans; fontSize: 12; fontWeight: 600; letterSpacing: 3; color: rust } }
-        Text { text: fmtTime(now, "HH:mm"); font: display; fontSize: timeSize; color: umber; maxLines: 1 }
+        Text { text: upper(morning ? str.sideA : str.sideB); font: sans; fontSize: 12; fontWeight: 600; letterSpacing: 3; color: rust }
+        Text { text: fmtTime(now, "HH:mm"); font: serif; fontSize: timeSize; color: umber; maxLines: 1 }
       }
       Column {
         gap: 4
         align: end
         padding: [0, 0, 0, timeSize * 0.16]
         onTap: if calApp != null { androidApp(calApp.key) }
-        Text { text: fmtTime(now, "EEEE"); font: displayItalic; fontSize: 26; color: umber; maxLines: 1; align: end }
+        Text { text: fmtTime(now, "EEEE"); font: serifItalic; fontSize: 26; color: umber; maxLines: 1; align: end }
         Text { text: upper(fmtTime(now, "d MMMM yyyy")); font: sans; fontSize: 10.5; fontWeight: 600; letterSpacing: 1.6; color: umber; maxLines: 1; align: end }
         Row {
           gap: 6
@@ -157,7 +149,7 @@ face "sleeve" {
               path([[7, 0], [1, 9], [5, 9], [3, 16], [9, 6], [5, 6], [8, 0]], closed: true, fill: teal)
             }
           }
-          Text { text: "${round(level)}%"; font: display; fontSize: 20; color: umber }
+          Text { text: "${round(level)}%"; font: serif; fontSize: 20; color: umber }
           Meter { }
         }
       }
@@ -414,7 +406,7 @@ face "sleeve" {
         let sy = h - sr - 8
         circle(sx, sy, sr, fill: umber)
         circle(sx, sy, sr - 2.5, stroke: cream, width: 1)
-        text("33⅓", sx, sy - sr * 0.14 - sink * sr * 0.62, size: sr * 0.62, font: display, align: center, color: cream)
+        text("33⅓", sx, sy - sr * 0.14 - sink * sr * 0.62, size: sr * 0.62, font: serif, align: center, color: cream)
         text("RPM", sx, sy + sr * 0.42, size: sr * 0.3, font: sans, fontWeight: 600, letterSpacing: 1, align: center, color: rust)
           }
       }
@@ -454,7 +446,7 @@ face "sleeve" {
     Column {
       fill: width
       gap: 10
-      padding: tight ? 8 : 12
+      padding: 12
       background: cream
       radius: 10
       Row {
@@ -462,7 +454,7 @@ face "sleeve" {
         fill: width
         align: center
         Box {
-          size: tight ? 44 : 54
+          size: 54
           radius: 6
           clip: true
           background: #DCCFB4
@@ -484,7 +476,7 @@ face "sleeve" {
           weight: 1
           onTap: media("open")
           Text { text: upper(!has ? (mp.available == false ? str.allowHint : str.playHint) : playing ? str.nowSpinning : str.paused); font: sans; fontSize: 9.5; fontWeight: 600; letterSpacing: 2; color: rust; maxLines: 1 }
-          Text { text: has ? mp.title : mp.available == false ? str.allowMusic : str.nothingPlaying; font: display; fontSize: 19; color: umber; maxLines: 1 }
+          Text { text: has ? mp.title : mp.available == false ? str.allowMusic : str.nothingPlaying; font: serif; fontSize: 19; color: umber; maxLines: 1 }
           if has {
             Text { text: mp.artist ?? mp.app ?? ""; font: sans; fontSize: 12; fontWeight: 400; color: alpha(umber, 0.75); maxLines: 1 }
           }
@@ -524,7 +516,7 @@ face "sleeve" {
   // A search pill that opens the drawer with its keyboard up.
   component Search() {
     Row {
-      height: tight ? 40 : 46
+      height: 46
       fill: width
       gap: 12
       align: center
@@ -554,7 +546,7 @@ face "sleeve" {
       onTap: if a != null { androidApp(a.key) }
       if a != null {
         Box {
-          size: tight ? 44 : 50
+          size: 50
           align: center
           Canvas {
             let c = width / 2
@@ -565,7 +557,7 @@ face "sleeve" {
           if a.mask != null && a.hasIcon != false {
             Image { src: a.mask; tint: i % 4 == 2 ? umber : cream; size: 22; label: a.label }
           } else {
-            Text { text: upper(a.initials ?? sub(a.name, 0, 1)); font: display; fontSize: 18; color: i % 4 == 2 ? umber : cream }
+            Text { text: upper(a.initials ?? sub(a.name, 0, 1)); font: serif; fontSize: 18; color: i % 4 == 2 ? umber : cream }
           }
           if a.dot == true {
             Box { size: 10; radius: 5; background: i % 4 == 0 ? umber : rust; offset: [17, -17] }
@@ -576,52 +568,41 @@ face "sleeve" {
     }
   }
 
-  Box {
-    fill: true
-    align: center
-    Box {
-      width: W
-      height: H
-      scale: zoom
-      if wide {
-        Row {
-          fill: true
-          gap: 20
-          padding: [16 + padL, padT + 6, 16 + padR, padB + 8]
-          Column { width: halfW; fill: height; Cover { } }
-          Column {
-            weight: 1
-            fill: height
-            gap: tight ? 5 : 8
-            Header { }
-            Spacer { weight: 1 }
-            Music { }
-            for r in range(H > 500 ? 2 : 1) {
-              Row {
-                gap: 4
-                fill: width
-                for c in range(4) { Label { a: top[r * 4 + c]; i: c } }
-              }
-            }
-            Search { }
-          }
-        }
-      } else {
+  if wide {
+    Row {
+      fill: true
+      gap: 20
+      padding: [16 + screenLeft, screenTop + 6, 16 + screenRight, screenInset + 8]
+      Column { width: halfW; fill: height; Cover { } }
       Column {
-        fill: true
-        gap: short ? 10 : 14
-        padding: [16 + padL, padT + 10, 16 + padR, padB + 12]
+        weight: 1
+        fill: height
+        gap: 8
         Header { }
-        Cover { }
+        Spacer { weight: 1 }
         Music { }
-        Search { }
-        for r in range(short ? 1 : 2) {
-          Row {
-            gap: 4
-            fill: width
-            for c in range(4) { Label { a: top[r * 4 + c]; i: r * 4 + c } }
-          }
+        Row {
+          gap: 4
+          fill: width
+          for c in range(4) { Label { a: top[c]; i: c } }
         }
+        Search { }
+      }
+    }
+  } else {
+  Column {
+    fill: true
+    gap: short ? 10 : 14
+    padding: [16 + screenLeft, screenTop + 10, 16 + screenRight, screenInset + 12]
+    Header { }
+    Cover { }
+    Music { }
+    Search { }
+    for r in range(short ? 1 : 2) {
+      Row {
+        gap: 4
+        fill: width
+        for c in range(4) { Label { a: top[r * 4 + c]; i: r * 4 + c } }
       }
     }
   }

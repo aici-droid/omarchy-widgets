@@ -1,3 +1,0 @@
-# Live tile (default size), then the full summary & controls sheet (scripts/store-previews.sh).
-screen = false
-screen = true

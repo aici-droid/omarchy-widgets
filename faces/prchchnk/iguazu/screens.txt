@@ -1,3 +1,0 @@
-# The favorites, then the names under one letter.
-wait = 0
-letter = "C"; reveal = 1

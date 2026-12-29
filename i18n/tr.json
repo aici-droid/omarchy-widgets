@@ -1,21 +1,5 @@
 {
   "widgets": {
-    "2smallblls/ai-axolotl": {
-      "name": "yapay zekâ aksolotl",
-      "description": "Kullanım sınırları akvaryumdaki bir aksolotl olarak: Claude, ChatGPT (Codex), Gemini (Antigravity), GitHub Copilot, Cursor veya OpenCode Go",
-      "source": {
-        "name": "ai axolotl",
-        "description": "Usage limits as an axolotl in a fishbowl: Claude, ChatGPT (Codex), Gemini (Antigravity), GitHub Copilot, Cursor or OpenCode Go"
-      }
-    },
-    "2smallblls/t-300": {
-      "name": "T-300",
-      "description": "Cep oyun konsolu: rekorlu sekiz piksel oyun, mağaza ve PIN'li kasa. Kasadaki uygulamalar yalnızca T-300 çekmecesinde gizlenir (Linux gerekir), kilitlenmez",
-      "source": {
-        "name": "T-300",
-        "description": "Pocket game console: eight pixel games with records, a shop and a PIN vault. Vault apps are hidden only in the T-300 drawer (needs Linux), not locked"
-      }
-    },
     "4upacabra/rat-house": {
       "name": "fare evi",
       "description": "Hamak, kıvrık tüp, su şişesi, talaş kaleleri ve İsviçre peyniriyle şirin bir fare evinde iki yetişkin ve dört rengârenk yavru fare",
@@ -88,52 +72,12 @@
         "description": "Popular movies and series from Cinemeta, with quick links to open them in Nuvio"
       }
     },
-    "aici-droid/air": {
-      "name": "hava",
-      "description": "Piksel sanatıyla hava kalitesi: hava tehlikeliyken kuru kafa, temizken yeşil yaprak; AQI, kirleticiler ve hava bileşimiyle, Rusça ve İngilizce",
-      "source": {
-        "name": "air",
-        "description": "Air quality in pixel art: a skull when the air is dangerous, a green leaf when it is clean, with AQI, pollutants and air composition, in Russian and English"
-      }
-    },
-    "aici-droid/compass": {
-      "name": "pusula",
-      "description": "Piksel sanatı pusula: telefonla birlikte dönen kadran, kırmızı kuzey ibresi, yön, doğruluk ve manyetik alan, Rusça ve İngilizce",
-      "source": {
-        "name": "compass",
-        "description": "Pixel-art compass: a pixel dial that turns with the phone, a red north needle, heading, accuracy and magnetic field, in Russian and English"
-      }
-    },
-    "aici-droid/robot": {
-      "name": "robot",
-      "description": "Ana ekranında yaşayan küçük bir piksel robot: gece uyur, top ve oyun oynar, tamirat yapar, kelebek kovalar, şarj olur ve müziğinle dans eder",
-      "source": {
-        "name": "robot",
-        "description": "A little pixel robot living on your home screen: it sleeps at night, plays ball, games, tinkers, chases butterflies, charges and dances to your music"
-      }
-    },
     "aici-droid/sun": {
       "name": "güneş",
       "description": "Piksel sanatıyla güneş etkinliği: güneş lekeleri, parlamalar, Dünya'ya doğru güneş rüzgârı ve jeomanyetik fırtınalar",
       "source": {
         "name": "sun",
         "description": "Solar activity in pixel art: sunspots, flares, solar wind flow toward Earth and geomagnetic storms"
-      }
-    },
-    "aikudev/ascii-cyber-iris": {
-      "name": "ASCII siber iris",
-      "description": "8 özgün geometrik iris tasarımlı (Aperture, Target Lock, Hex Reactor, Chronos, Prism Star, Radar) şeffaf 3B ASCII siberpunk göz; jiroskopla bakış ve dönüş, ayarlar.",
-      "source": {
-        "name": "ASCII Cyber Iris",
-        "description": "Transparent 3D ASCII cyberpunk eye with 8 original geometric iris designs (Aperture, Target Lock, Hex Reactor, Chronos, Prism Star, Radar), gyro gaze & rotation, and settings."
-      }
-    },
-    "aikudev/ascii-music": {
-      "name": "ASCII müzik",
-      "description": "Canlı albüm kapağı veya dönen plakla ASCII müzik çalar: animasyonlu ekolayzer, sarma çubuğu, kontroller, eğim efekti ve 8 arka plan animasyonu",
-      "source": {
-        "name": "ASCII Music",
-        "description": "ASCII music player with live album art or a spinning vinyl, an animated equalizer, a seek bar, transport controls, gyro tilt and 8 background animations"
       }
     },
     "aikudev/ask-chatgpt": {
@@ -176,36 +120,12 @@
         "description": "Animated pixel dev buddy at a glowing desk that reacts to live coding agents, builds, git commits, and time of day"
       }
     },
-    "aikudev/doomscroll-tile": {
-      "name": "doomscroll-tile",
-      "description": "Doomscroll uygulamasının küçük widget'ı: istatistikleri aynı görünümle gösterir. Hızlı duraklatma ve sürdürme, ayrıntılı özet",
-      "source": {
-        "name": "doomscroll-tile",
-        "description": "Compact home widget auto-linked to Doomscroll stats and app theme (Obsidian, Phosphor, Vapor, Paper, System + OLED, font, and background). Quick pause/resume and full breakdown sheet."
-      }
-    },
     "aikudev/smoke": {
       "name": "sigara",
       "description": "Piksel terminal günlük sigara takibi: animasyonlu kor sprite'ı, sigarasız süre sayacı, 7/14 günlük piksel grafik ve günlük zaman damgası kaydı",
       "source": {
         "name": "smoke",
         "description": "Pixel-terminal daily smoke tracker with animated ember sprite, smoke-free timer, 7/14-day pixel chart, and daily timestamp log"
-      }
-    },
-    "aikudev/smoke-log": {
-      "name": "sigara günlüğü",
-      "description": "Animasyonlu sigara ve istek takibi: tema renklerinde yanan sigara, kor ve duman, grafikler, takvim, analizler, kendi para birimin ve yerel yedek",
-      "source": {
-        "name": "smoke log",
-        "description": "Animated smoke & craving tracker with a theme-adaptive burning cigarette, ember glow, curling smoke, gradient charts, calendar editor, insights, custom currency, and local backup"
-      }
-    },
-    "aikudev/steps-counter": {
-      "name": "adım sayar",
-      "description": "Adımlarını telefonun sensörüyle sayar: bugün saat saat, hafta, ay ve yıl, günlük hedef, seriler, mesafe ve kalori, ayrıca elle düzeltebileceğin bir aylık takvim",
-      "source": {
-        "name": "steps counter",
-        "description": "Counts your steps with the phone's own sensor: today by the hour, week, month and year, a daily goal, streaks, distance and calories, and a month calendar you can correct by hand"
       }
     },
     "alexrodving/news": {
@@ -352,14 +272,6 @@
         "description": "Danfoss Ally room temperatures; keys are entered on the phone"
       }
     },
-    "avilbopalia/agent-sessions": {
-      "name": "ajan oturumları",
-      "description": "opencode, Claude Code, Codex ve Antigravity'nin tüm sohbet oturumları, projeye göre gruplu; sürdürmek veya silmek için dokun.",
-      "source": {
-        "name": "agent sessions",
-        "description": "Every chat session of opencode, Claude Code, Codex and Antigravity, grouped by project; tap to resume or delete."
-      }
-    },
     "aypex-agent/cataclysm": {
       "name": "cataclysm",
       "description": "ASCII roguelike Cataclysm: Dark Days Ahead, ana ekranda canlı bir terminalde oynanır. Oynamak için dokun, bırakmak için Geri; çıkınca yeniden başlatma önerir",
@@ -382,22 +294,6 @@
       "source": {
         "name": "steam price watch",
         "description": "Track Steam games and DLC on Steam and licensed key stores: see where each is cheapest and get told when one hits your discount or price target."
-      }
-    },
-    "b1ue/omatime": {
-      "name": "omatime",
-      "description": "Pebble için OmaTime saat yüzünün eşlikçisi: pil, adımlar, tema eşitleme ve notlar. Eşleştirince sıradaki etkinliği, konumu, çalan müziği ve alarmı saat yüzüyle paylaşır",
-      "source": {
-        "name": "omatime",
-        "description": "Companion for the OmaTime Pebble watchface: battery, steps, theme sync and notes. Shares your next event, location, now playing and alarm with the watchface once paired"
-      }
-    },
-    "badenpiland/adaptive-weather": {
-      "name": "uyarlanan hava",
-      "description": "Kutucuk büyüdükçe daha çok şey gösteren hava durumu. İzin varsa konumunuzu, yoksa IP'nizi (geojs.io) kullanır; tahmin Open-Meteo, yer adları BigDataCloud.",
-      "source": {
-        "name": "adaptive weather",
-        "description": "Weather that shows more the bigger the tile. Uses your location if allowed, else your IP (geojs.io); forecast from Open-Meteo, place names from BigDataCloud."
       }
     },
     "badr2004/hackernews": {
@@ -442,18 +338,18 @@
     },
     "bauliere/meimei": {
       "name": "Meimei",
-      "description": "Ziyaretlerini ve sevdiğin yemekleri telefonda hatırlayan cep boyu bir kar leoparı. Sev, oyna ve sisli çamlardan neon çatılara yedi sahnede 18 görünüm topla.",
+      "description": "Ziyaretlerini ve sevdiğin yemekleri telefonda hatırlayan cep boyu bir kar leoparı. Sev, oyna ve beş manzarada 14 görünüm topla.",
       "source": {
         "name": "Meimei",
-        "description": "A pocket snow leopard who remembers your visits and favorite meals locally. Pet, play and collect 18 looks across seven scenes, from misty pines to neon rooftops."
+        "description": "A pocket snow leopard who remembers your visits and favorite meals locally. Pet, play and collect 14 looks across five landscapes."
       }
     },
     "bauliere/orbita": {
       "name": "orbita",
-      "description": "Dünya'yı kaydırarak döndür ya da Kepler-16b üzerinde iki güneşin hizalanmasını izle. 29 gök cismini 13 gökyüzüyle eşleştir; saat, hava ve takvim elinin altında.",
+      "description": "Satürn'ü döndür, Dünya'da auroraları izle ya da Yaratılış Sütunları'nı ziyaret et. Her gün yeni bir manzara: 25 durak, 12 gökyüzü, seyir defteri ve saat, hava, takvim kısayolları.",
       "source": {
         "name": "Orbita",
-        "description": "Spin Earth with a swipe or watch two suns align over Kepler-16b. Pair 29 celestial objects with 13 skies and keep your clock, weather and calendar within reach."
+        "description": "Spin Saturn, watch auroras on Earth or visit the Pillars of Creation. Discover a new view each day with 25 destinations, 12 skies, a logbook and shortcuts to your clock, weather and calendar."
       }
     },
     "bauliere/surco": {
@@ -568,14 +464,6 @@
         "description": "Bitcoin canary monitor: checks balance, outgoing movements, and public key exposure for any BTC address."
       }
     },
-    "brunocorisco86/contact-qr": {
-      "name": "kişi qr",
-      "description": "Kişi bilgin QR kod olarak: tarayan adını, numaranı ve eklediğin bağlantıları kaydeder ya da seninle WhatsApp sohbeti açar, istersen hazır bir mesajla",
-      "source": {
-        "name": "contact qr",
-        "description": "Your contact as a QR code: scanning it saves your name, number and any links you add, or opens a WhatsApp chat with you, with a message filled in if you like"
-      }
-    },
     "brunozer0/cinearchive-recently-watched": {
       "name": "CineArchive — son izlenenler",
       "description": "Letterboxd'a kaydettiğin son üç film, herkese açık RSS akışından.",
@@ -664,14 +552,6 @@
         "description": "Your next buses, trams or trains, live, and whether to run: follow up to four stops and the lines you take from each, anywhere Transitous has open timetables. Tap the tile to set them up"
       }
     },
-    "ciugiu/immich-memories": {
-      "name": "immich anıları",
-      "description": "Immich fotoğrafların: bugünün anıları, yoksa rastgele fotoğraflar. Sonraki için dokun. Linux (curl) ve API anahtarı gerekir; uygulamada açmak için Immich 1.136+.",
-      "source": {
-        "name": "immich memories",
-        "description": "Your Immich photos: today's memories, else random ones. Tap for the next. Needs Linux (curl) and an API key; opening a photo in the app needs Immich 1.136+."
-      }
-    },
     "cmw-max/brook-trout": {
       "name": "dere alabalığı",
       "description": "Piksel alabalıklar, yosunlu kayalar ve devrilmiş bir dalla coşkun bir dağ deresi. Dokununca bir mayıs sineği düşer, balıklar yemek için yüzeye çıkar",
@@ -710,22 +590,6 @@
       "source": {
         "name": "clicker",
         "description": "A little clicker game: tap the dial for points, buy more per tap and bots, and rebirth for a permanent +1x multiplier each time."
-      }
-    },
-    "cyoren/datalyst": {
-      "name": "datalyst",
-      "description": "Bu telefonda takipler oluşturup kayıt girin ya da eşitleme için Datalyst Cloud'a bağlanın. Notunuzu bir ajan Datalyst MCP ile kaydedebilir",
-      "source": {
-        "name": "datalyst",
-        "description": "Create trackers and log check-ins on this phone, or connect Datalyst Cloud to sync with the app. Hand a note to an agent to log through Datalyst MCP."
-      }
-    },
-    "d33pjobs/battery-bar": {
-      "name": "pil çubuğu",
-      "description": "Pil seviyen 100 parçalı bir çubukta, her yüzde için bir parça: düşükken kırmızı, ortada sarı, %70'ten itibaren yeşil",
-      "source": {
-        "name": "battery bar",
-        "description": "Your battery level as a bar of 100 segments, one per percent: red when low, amber in the middle, green from 70%"
       }
     },
     "dadof0/thirsty-plants": {
@@ -800,14 +664,6 @@
         "description": "Long random walks that double back. Tap the ink for a new one. The gear sets iterations, speed and ink."
       }
     },
-    "dekanbro/stopwatch": {
-      "name": "kronometre",
-      "description": "Saat, dakika ve saniye halkalarının ortasında milisaniyeli kronometre. Başlat, duraklat, tur ve sıfırla.",
-      "source": {
-        "name": "stopwatch",
-        "description": "Stopwatch with milliseconds centered in hour, minute and second rings. Start, pause, lap and reset."
-      }
-    },
     "derekross/bitcoin": {
       "name": "bitcoin",
       "description": "Coinbase'den ABD doları cinsinden bitcoin fiyatı; 24 saatlik değişim ve grafikle",
@@ -848,14 +704,6 @@
         "description": "Conway's Game of Life, with an editable board, starting patterns and adjustable speed"
       }
     },
-    "dhyabi2/nano-network": {
-      "name": "nano ağı",
-      "description": "Herkese açık bir düğümden Nano (XNO) ağı: onaylanan bloklar, onay bekleyenler, çevrimiçi temsilciler ve oy yeter sayısı için kaçının gerektiği",
-      "source": {
-        "name": "nano network",
-        "description": "The Nano (XNO) network from a public node: confirmed blocks, the unconfirmed backlog, representatives online and how many of them it takes to reach vote quorum"
-      }
-    },
     "dimasmds/hootling": {
       "name": "hootling",
       "description": "Piksel baykuş sanal evcil hayvanı: besle, oyna, temizle, yıkat ve iyileştir. Jeton, xp ve rozet kazan; ikram, kıyafet, ev, oyuncak ve dekor al, ona arkadaşlık etsin diye hayvan dostları çıkar",
@@ -864,28 +712,12 @@
         "description": "A pixel owl virtual pet: feed, play, clean, bathe and cure it. Earn coins, xp and badges; buy treats, outfits, homes, toys and decor, and hatch animal friends to keep it company"
       }
     },
-    "djoystick/model-status-monitor": {
-      "name": "model erişilebilirliği",
-      "description": "OpenAI uyumlu en fazla üç API sağlayıcısında modellerin erişilebilirliğini ve TTFT'sini izler; her yuvanın kendi Base URL'si, anahtarı ve iş parçacıkları var",
-      "source": {
-        "name": "model availability",
-        "description": "Monitor availability and TTFT of models on up to three OpenAI-compatible API providers; each slot has its own Base URL, key and threads"
-      }
-    },
     "doodlewhale/auto-theme-switcher": {
       "name": "otomatik tema değiştirici",
       "description": "Omarchy temasını yerel gün doğumu ve gün batımında değiştirir, çevrimdışı hesaplanır",
       "source": {
         "name": "auto theme switcher",
         "description": "Switches the Omarchy theme at local sunrise and sunset, computed offline"
-      }
-    },
-    "dreamucxe/pins-slideshow": {
-      "name": "fotoğraf gösterisi",
-      "description": "Telefondaki bir klasörden fotoğraf gösterisi: rastgele, sırayla veya en yeni önce, seçtiğiniz aralıkla. Kontroller için dokunun",
-      "source": {
-        "name": "pins slideshow",
-        "description": "A photo slideshow from a phone folder: random, in order or newest first, at the interval you choose. Tap for controls."
       }
     },
     "edevsiv/artico-agentes": {
@@ -944,94 +776,6 @@
         "description": "The live BTC/USD price from Coinbase in a tiny 1x1 tile, green if it rose over the last 24 hours and red if it fell."
       }
     },
-    "electrocrem/holo-atmos": {
-      "name": "holo hava",
-      "description": "Ghost in the Shell tarzı bir kartta hava durumu: IP'ye göre ya da dokunarak izin verirsen telefonun konumuna göre",
-      "source": {
-        "name": "holo atmos",
-        "description": "The weather on a Ghost in the Shell style card, by IP, or by the phone's location once you allow it with a tap"
-      }
-    },
-    "electrocrem/holo-cal": {
-      "name": "holo takvim",
-      "description": "Ghost in the Shell tarzı bir kartta aylık takvim, diğer aylar için oklarla. Takvim uygulaması için bir güne dokun",
-      "source": {
-        "name": "holo cal",
-        "description": "A month calendar on a Ghost in the Shell style card, with arrows to other months. Tap a day for the calendar app"
-      }
-    },
-    "electrocrem/holo-clock": {
-      "name": "holo saat",
-      "description": "Ghost in the Shell tarzı bir saat kartı: saat, saniye çubuğu ve gün kanjisiyle tarih",
-      "source": {
-        "name": "holo clock",
-        "description": "A Ghost in the Shell style clock card: the time, a seconds bar and the date with its weekday kanji"
-      }
-    },
-    "electrocrem/holo-load": {
-      "name": "holo yük",
-      "description": "Ghost in the Shell tarzı bir kartta üç göstergeyle CPU hızı, RAM ve depolama. btop için dokun",
-      "source": {
-        "name": "holo load",
-        "description": "CPU clock, RAM and storage as three gauges on a Ghost in the Shell style card. Tap it for btop"
-      }
-    },
-    "electrocrem/holo-media": {
-      "name": "holo medya",
-      "description": "Ghost in the Shell tarzı bir kartta telefonunda çalan parça, kontroller ve kapak yokken dans eden bir android",
-      "source": {
-        "name": "holo media",
-        "description": "What's playing on your phone on a Ghost in the Shell style card, with controls and a dancing android when there's no cover"
-      }
-    },
-    "electrocrem/holo-net": {
-      "name": "holo ağ",
-      "description": "Ghost in the Shell tarzı bir kartta grafikle indirme ve yükleme hızı. İnternet paneli için dokun",
-      "source": {
-        "name": "holo net",
-        "description": "Download and upload speed with a graph on a Ghost in the Shell style card. Tap it for the internet panel"
-      }
-    },
-    "electrocrem/holo-notify": {
-      "name": "holo bildirim",
-      "description": "Ghost in the Shell tarzı bir kartta bildirimler. Açmak için dokun, kapatmak için ×, hepsini kapatmak için CLEAR",
-      "source": {
-        "name": "holo notify",
-        "description": "Notifications on a Ghost in the Shell style card. Tap one to open it, × to dismiss it, CLEAR to dismiss them all"
-      }
-    },
-    "electrocrem/holo-power": {
-      "name": "holo pil",
-      "description": "Ghost in the Shell tarzı bir kartta bölmeli pil seviyesi, sıcaklık ve watt",
-      "source": {
-        "name": "holo power",
-        "description": "Battery level in segments, temperature and watts on a Ghost in the Shell style card"
-      }
-    },
-    "electrocrem/holo-radio": {
-      "name": "holo radyo",
-      "description": "Ghost in the Shell tarzı bir kartta DATAMOSH web radyosu: yayındaki parça, dinleyiciler ve radyo çalarken dans eden bir android",
-      "source": {
-        "name": "holo radio",
-        "description": "DATAMOSH web radio on a Ghost in the Shell style card: what's on air, the listeners, and an android dancing while it plays"
-      }
-    },
-    "electrocrem/holo-tasks": {
-      "name": "holo görevler",
-      "description": "Ghost in the Shell tarzı bir kartta yapılacaklar listesi. İşaretlemek için göreve, kaldırmak için × simgesine dokun",
-      "source": {
-        "name": "holo tasks",
-        "description": "A to-do list on a Ghost in the Shell style card. Tap a task to tick it off, × to remove it"
-      }
-    },
-    "electrocrem/holo-trace": {
-      "name": "holo iz",
-      "description": "Ghost in the Shell tarzı bir kartta son dakikaların CPU hızı ve RAM'i iki çizgiyle. btop için dokun",
-      "source": {
-        "name": "holo trace",
-        "description": "CPU clock and RAM over the last minutes as two lines on a Ghost in the Shell style card. Tap it for btop"
-      }
-    },
     "emilychicky/bertie": {
       "name": "bertie",
       "description": "Bertie, 2005'in su evcil hayvanı, bir su tüpünde süzülüyor. Besle, su ver, oyna, dans et ve sev",
@@ -1088,14 +832,6 @@
         "description": "A terminal-style now playing: title, artist and app, a hairline progress and plain-text controls"
       }
     },
-    "exzploit/dot-ringer": {
-      "name": "noktalı zil",
-      "description": "Nothing tarzı, dokunsal geri bildirimli zil/titreşim düğmesi ve noktalarla zil sesi düzeyi",
-      "source": {
-        "name": "dot ringer",
-        "description": "Nothing-style ring/vibrate toggle with haptics, and the ring volume in dots"
-      }
-    },
     "farzadhayat/fizzy": {
       "name": "fizzy",
       "description": "Pano ve sütuna göre açık Fizzy kartların: altın ve takılmış görünümleri, arama, geri almalı kapatma, hızlı ekleme ve önce denemek için bir demo",
@@ -1134,14 +870,6 @@
       "source": {
         "name": "moneda",
         "description": "Realistic pixel-art ancient coin with no text: a four-leaf clover on heads and a \"1\" on tails. Tap the coin to flip it in place; it lands rotated at a random angle."
-      }
-    },
-    "fogrew/task-databases": {
-      "name": "görev veritabanları",
-      "description": "Tasks (veya Задачи) adlı en fazla dört veritabanından Notion görevlerin: tarihe veya projeye göre filtrele, ekle, tamamla, listeyi sesle ayarla. Notion token'ı gerekir",
-      "source": {
-        "name": "task databases",
-        "description": "Your Notion tasks from up to four databases named Tasks (or Задачи): filter by due date or project, add and complete them, adjust the list by voice. Needs a Notion token"
       }
     },
     "fortrest-jr/music-remote": {
@@ -1448,14 +1176,6 @@
         "description": "Countdown timer with minute/second entry, a ten-second tick and an alarm buzz"
       }
     },
-    "gobels2/notebook": {
-      "name": "defter",
-      "description": "Bir sayfasında kendi fotoğrafın, diğerinde kendi listen olan açık bir defter: simge, renk ve kelimeleri seç",
-      "source": {
-        "name": "notebook",
-        "description": "An open notebook with your own photo on one page and your own list on the other: pick icons, colors and words"
-      }
-    },
     "goroh88-ai/battery-temperature": {
       "name": "Sıcaklık",
       "description": "Küçük bir pil sıcaklığı widget'ı; ayarları Rusça",
@@ -1534,14 +1254,6 @@
       "source": {
         "name": "Snow Fall Kronikall",
         "description": "60 days of snow depth at a ski area you pick, rising over a tree line to a snow stake. Measured by USDA SNOTEL stations in the US, modelled by Open-Meteo anywhere else."
-      }
-    },
-    "gvarga091/ai-limits": {
-      "name": "yapay zeka limitleri",
-      "description": "Claude Code, Codex ve Antigravity kullanım limitleri tek karoda: 5 saatlik ve haftalık kullanım, sıfırlanma saatleriyle, her CLI'nin kendi girişiyle",
-      "source": {
-        "name": "ai limits",
-        "description": "Claude Code, Codex and Antigravity usage limits on one tile: 5-hour and weekly use with reset times, from each CLI's own login"
       }
     },
     "halil07/solis": {
@@ -1720,14 +1432,6 @@
         "description": "A spinning 1x1 fan: the hotter the device, the faster it spins."
       }
     },
-    "if1eight0sty/anime-releases": {
-      "name": "anime yayınları",
-      "description": "Yeni çıkan ve yaklaşan altyazılı ve dublajlı anime bölümlerini ve MyAnimeList ya da AniList izleme listeni takip et",
-      "source": {
-        "name": "anime releases",
-        "description": "Track newly arrived and upcoming Sub & Dub anime episodes and your Watching list from MyAnimeList or AniList"
-      }
-    },
     "igorsirosh/radio": {
       "name": "radyo",
       "description": "Önce favorileri gösteren internet radyosu çalar; istasyon logoları ve canlı MP3 aramasıyla",
@@ -1742,14 +1446,6 @@
       "source": {
         "name": "visualizer",
         "description": "A cava-style spectrum analyzer for whatever is playing on your phone: just the bars, no track info. It animates while music plays. Tap to open the player"
-      }
-    },
-    "ikorfale/region-air-alert": {
-      "name": "bölgesel hava alarmı",
-      "description": "Seçtiğiniz Rusya bölgesi için ilan edilen drone ve füze alarmları, 85 bölgenin hepsi, errata.page açık verilerinden; veri eski veya eksikse belirtir",
-      "source": {
-        "name": "region air alert",
-        "description": "Declared drone and missile alerts for the Russian region you pick, all 85 of them, from errata.page's open data; says so when the data is old or missing"
       }
     },
     "ilmir35/pixel-skyline": {
@@ -1848,14 +1544,6 @@
         "description": "Pixel-art water tracker: a glass that fills, a 7-day chart and +/- buttons"
       }
     },
-    "itskaitou/watchlist": {
-      "name": "izleme listesi",
-      "description": "Gece şehri üzerinde hisse ve kripto: kutucukta en çok yükselenler, dokununca mumlar, hacim, artı imleç, yakınlaştırma, sıralanabilir liste ve sembol aramalı grafik",
-      "source": {
-        "name": "watchlist",
-        "description": "A night city stock and crypto watchlist: top gainers on the tile, and a full chart on tap with candles, volume, crosshair, pinch to zoom, a list you can reorder and symbol search."
-      }
-    },
     "itutu-media/imasa": {
       "name": "IMASA",
       "description": "IMASA: sistem saati, KHGT Hicri takvimi ve Muhammadiyah namaz vakitleri; önbellek ve bildirimlerle. Endonezyaca",
@@ -1936,14 +1624,6 @@
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
       }
     },
-    "jeboaa/labe": {
-      "name": "Labe",
-      "description": "Şu an üzerindeki Samanyolu, Güneş, Ay ve gezegenler: süs yıldızları ve ufukta kıbleyle piksel sanatı. Pusulayla döner; çevrene bakmak için dokun.",
-      "source": {
-        "name": "Labe",
-        "description": "The Milky Way, Sun, Moon and planets over you now, as pixel art with decorative stars and the Qibla on the horizon. Turns with the compass; tap to look around."
-      }
-    },
     "jeboaa/magic-globe": {
       "name": "sihirli küre",
       "description": "Uygulamaların, parmağınla çevirdiğin 3B bir kürede. Bırakınca öndeki uygulama ortaya gelir; açmak için 3 saniye içinde dokun.",
@@ -1990,14 +1670,6 @@
       "source": {
         "name": "to-do list",
         "description": "A to-do list: type tasks straight on the tile, check off what's done and remove the rest"
-      }
-    },
-    "jenikolt/moon": {
-      "name": "ay",
-      "description": "Ayın şu anki evresi: karanlık yüzü gölgede bir ay yüzeyi fotoğrafı, ne kadarının aydınlık olduğu, ay günü ve sıradaki dolunay veya yeni ay",
-      "source": {
-        "name": "moon",
-        "description": "The moon's phase right now: a photo of the lunar surface with its unlit side in shadow, how much is lit, the lunar day and the next full or new moon."
       }
     },
     "jenskock/minimal-server-stats": {
@@ -2144,14 +1816,6 @@
         "description": "Turn ideas into Android apps with Claude Code, Codex or OpenCode. Build on your phone, review changes, sync with GitHub and prepare Google Play releases."
       }
     },
-    "kivi12-ar/ascii-photo": {
-      "name": "ascii fotoğraf",
-      "description": "Seçtiğin fotoğrafı ana ekranın için hareketli ASCII sanatına dönüştürür",
-      "source": {
-        "name": "ascii photo",
-        "description": "Turn a picked photo into animated ASCII art for your home screen"
-      }
-    },
     "kkoder-cyclone/oddlist-todo": {
       "name": "oddlist-todo",
       "description": "ODDFRAME tarzında bir kontrol listesi: bölümler filtre çipleri, bir satıra dokununca işaretlenir, × siler, yeni satırlar giriş alanından gelir. Her şey widget'ta, dosya yok.",
@@ -2190,14 +1854,6 @@
       "source": {
         "name": "recent20",
         "description": "Recent apps on a faceted ball you roll with your finger, tapping the facet turned toward you to open that app"
-      }
-    },
-    "legado/search-bar-plus": {
-      "name": "arama çubuğu plus",
-      "description": "Google için bir arama çubuğu: canlı öneriler, son ve trend aramalar, uygulamaların, sesli arama, Lens ve Yapay Zeka Modu tek dokunuşta. 18 dil konuşur.",
-      "source": {
-        "name": "search bar plus",
-        "description": "A search bar for Google: live suggestions, recent and trending searches, your apps, voice search, Lens and AI Mode one tap away. Speaks 18 languages."
       }
     },
     "leprosmoar/owl-manager": {
@@ -2240,30 +1896,6 @@
         "description": "Mechanical split-flap day board: time, date, weather, calendar events and quick tasks. Tap for the forecast and finishes. With no location set, it finds your city by IP (geojs.io)"
       }
     },
-    "lexashpik/bank-balance": {
-      "name": "banka bakiyesi",
-      "description": "Yandex Bank'ın son bildirimindeki bakiyen. Telefonda okunur, hiçbir yere gönderilmez; bildirim erişimi gerekir",
-      "source": {
-        "name": "bank balance",
-        "description": "Your balance from the latest Yandex Bank notification. It's read on the phone and sent nowhere; needs notification access"
-      }
-    },
-    "lexashpik/home-switches": {
-      "name": "ev anahtarları",
-      "description": "Yandex akıllı evinizin ışıkları, prizleri, grupları ve senaryoları ana ekranda anahtar olarak. Ücretsiz bir Yandex jetonu gerekir.",
-      "source": {
-        "name": "home switches",
-        "description": "Lights, sockets, groups and scenarios of a Yandex smart home as switches on your home screen. Needs a free Yandex token."
-      }
-    },
-    "lexashpik/middle-finger": {
-      "name": "orta parmak",
-      "description": "Orta parmağını gösteren bir el. Parmağı kaldırmak veya indirmek için çubuğu kaydır.",
-      "source": {
-        "name": "middle finger",
-        "description": "A hand that gives the middle finger. Slide the bar to raise or lower the finger."
-      }
-    },
     "linienfox/opencode-go-limit": {
       "name": "OpenCode Go Limit",
       "description": "OpenCode Go hesap kullanımı: Go'nun bildirdiği yüzdelerle 5 saatlik, haftalık ve aylık çubuklar ve her birinin sıfırlanmasına kalan süre. Dokun, her modelin aylık limitini gör.",
@@ -2294,22 +1926,6 @@
       "source": {
         "name": "timetree",
         "description": "TimeTree shared calendar with monthly view, agenda, quick app launch, and phone notification reminders"
-      }
-    },
-    "luciy90/terminal-ai-hub": {
-      "name": "terminal yapay zekâ merkezi",
-      "description": "Son yerel kodlama sohbetleri ve gece yarısından beri token kullanımı. Bir sohbete dokunup çalışma klasöründe sürdürün.",
-      "source": {
-        "name": "terminal ai hub",
-        "description": "Recent local coding chats and token usage since midnight. Tap a chat to resume it in its working directory."
-      }
-    },
-    "luciy90/terminal-weather": {
-      "name": "terminal hava durumu",
-      "description": "Open-Meteo veya wttr.in'den animasyonlu ASCII hava durumu. Bir şehir seç ya da yaklaşık konumunu kullan. Saatlik ve günlük tahmin için dokun.",
-      "source": {
-        "name": "terminal weather",
-        "description": "Animated ASCII weather from Open-Meteo or wttr.in. Pick a city or use approximate location. Tap for hourly and daily forecasts."
       }
     },
     "lucypyrefeet/hololive-streams": {
@@ -2488,14 +2104,6 @@
         "description": "A pixel otter floating on its back in a pond, holding its favourite stone. Pet, tickle, scritch and feed it, splash the water; it naps at night and shelters from the rain (weather from wttr.in)"
       }
     },
-    "melzlord/assistant-bar": {
-      "name": "asistan çubuğu",
-      "description": "ChatGPT uygulaması için resmi olmayan kısayollar: aç, ses, kamera, görseller, Dots ve aramalar. Ses ve Dots, ekran erişimi ve İngilizce ya da Rusça uygulama ister.",
-      "source": {
-        "name": "assistant bar",
-        "description": "Unofficial shortcuts for the ChatGPT app: open, voice, camera, images, Dots and Dots calls. Voice and Dots press the app's own buttons, so they need screen access and the app in English or Russian."
-      }
-    },
     "merzeria/distro-news": {
       "name": "dağıtım haberleri",
       "description": "DistroWatch ana sayfasındaki en yeni yazılar, her biri ilgili dağıtıma bağlantılı. Özetler ve son sürümler için dokunun",
@@ -2510,22 +2118,6 @@
       "source": {
         "name": "quran-verse",
         "description": "A verse of the day from the Qur'an, in Arabic and in your language"
-      }
-    },
-    "michaelt025/hourly-cities": {
-      "name": "saatlik ve şehirler",
-      "description": "Önümüzdeki 24 saatin havası kaydırılabilir bir satırda, altında istediğin şehirlerin dünya saatleri. Hafta, °C veya °F, 12 veya 24 saat ve şehir seçimi için dokun",
-      "source": {
-        "name": "hourly and cities",
-        "description": "The next 24 hours of weather in a row you swipe, with world clocks for cities anywhere under it. Tap it for the week, °C or °F, 12 or 24 hour times, and to pick the cities"
-      }
-    },
-    "michaelt025/vinyl": {
-      "name": "plak",
-      "description": "Telefonunda ne çalıyorsa, ortasında kapağı olan dönen bir plak olarak, bulanık kapağın üzerinde. Oynatıcı sunuyorsa ileri sarma, karıştırma ve beğenme ile.",
-      "source": {
-        "name": "vinyl",
-        "description": "Whatever is playing on your phone, as a spinning record with the cover in its middle, over the blurred cover. With seek, shuffle and like where the player offers them."
       }
     },
     "mihirrai/cricket": {
@@ -2680,108 +2272,12 @@
         "description": "A launcher widget for shell scripts"
       }
     },
-    "mr-zapi/animated-folder": {
-      "name": "animasyonlu klasör",
-      "description": "Ana ekranda animasyonlu klasörler: uygulama simgeli 1x1 kutucuk; dokununca uygulama seçici, yeniden adlandırma ve yeni boş klasör içeren kart açılır",
-      "source": {
-        "name": "animated folder",
-        "description": "Animated folders on home: a 1x1 tile of app icons; tap for a centered card with app picker, rename and new empty folder."
-      }
-    },
-    "mr-zapi/processes": {
-      "name": "süreçler",
-      "description": "Linux süreç yöneticisi: CPU, bellek ve takas, sıralanabilir ve aranabilir liste, tmux terminalini açma (tmux çalışıyor olmalı) ve onaylı KILL. Tam ekran için dokunun",
-      "source": {
-        "name": "processes",
-        "description": "A live Linux process manager: CPU, memory and swap, a sortable/searchable process list, tmux terminal attach (tmux must be running), and KILL with confirmation. Tap the tile to open full screen."
-      }
-    },
     "mrx-arafat/feed-gate": {
       "name": "akış kapısı",
       "description": "Instagram'ı yalnızca buradan aç: günde 10 kez, her 10 dakikada harcanan zamanı hatırlatan bir uyarı, daha iyi şeyler ve uygulamayı sildiğinde sevinen piksel bir dost",
       "source": {
         "name": "feed gate",
         "description": "Open Instagram only through this: 10 opens a day, a nudge every 10 minutes with the time it costs, better things to do, and a pixel buddy that cheers once you delete the app"
-      }
-    },
-    "mt0wa1ther/card-binder": {
-      "name": "kart albümü",
-      "description": "Pokemon TCG kartları için albüm: adla veya TCGdex bağlantısıyla kart ekle, birden çok grup kaydet, widget'taki kartı seç, otomatik değiştir",
-      "source": {
-        "name": "card-binder",
-        "description": "A card binder for Pokemon TCG cards: add cards by name or TCGdex link, save several groups, choose the tile card and auto-rotate locally"
-      }
-    },
-    "mt0wa1ther/english-tutor": {
-      "name": "ingilizce öğretmeni",
-      "description": "Rusça konuşanlar için İngilizce kelimeler: aralıklı tekrarla 2.500 kelime, iki yönlü yazma testi, zorluk seviyeleri ve günlük hedefler",
-      "source": {
-        "name": "english-tutor",
-        "description": "English words for Russian speakers: 2,500 words with spaced repetition, a typing quiz both ways, difficulty levels and daily goals"
-      }
-    },
-    "mt0wa1ther/walk-air": {
-      "name": "yürüyüş · hava kalitesi",
-      "description": "Yürüyüş için hava kalitesi: Avrupa AQI endeksi, çıkmaya değer mi ve PM2.5, PM10, NO₂ düzeyleri",
-      "source": {
-        "name": "walk · air",
-        "description": "Air quality for a walk: the European AQI index, a verdict on whether to go out, and PM2.5, PM10 and NO₂ levels."
-      }
-    },
-    "mt0wa1ther/walk-bingo": {
-      "name": "yürüyüş · tombala",
-      "description": "Yürüyüş tombalası: yolda yapılacak altı küçük şey. Yaptıklarınızı işaretleyin, ilerleme saklanır; bitince yeni tur başlatın",
-      "source": {
-        "name": "walk · bingo",
-        "description": "A walking bingo: six small things to do on a walk. Tick what you have done, progress is saved; when all are done, start a new round."
-      }
-    },
-    "mt0wa1ther/walk-compass": {
-      "name": "yürüyüş · pusula",
-      "description": "Yürüyüş pusulası: kadran sizinle döner, yön derece olarak görünür ve anlık yürüyüşler için rastgele bir yön seçer",
-      "source": {
-        "name": "walk · compass",
-        "description": "A walking compass: the live dial turns as you turn, with a heading in degrees and a random direction challenge for a spontaneous walk."
-      }
-    },
-    "mt0wa1ther/walk-log": {
-      "name": "yürüyüş · günlük",
-      "description": "Yürüyüş günlüğü: kaydetmek için güne dokunun, haftalık hedef ve seri tutun. Her şey telefonda saklanır",
-      "source": {
-        "name": "walk · log",
-        "description": "A walking diary: tap a day to log a walk, keep a weekly goal and a streak. Everything is saved on the phone."
-      }
-    },
-    "mt0wa1ther/walk-snack": {
-      "name": "yürüyüş · atıştırmalık",
-      "description": "Yakındaki kafeler, fırınlar ve atıştırmalık yerleri: uzaklık, yürüme süresi ve tek dokunuşla haritada açma",
-      "source": {
-        "name": "walk · snack",
-        "description": "Nearest cafes, bakeries and snack spots for a walk: distance, walking time and one tap to open the place in maps."
-      }
-    },
-    "mt0wa1ther/walk-sunset": {
-      "name": "yürüyüş · gün batımı",
-      "description": "Gün batımına veya doğumuna ne kadar kaldığı, altın saatin zamanı ve bugünün saatleri",
-      "source": {
-        "name": "walk · sunset",
-        "description": "How long until sunset or sunrise, when golden hour is and today's sunrise and sunset times — so you don't miss a walk."
-      }
-    },
-    "mt0wa1ther/walk-timer": {
-      "name": "yürüyüş · zamanlayıcı",
-      "description": "10, 20, 30 veya 45 dakikalık zamanlayıcı: geri sayım halkası, tahmini mesafe ve dönme vakti gelince bildirim",
-      "source": {
-        "name": "walk · timer",
-        "description": "A walk timer for 10, 20, 30 or 45 minutes: a countdown ring, an estimated distance and a notification when it is time to head back."
-      }
-    },
-    "mt0wa1ther/walk-weather": {
-      "name": "yürüyüş · hava durumu",
-      "description": "Yürüyüş için hava: şimdi çıkmalı mı, ne giymeli ve önümüzdeki saatler nasıl olacak",
-      "source": {
-        "name": "walk · weather",
-        "description": "Weather for a walk: whether to go out now, what to wear and when the best walking window is in the next hours."
       }
     },
     "mtolhuys/amp": {
@@ -2808,14 +2304,6 @@
         "description": "A continuous waterfall spectrum from VisBridge's 24 log-spaced bands: time on the x axis, 45 Hz to 14 kHz up the y axis. Tap it for the window and gain. Needs the VisBridge Android app."
       }
     },
-    "natedekaka/oma-minum": {
-      "name": "oma-minum",
-      "description": "Su içmeyi hatırlatır: sonraki bardağa geri sayım, günlük hedef ve isteğe bağlı sesli hatırlatmalar, İngilizce ve Endonezce",
-      "source": {
-        "name": "oma-minum",
-        "description": "Reminds you to drink water: a countdown to the next glass, a daily goal and optional spoken reminders, in English and Indonesian"
-      }
-    },
     "nazarkq-cmd/cyberpunk-snake": {
       "name": "siberpunk yılan",
       "description": "Siberpunk neon Snake oyunu: animasyonlu shader ızgarası, tarama çizgileri, eğme, kaydırma ve analog çubukla kontrol, yavaşlatan bonus çekirdekler ve kayıtlı rekor",
@@ -2826,10 +2314,10 @@
     },
     "netjabellan/compact-battery": {
       "name": "kompakt pil",
-      "description": "Şarjı, gücü ve sıcaklığı boyutu ayarlanabilen küçük bir piksel pilde izle. 24 saate kadar geçmişi ve şarj oturumlarını görmek, widget'ı özelleştirmek için dokun.",
+      "description": "Pil şarjını, gücünü ve sıcaklığını kompakt, yeniden boyutlandırılabilir bir piksel sanatı widget ile bir bakışta gör. Ayrıntılı ölçümler için dokun.",
       "source": {
         "name": "Compact Battery",
-        "description": "Track charge, power and temperature with a compact, resizable pixel-art battery. Tap to view up to 24 hours of battery history, review charging sessions and customize the widget."
+        "description": "Track battery charge, power and temperature at a glance with a compact, resizable pixel-art widget. Tap for detailed readings."
       }
     },
     "netjabellan/fusion-4096": {
@@ -2846,14 +2334,6 @@
       "source": {
         "name": "Weather companion",
         "description": "Find all your weather information in one place. A pixel-art soldier dresses for the weather and waves when tapped. Check the forecast, air quality and pollen levels."
-      }
-    },
-    "nickdc8/pocket-grandad": {
-      "name": "cep dedesi",
-      "description": "Ana ekranında yaşayan küçük bir dede. Karnını doyur, onu mutlu et ve eğlendir, hikâyelerini ve şakalarını dinle, birlikte anılar biriktirin. Çayını da unutma!",
-      "source": {
-        "name": "Pocket Grandad",
-        "description": "A little Grandad who lives on your home screen. Keep him fed, happy and entertained, listen to his stories and jokes, and make memories together. Don't forget his cuppa!"
       }
     },
     "nicomaure/chrome": {
@@ -2944,14 +2424,6 @@
         "description": "Generic Android VPN interface status, live network speed and traffic totals."
       }
     },
-    "noambh-sec/circuits": {
-      "name": "devreler",
-      "description": "Elektronik kartların (anakart, GPU, MCU, SDR, DAC, PSU) nokta matris ve ASCII tarzında, canlı sinyal darbeleriyle animasyonlu 6x2 gösterimi",
-      "source": {
-        "name": "circuits",
-        "description": "Animated 6x2 showcase of electronic boards (motherboard, GPU, MCU, SDR, DAC, PSU) in dot-matrix and ASCII styles with live signal pulses"
-      }
-    },
     "noor-shalaby/hijri-days-until": {
       "name": "hijriDaysUntil",
       "description": "Önümüzdeki yıl içindeki İslami tarihlere kalan günleri sayar, en yakını önce. Ümmü'l-Kura (Suudi) Hicri takvimini kullanır; diğer rüyetler bir gün farklı olabilir. Eklemek ya da düzenlemek için dokun.",
@@ -2982,14 +2454,6 @@
       "source": {
         "name": "tailscale",
         "description": "Whether this phone's Tailscale VPN is on, its exit node and public IP (ipinfo.io), and your tailnet's devices via the Tailscale API. Approve exit nodes from the device list"
-      }
-    },
-    "ohnil53pow/creature-of-the-day": {
-      "name": "günün yaratığı",
-      "description": "Her gün resmi, numarası, adı ve türüyle rastgele bir Pokémon. Pokédex kaydı için dokun",
-      "source": {
-        "name": "creature of the day",
-        "description": "A random Pokémon each day with its picture, number, name and type. Tap it for its Pokédex entry"
       }
     },
     "omnium8/voice": {
@@ -3128,14 +2592,6 @@
         "description": "A living creature of colored light swimming in a terminal, drawn by ternimal: tap to play, shuffle its shape and colors, save it by name and load it back"
       }
     },
-    "pinkpamax/song-lines": {
-      "name": "şarkı satırları",
-      "description": "Şu an söylenen satır ve sıradaki, müzikle uyumlu. Sözler lrclib.net'ten; bildirim erişimi gerekir",
-      "source": {
-        "name": "song lines",
-        "description": "The line being sung now and the next one, in time with the music. Lyrics from lrclib.net; needs notification access"
-      }
-    },
     "placq/life": {
       "name": "her gün önemli",
       "description": "Hayatın geçen ve kalan kısmı, piksel segmentli bir zaman çizelgesi olarak.",
@@ -3152,52 +2608,12 @@
         "description": "Tasks with reminders: due time typed in words, dictation, priority, sections, tags, subtasks, repeats, snooze and gestures (→ done, ← edit)."
       }
     },
-    "plugman16/buds-pixel": {
-      "name": "piksel kulaklık",
-      "description": "Bağlı Bluetooth kulaklığın pili piksel tarzında; bağlantı yokken piksel kulaklık simgesi, bağlanma ve kopma animasyonuyla",
-      "source": {
-        "name": "buds pixel",
-        "description": "Pixel-style Bluetooth headphone battery widget: shows charge of the connected device only, and a pixel headphone icon when disconnected, with connect/disconnect animation."
-      }
-    },
     "prashantwosti/upbank-balance": {
       "name": "upbank-balance",
       "description": "Up Bank Australia (up.com.au) bakiyen bir karede: harcama, birikim, ortak 2up ya da tümü, altında hesaplara göre dağılım. Token, renk, aralık ve tümü 2up'ı sayar mı için ⚙'e dokun",
       "source": {
         "name": "upbank-balance",
         "description": "Your balance at Up Bank Australia (up.com.au) on a tile: spending, savers, joint 2up or all, split across accounts underneath. Tap ⚙ for the token, colour, interval and if all counts 2up"
-      }
-    },
-    "prathamesr/hourglass": {
-      "name": "kum saati",
-      "description": "Kumu simüle edilen piksel kum saati zamanlayıcı: çevirmek için dokun, 1 ila 60 dakika, eğ ve salla",
-      "source": {
-        "name": "hourglass",
-        "description": "A pixel hourglass timer with simulated sand: tap to turn it over, 1 to 60 minutes, tilt and shake it"
-      }
-    },
-    "prathamesr/koi-pond-clock": {
-      "name": "koi göleti saati",
-      "description": "Temanın renklerinde piksel sanatı bir koi göletinde saat ve tarih. Koileri beslemek için suya, sürpriz için bir nilüfer yaprağına beş kez hızlıca dokun. SimonSchubert'in koi pond'una dayanır.",
-      "source": {
-        "name": "koi pond clock",
-        "description": "A clock and the date in a pixel-art koi pond in your theme's colors. Tap the water to feed the koi, or a lily pad five times quickly for a surprise. Based on SimonSchubert's koi pond."
-      }
-    },
-    "prathamesr/racetrack": {
-      "name": "koşu pisti",
-      "description": "Yürüyerek katıldığın bir koşu yarışı: beş hayali rakibe karşı, gece yarısından sonra kürsüyle",
-      "source": {
-        "name": "racetrack",
-        "description": "A running race you're in by walking, against five made-up rivals, with the podium after midnight"
-      }
-    },
-    "prathamesr/sky-tonight": {
-      "name": "bu gece gökyüzü",
-      "description": "Telefonun yönündeki yıldızlar, gezegenler, Ay, takımyıldızlar ve kararma saati. Kaydırmak, yakınlaştırmak, aramak veya kırmızı ışık için dokun. 13 MB'lık ışık kirliliği haritasını bir kez indirir.",
-      "source": {
-        "name": "sky tonight",
-        "description": "Stars, planets, the Moon and constellations where you point the phone, and when it gets dark. Tap to drag, pinch, find things or see it in red. Downloads a 13 MB light pollution map once."
       }
     },
     "punxhouse-lab/weather-art": {
@@ -3334,14 +2750,6 @@
       "source": {
         "name": "social",
         "description": "A themed app folder: pick a theme and Claude Code sorts your apps into it. Add or remove apps by hand."
-      }
-    },
-    "ratefag/prism-pocket": {
-      "name": "prism pocket",
-      "description": "Prism Pocket: dokunmatik kontrollü, çizilmiş bir konsolda renkli cep oyunları emülatörü",
-      "source": {
-        "name": "Prism Pocket",
-        "description": "Prism Pocket: an emulator of pocket color games in a drawn console with touch controls"
       }
     },
     "rcrohmana/breakout": {
@@ -3520,14 +2928,6 @@
         "description": "What's playing, on a pocket player: a click wheel for playback and volume, MENU for music apps, listening history, controls, speakers and settings, and a shell that takes the album art's color"
       }
     },
-    "rzgrozt/kin": {
-      "name": "kin",
-      "description": "Kin • Cebinizde bir orman ve sizinle büyüyen altın renkli bir çinçilla",
-      "source": {
-        "name": "Kin",
-        "description": "Kin • A pocket woodland and a golden chinchilla companion who grows with you"
-      }
-    },
     "sadrec/moscow-air-alert": {
       "name": "moskova hava alarmı",
       "description": "Moskova şehri için hava saldırısı alarmları: şu anki durum, tehdit türü, ne zaman başladığı ve son alarm, errata.page'in açık verilerinden",
@@ -3576,14 +2976,6 @@
         "description": "Your next appointments from all of the phone's calendars, grouped by day, in calm colors."
       }
     },
-    "sedekus/omaprojects-widget": {
-      "name": "omaprojects",
-      "description": "Proje dosyalarını aç ve seçtiğin kodlama ajanını ana ekrandan başlat.",
-      "source": {
-        "name": "omaprojects",
-        "description": "Open project files and launch your selected coding agent from the home screen."
-      }
-    },
     "sergeylyadov93-collab/school": {
       "name": "ders programı",
       "description": "Haftalık okul ders programı: şu anki ders, sıradaki ders ve bir düzenleyici",
@@ -3598,46 +2990,6 @@
       "source": {
         "name": "omaprayer",
         "description": "Prayer times timetable and Horizon day strip with Aladhan & Kemenag RI methods, Madhab Asr, ihtiyat tuning, city search, and 7-day schedule"
-      }
-    },
-    "shashmama/calendar-month": {
-      "name": "takvim ayı",
-      "description": "Ayın günlerine göz atın ve telefonunuzdaki takvimlerden yaklaşan etkinlikleri görün",
-      "source": {
-        "name": "calendar month",
-        "description": "Browse a month and see upcoming events from your phone's calendars"
-      }
-    },
-    "shrekisss/alice-clock": {
-      "name": "alice saat",
-      "description": "Süzülen güvesi ve parlayan ayıyla mor gotik saat",
-      "source": {
-        "name": "alice-clock",
-        "description": "Violet gothic clock with a drifting moth and a glowing keyhole"
-      }
-    },
-    "shrekisss/alice-quote": {
-      "name": "alice söz",
-      "description": "Mor rüyadan bir satır; dokununca ya da iki dakikada bir değişir",
-      "source": {
-        "name": "alice-quote",
-        "description": "A line from the violet dream, changing on a tap or every two minutes"
-      }
-    },
-    "shrekisss/alice-sys": {
-      "name": "alice sistem",
-      "description": "Mor rüyada bellek ve disk, yumuşak bir sis çubuğuyla",
-      "source": {
-        "name": "alice-sys",
-        "description": "Memory and disk in the violet dream, with a soft mist bar"
-      }
-    },
-    "sidorovkos-art/traffic": {
-      "name": "veri trafiği",
-      "description": "Piksel sanatı mobil ve Wi-Fi veri trafiği: günlük ve aylık toplamlar ve grafikler",
-      "source": {
-        "name": "traffic",
-        "description": "Pixel-art mobile and Wi-Fi traffic widget with daily/monthly totals and graphs."
       }
     },
     "simonschubert/air-and-pollen": {
@@ -4282,10 +3634,10 @@
     },
     "thamaago/radio": {
       "name": "radyo",
-      "description": "Dünya radyosu ve stüdyo: 40.000+ istasyon, kaydırmalı ayar, Deezer kapakları, Spotify/YT bağlantılı şarkı geçmişi, ses çıkışı, uyku zamanlayıcısı, veri tasarrufu ve radyolu alarm",
+      "description": "Ülke ve türe göre 40.000+ istasyonlu bağımsız dünya radyo stüdyosu, FM kadranı, canlı ICY parçaları, özel ön ayarlar ve yavaşça açılan Radyo Alarmı",
       "source": {
         "name": "radio",
-        "description": "World radio widget & studio: 40,000+ stations, swipe tuner, cover art from Deezer, track history with Spotify/YT links, audio output badge, fade-out sleep timer, data saver & Radio Alarm"
+        "description": "Standalone world radio studio with 40,000+ stations by country & genre, FM tuner dial, live ICY tracks, custom presets, and fade-in Radio Alarm"
       }
     },
     "theaaryanom/cve-sentinel": {
@@ -4350,30 +3702,6 @@
       "source": {
         "name": "spider",
         "description": "A pet jumping spider: it wanders a scrolling meadow, grooms, looks around, courts, blinks, and pounces on a fly you drop with a tap. Left alone, it falls asleep and wakes on a double tap."
-      }
-    },
-    "tlubowe/market-tape": {
-      "name": "borsa bandı",
-      "description": "Yahoo Finance'ten kayan hisse fiyatları ve yüzde değişimler. En fazla 12 hisseyi, renkleri ve hızı düzenlemek için dokun.",
-      "source": {
-        "name": "Market Tape",
-        "description": "Scroll through stock prices and percentage changes from Yahoo Finance. Tap to edit up to 12 listings, colors and speed."
-      }
-    },
-    "tlubowe/pixel-art": {
-      "name": "piksel sanatı",
-      "description": "Her fotoğrafı özel paletler, dithering ve kadrajla retro piksel sanatına dönüştür",
-      "source": {
-        "name": "pixel art",
-        "description": "Turn any photo into retro pixel art with custom palettes, dithering, and framing"
-      }
-    },
-    "tlubowe/web-search": {
-      "name": "web araması",
-      "description": "Sesli arama ve arama motoru seçimi olan arama çubuğu",
-      "source": {
-        "name": "web search",
-        "description": "Search bar with voice search and a choice of search engines"
       }
     },
     "toniavanza/agy-limits": {
@@ -4490,10 +3818,10 @@
     },
     "tuchnyak/currency-rate": {
       "name": "döviz kuru",
-      "description": "Bir döviz çiftinin güncel kuru, ExchangeRate-API’den",
+      "description": "Google Finance'ten bir döviz çiftinin kuru; bir gün, bir hafta veya bir aylık grafikle",
       "source": {
         "name": "currency rate",
-        "description": "Current exchange rate of a currency pair, from ExchangeRate-API"
+        "description": "Exchange rate of a currency pair from Google Finance, with a chart for a day, a week or a month"
       }
     },
     "tuchnyak/disk-bars": {
@@ -4514,18 +3842,10 @@
     },
     "tuchnyak/globe": {
       "name": "küre",
-      "description": "Canlı gece ve gündüzü, kasırgaları, şimşekleri, Ay, Güneş, 5000 gerçek yıldızı ve Latince, İngilizce ya da Rusça adlı takımyıldız çizgileriyle 8 bit bir Dünya. Rastgele olaylar.",
+      "description": "Canlı gece ve gündüzü, kasırgaları, şimşekleri, Ay ve gölgesi, Güneş ve 5000 gerçek yıldızıyla 8 bit bir Dünya. Rastgele olaylar: kutup ışığı, asteroitler, UFO, roket, ISS, güvercin, Ded Moroz.",
       "source": {
         "name": "globe",
-        "description": "An 8-bit Earth with live day and night, hurricanes, lightning, the Moon, the Sun, 5000 real stars and constellation lines named in Latin, English or Russian. Random events."
-      }
-    },
-    "tuchnyak/go": {
-      "name": "go",
-      "description": "GNU Go'ya karşı 9x9, 13x13 veya 19x19 tahtada handikap ve puanlamayla Go (weiqi, baduk) oyna; tam ekranda canlı sahneleri olan altı anime rakipten birini seç.",
-      "source": {
-        "name": "go",
-        "description": "Play Go (weiqi, baduk) against GNU Go on 9x9, 13x13 or 19x19 with handicap and scoring, and pick one of six anime opponents with living scenes on the full screen."
+        "description": "An 8-bit Earth with live day and night, hurricanes, lightning, the Moon and its shadow, the Sun, and 5000 real stars. Random events: aurora, asteroids, UFO, rocket, ISS, a dove, Ded Moroz."
       }
     },
     "tuchnyak/panelka": {
@@ -4608,14 +3928,6 @@
         "description": "Describe a widget in plain words and Claude Code writes and checks it. You see what it runs before you add it to your home screen"
       }
     },
-    "v-neonshift/city-weather": {
-      "name": "şehir havası",
-      "description": "İsterseniz bölgenizin Pixel Metropolis duvar kâğıdını çizer. Yaklaşık alanı OpenStreetMap ve Open-Meteo'ya gönderir. Linux gerekir.",
-      "source": {
-        "name": "City Weather",
-        "description": "Opt in to make a local Pixel Metropolis wallpaper. Sends approximate area to OpenStreetMap and Open-Meteo. Requires Linux."
-      }
-    },
     "v-yagutkin/alphabet-menu": {
       "name": "Alfabetik Menü",
       "description": "Arama, favoriler, klasörler ve iki kenardan da hızlı gezinme sunan alfabetik uygulama menüsü",
@@ -4638,14 +3950,6 @@
       "source": {
         "name": "sea battle",
         "description": "Classic 10x10 sea battle against a local bot with an animated idle battle scene, ranks, and skins."
-      }
-    },
-    "vatalasasidhar/daily-pulse": {
-      "name": "günün nabzı",
-      "description": "Son saatlerin hava durumu, hava kalitesi, borsa endeksleri ve haberleri (manşet, piyasa, yapay zekâ), en yeniler önce. Özet, şehir ve süre için dokunun",
-      "source": {
-        "name": "daily pulse",
-        "description": "Weather, air quality, market indices, and live headlines (top, markets, AI) filtered to the last N hours and sorted newest-first. Tap for full briefing, city, and hours setting."
       }
     },
     "vberson/radio-player": {
@@ -4750,14 +4054,6 @@
       "source": {
         "name": "weather & wear",
         "description": "Local weather and practical outfit suggestions with saved clothing preferences. Requires Codex installed and signed in."
-      }
-    },
-    "vplite/signal-clock": {
-      "name": "sinyal saati",
-      "description": "Çalan şarkının sözlerini dalgasına yazan osiloskoplu terminal saati. Sözler için şarkı ve sanatçı LRCLIB'e, hava durumu için yaklaşık konumun wttr.in'e gider",
-      "source": {
-        "name": "signal-clock",
-        "description": "A terminal clock with an oscilloscope that writes the lyrics of the playing song into its wave. Song and artist go to LRCLIB for the lyrics, your rough location to wttr.in for the weather"
       }
     },
     "w-m-hill/julia-lamp": {
@@ -4872,22 +4168,6 @@
         "description": "A native tty-clock: big block digits in terminal green, live seconds, a full-screen clock, settings, and minutes over hours in portrait"
       }
     },
-    "wowant/battery-live": {
-      "name": "canlı pil",
-      "description": "Pil seviyesi, voltaj ve şarj ya da deşarj akımı, bölmeli bir şarj çubuğuyla. Akım üç saniyede bir yenilenir.",
-      "source": {
-        "name": "Battery Live",
-        "description": "Track battery level, voltage and charging or discharge current with a segmented charge bar. Current refreshes every three seconds."
-      }
-    },
-    "wowant/code-chat": {
-      "name": "kod sohbeti",
-      "description": "OpenCode 2 ile sohbet et, resim ekle, model seç, oturumları yönet veya sil. Yerel hizmeti başlatır ve sohbetleri cihazda saklar.",
-      "source": {
-        "name": "code chat",
-        "description": "Chat with OpenCode 2, attach images, select models and manage or delete sessions. Starts the local service and saves chats on the device."
-      }
-    },
     "yoshkin-code/lexicon": {
       "name": "lexicon",
       "description": "Öğrendiğin kelimeler: kutucukta yazarak veya dikte ederek ekle, yapay zekâ asistanının onları ne sıklıkla kullandığını gör, tam liste, açıklamalar ve düzenleme için aç.",
@@ -4926,14 +4206,6 @@
       "source": {
         "name": "quran",
         "description": "A daily Quran verse with Arabic, transliteration and an English meaning"
-      }
-    },
-    "zimixin/day-dial": {
-      "name": "gün kadranı",
-      "description": "Dairesel gün planlayıcı: takvim etkinlikleri 12/24 saatlik kadranda dilimler olarak, kaydırılabilir ajanda listesiyle",
-      "source": {
-        "name": "day-dial",
-        "description": "Circular day planner: calendar events as sectors on a 12/24-hour dial with a scrollable agenda list."
       }
     },
     "zshadow168-hub/christmas-snow-globe": {
@@ -5010,20 +4282,12 @@
         "description": "8x8 block puzzle with glossy beveled pieces, combo streaks, multi-line clear bonuses, and procedural audio SFX"
       }
     },
-    "aikudev/doomscroll": {
-      "name": "doomscroll",
-      "description": "Kaydırmalarını saymak için ekranı erişilebilirlik izniyle gün boyu arka planda okur (Google Play sürümünde yok); temalar, grafikler ve hatırlatmalar içerir.",
-      "source": {
-        "name": "Doomscroll",
-        "description": "Runs in the background all day reading the screen via accessibility access (not in the Google Play build) to count scrolls with themes, charts, and nudges."
-      }
-    },
     "aikudev/rail-rush": {
       "name": "rail rush",
-      "description": "Orman harabelerinde 3D sonsuz koşu: trenlerden kaçmak için kaydırın, jeton toplayın ve güçlendirmelerinizi geliştirin",
+      "description": "Rail Rush: özgün kahramanlar, devriye dronları, uçan kaykaylar, geliştirmeler ve prosedürel synth müzikle tam ekran 3B sonsuz koşu oyunu",
       "source": {
         "name": "rail rush",
-        "description": "A 3D endless runner through jungle ruins: swipe to dodge trains, collect coins and upgrade your boosts"
+        "description": "Rail Rush: full-screen 3D endless runner with original heroes, patrol drones, hoverboards, upgrades, and procedural synth music"
       }
     },
     "alexanderalimp/video-wallpapers": {
@@ -5180,10 +4444,10 @@
     },
     "dreamucxe/dino-hunter": {
       "name": "dino avcısı",
-      "description": "Tepeden görünümlü dinozor hayatta kalma nişancısı: 16 bölüm, Hayatta Kalma ve 97 görevli 16 bölgelik Hikâye Modu; 17 dinozor, canavar kitabı, 14 silah, I-V kademe, 18 yetenek, 76 başarım. Çevrimdışı.",
+      "description": "Tepeden görünüşlü dino hayatta kalma oyunu: beş bölüm ve hayatta kalma modu, harabeler, T. rex, Supersaurus, jet finali, boss'lar, sekiz silah, yakın dövüş ve yetenekler. Tamamen çevrimdışı.",
       "source": {
         "name": "Dino Hunter",
-        "description": "Top-down dino survival shooter: 16 stages, Survival and a 16-zone Story Mode with 97 quests; 17 dinos, a Bestiary, 14 guns, Tiers I-V, 18 skills and 76 achievements. Fully offline."
+        "description": "Top-down dino survival shooter: five stages plus survival, ruins, mounted gun, T. rex, Supersaurus, jet finale, bosses, eight guns, melee, perks, skill trees and a coin armory. Fully offline."
       }
     },
     "ghostonthe3rdfloor/bismuth": {
@@ -5224,14 +4488,6 @@
       "source": {
         "name": "wallpaper cycle",
         "description": "Auto-cycle theme wallpapers with per-theme time, order and resume position; marks the wallpaper on screen; add or exclude images, and save the theme's accent color to Documents"
-      }
-    },
-    "gustig/money-manager": {
-      "name": "para yöneticisi",
-      "description": "Kategori simgeleri, toplamlar, tarih aralıkları ve özel kategoriler içeren basit para yöneticisi",
-      "source": {
-        "name": "money manager",
-        "description": "Simple money manager with category icons, totals, date ranges and custom categories"
       }
     },
     "hermes-os/die-trying": {
@@ -5322,14 +4578,6 @@
         "description": "Pick a file and get its link or its QR code: the whole OWL file travels inside, and the other phone opens it in the launcher"
       }
     },
-    "kotyarastih-droid/wifi-scan": {
-      "name": "wi-fi tarama",
-      "description": "Yalnızca bu telefonun Wi-Fi ağını tarar: cihazlar, açık portlar ve mDNS/Tuya/TLS/HTTP izleri. Genel IP ve sağlayıcı ipwho.is ile yalnızca dokununca.",
-      "source": {
-        "name": "Wi-Fi scan",
-        "description": "Scans only the Wi-Fi network this phone is on: devices, open ports and mDNS/Tuya/TLS/HTTP fingerprints. Public IP and provider via ipwho.is only on tap."
-      }
-    },
     "lev333-loh/pixel-sand": {
       "name": "piksel kum",
       "description": "Gerçek tepkimeli 16 bit düşen kum simya sanal alanı (cam eritme, asit, kaynayan yağmur, şimşek iletimi), 4 yönlü eğim yerçekimi, 4 deney, 5 palet ve özel arka planlar.",
@@ -5356,10 +4604,10 @@
     },
     "mp5k/cube-timer": {
       "name": "küp zamanlayıcı",
-      "description": "Rubik küpü sayacı: 15 sn inceleme, 3B karıştırmalar, istatistikler, renk temaları, animasyonlu algoritmalarla cross, F2L, OLL ve PLL çalışması, PLL testi ve aralıkta yılbaşı süsleri",
+      "description": "Rubik küpü zamanlayıcısı: 15 sn inceleme, 3D karıştırmalar, istatistikler, renk temaları ve değiştirilebilen animasyonlu algoritmalarla cross, F2L, OLL, PLL alıştırması, rastgele antrenör, PLL testi",
       "source": {
         "name": "cube timer",
-        "description": "A Rubik's cube timer: 15 s inspection, 3D scrambles, stats, colour themes, practice for cross, F2L, OLL and PLL with animated algorithms, a PLL quiz, and holiday decorations in December"
+        "description": "A Rubik's cube timer: 15 s inspection, 3D scrambles, stats, colour themes, and practice for cross, F2L, OLL and PLL with animated algorithms you can replace, a random trainer and a PLL quiz"
       }
     },
     "nikitaseroun-ux/now-playing": {
@@ -5440,14 +4688,6 @@
       "source": {
         "name": "ISS Live",
         "description": "Shows the ISS position on a world map in real time and visible pass schedule for a chosen city"
-      }
-    },
-    "sedekus/omaprojects": {
-      "name": "omaprojects",
-      "description": "Yerel projeleri, Git dallarını, commit'leri ve projeye özel Omalauncher ajanlarını yönet.",
-      "source": {
-        "name": "omaprojects",
-        "description": "Manage local projects, Git branches, commits and project-specific Omalauncher agents."
       }
     },
     "serkonnet/full-screen-clock": {
@@ -5882,14 +5122,6 @@
         "description": "A Readeck client for a server or an export: lists, labels, search, a reader with pictures, notes and bulk changes. Summary and tidy-up use Claude Code, which sends the text to Anthropic"
       }
     },
-    "tuchnyak/call-by-phone": {
-      "name": "Call by Phone",
-      "description": "8-bit kişiler ve aramalar: tek dokunuşla aramak için sabitlenmiş kişi, favoriler, son aramalar, dalgalı alfabede tüm kişiler, tuş takımı, SMS ve kişiler uygulaması",
-      "source": {
-        "name": "Call by Phone",
-        "description": "Contacts and calls in 8-bit: a pinned contact for a one-tap quick call, favorites, recent calls, every contact on a wavy alphabet to slide along, a keypad, texts and the contacts app a tap away"
-      }
-    },
     "tuchnyak/disk-usage": {
       "name": "disk kullanımı",
       "description": "Depolamayı neyin doldurduğunu görün: Linux ve onunla paylaşılan telefon klasörleri için bir ağaç haritası ve klasör listesi",
@@ -6012,44 +5244,12 @@
         "description": "Spanish ASCII face for the Latin community: 3D spin, Matrix rain, swarm, five palettes, clock, news and an editable photo gallery. Remix images and RSS with your agent."
       }
     },
-    "chaitu87/error-cards": {
-      "name": "hata kartları",
-      "description": "sentry.io projeleriniz son 24 saatin hatalarıyla kartlar hâlinde, her projenin sorunlarıyla birlikte. sentry.io jetonu gerekir.",
-      "source": {
-        "name": "error cards",
-        "description": "Your sentry.io projects as cards with the last 24 hours of errors, and each project's issues. Needs an auth token from sentry.io."
-      }
-    },
-    "chaitu87/hacker-news": {
-      "name": "hacker news",
-      "description": "Terminal görünümünde Hacker News: ana sayfa, yeniler, Ask ve Show, okunabilir konu başlıkları",
-      "source": {
-        "name": "hacker news",
-        "description": "Hacker News as a terminal: front page, newest, Ask and Show, and a thread you can read"
-      }
-    },
     "codercat346/hex-nest": {
       "name": "hex nest",
       "description": "Dragon tarzı altıgen bir yuva üzerinde temaya uyumlu komuta güvertesi: açmak için sürükle, yakınlaştırıp kaydırmak için mod değiştir. druspect'in Hex Command'ı temel alındı.",
       "source": {
         "name": "hex nest",
         "description": "A theme-aware command deck above a Dragon-style hex nest: drag to launch, switch modes to zoom and pan. Based on druspect's Hex Command."
-      }
-    },
-    "cozygalvinism/news": {
-      "name": "haberler",
-      "description": "Google News: takip ettiğin konular, kaynaklar ve aramalardan oluşan kendi akışın, ayrıca manşetler ve bölümler",
-      "source": {
-        "name": "news",
-        "description": "Google News: your own feed from followed topics, sources and searches, plus top stories and sections"
-      }
-    },
-    "cyoren/puzzlestack": {
-      "name": "puzzlestack destesi",
-      "description": "Puzzlestack: bir dakikalık bulmacaların tüm destesi, launcher içinde oynanır",
-      "source": {
-        "name": "puzzlestack deck",
-        "description": "Puzzlestack: the full deck of one-minute puzzles, playable inside your launcher"
       }
     },
     "daniil43ru/digital-eye": {
@@ -6090,14 +5290,6 @@
       "source": {
         "name": "Omagara",
         "description": "Niagara-inspired transparent home face with elastic alphabetical navigation, app and contact search, notifications, calendar, timers and world clocks"
-      }
-    },
-    "djoystick/launch-deck": {
-      "name": "Başlatma Paneli",
-      "description": "Projelerin için bir başlatma paneli: başlatma komutları ekle, düzenle ve kaldır, sonra bir karta dokunarak komutunu terminalde aç.",
-      "source": {
-        "name": "Launch Deck",
-        "description": "A launch deck for your projects: add, edit and remove launch commands, then tap a card to open one in a terminal."
       }
     },
     "druspect/hex-command": {
@@ -6146,22 +5338,6 @@
       "source": {
         "name": "klipper",
         "description": "Klipper 3D printer monitor over Moonraker: temperatures, print status, fans, MCU load, sensors, output pins and macros"
-      }
-    },
-    "gedankenn/brutalistacyber": {
-      "name": "Brutalistacyber",
-      "description": "Portekizce dört cyberdeck sayfası: hava durumu, ajanda ve Deep Work; yerel yapay zeka kullanımı, GitHub ve radar; güç, ağ ve sistem osiloskopları; uygulamalar, medya ve shell.",
-      "source": {
-        "name": "Brutalistacyber",
-        "description": "Four cyberdeck pages in Portuguese: weather, agenda and Deep Work; local AI usage, GitHub and radar; power, network and system scopes; apps, media and shell."
-      }
-    },
-    "gedankenn/grafite-bruto": {
-      "name": "Grafite Bruto",
-      "description": "Portekizce dört sayfa: hava durumu ve ajanda, yerel yapay zekâ kullanımı ve Codex kotaları, uygulamalar ve sistem bilgileri, terminal ve koi.",
-      "source": {
-        "name": "Grafite Bruto",
-        "description": "Four pages in Portuguese: weather and agenda, local AI usage and Codex quotas, apps and system stats, terminal and koi."
       }
     },
     "ghostonthe3rdfloor/app-drawer": {
@@ -6244,36 +5420,12 @@
         "description": "The Guide's screen from the 2005 Hitchhiker's film, alive, in four pages: the film's index menu; time, sky and events; Claude Code and Codex; music and notifications"
       }
     },
-    "hermes-os/the-room": {
-      "name": "oda",
-      "description": "Işıktan bir ev: saat ön duvara oyulmuş, arkasındaki odalarda gününüz, insanlar, müzik, uygulamalar ve gökyüzü var. İçinden yürüyün.",
-      "source": {
-        "name": "the room",
-        "description": "A house of light: the time is cut through the front wall, and your day, people, music, apps and sky are rooms behind it. Walk through."
-      }
-    },
     "hermes-os/tide": {
       "name": "tide · plan",
       "description": "Temanda dört sayfa buzlu cam: aylık takvim, görevler ve saat, bildirimler ve anahtarlar, müzik çalarlı beslenebilen koi göleti ve bir uygulamaya basılı tutarak düzenlediğin dock",
       "source": {
         "name": "tide · plan",
         "description": "Four pages of frosted glass in your theme: a month calendar, tasks and the time, notifications and switches, a koi pond to feed with a music player, and a dock you arrange by holding an app"
-      }
-    },
-    "hermes-os/twist": {
-      "name": "twist",
-      "description": "Telefonunuz bir kule: her yüzü bir sayfa, her katı parmağınızın altında ayrı döner",
-      "source": {
-        "name": "twist",
-        "description": "Your phone is a tower: every side is a page, and every floor turns on its own under your finger"
-      }
-    },
-    "hermes-os/unfold": {
-      "name": "unfold",
-      "description": "Telefonunuz üç boyutlu bir kitap: sayfayı başparmağınızla çevirin, sıradaki kâğıt sahne ayağa kalksın; gününüz, mektuplar, müzik, hava, uygulamalar ve anahtarlar.",
-      "source": {
-        "name": "unfold",
-        "description": "Your phone is a pop-up book: turn the page with your thumb and the next paper scene stands up, with your day, letters, music, weather, apps and switches."
       }
     },
     "howieduhzit/daybook": {
@@ -6330,14 +5482,6 @@
       "source": {
         "name": "old-style newspapers",
         "description": "Curious and tech news set as an old newspaper: Kazakh, Victorian London, Shanghai or Tokyo, in English, Russian or Kazakh"
-      }
-    },
-    "jenekf/amber-player": {
-      "name": "kehribar çalar",
-      "description": "Yandex Music uygulaması için tam ekran çalar: kapak, parça, beğeni, ilerleme çubuğu, kontroller, şarkı sözleri, ses çıkışı ve sıra, bir şey çalmazken ayrı bir ekranla",
-      "source": {
-        "name": "amber player",
-        "description": "A full-screen player for the Yandex Music app: cover, track, like, seek bar, playback controls, lyrics, output device and queue, with a dedicated empty state."
       }
     },
     "jenskock/news": {
@@ -6420,14 +5564,6 @@
         "description": "Air raid alerts by city across Ukraine: status, type and direction of the threat, a rough arrival time and the Air Force's summary. Data: siren.pp.ua, @kpszsu. In Russian"
       }
     },
-    "luciy90/apps-md": {
-      "name": "Apps.md",
-      "description": "Markdown tarzı uygulama başlatıcı: iç içe kategoriler, ayarlanabilir paletler ve sıralanabilir simgeler. schwartztps'in My Apps yüzünden uyarlandı",
-      "source": {
-        "name": "Apps.md",
-        "description": "Markdown-style app launcher with nested categories, adjustable palettes and icon reordering. Based on My Apps by schwartztps."
-      }
-    },
     "madness807/servers": {
       "name": "sunucular",
       "description": "Yerel web sunucularını evden çalıştır: başlat, durdur, günlükler, canlı trafik, düzeltici ajanlı çökme uyarıları, Ollama belleği ve pil koruması",
@@ -6458,14 +5594,6 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
-      }
-    },
-    "mechneerd/companion-deck": {
-      "name": "yardımcı panel",
-      "description": "Saat, aylık takvim ve pil, şarj, depolama, hava durumu, müzik, bellek, alarm ve ağ kartları olan derli toplu bir ana ekran paneli",
-      "source": {
-        "name": "companion-deck",
-        "description": "A compact home dashboard with an overview clock, monthly calendar, and cards for battery, charging, storage, weather, music, memory, alarm and network"
       }
     },
     "melzlord/network": {
@@ -6556,44 +5684,12 @@
         "description": "Your GitHub as a terminal session: contributions, latest commits and repositories, from the gh CLI"
       }
     },
-    "prchchnk/habits": {
-      "name": "alışkanlıklar",
-      "description": "Alışkanlık takibi: gün, hafta, ay, çeyrek ve yıl için hedefler ve sınırlar, seriler ve takvim. Geçmiş telefonda kalır. Simge araması iconify.design'a sorar.",
-      "source": {
-        "name": "Habits",
-        "description": "Habit tracker: goals and limits for day, week, month, quarter and year, with streaks and a calendar. History stays on the phone. Searching for an icon asks iconify.design."
-      }
-    },
-    "prchchnk/iguazu": {
-      "name": "iguazu",
-      "description": "Favoriler, harf şeridi ve köşe düğmesi, bulunduğunuz yerin havası, sıradaki etkinlik ve isterseniz Duolingo serisi. Yaklaşık konumunuzu wttr.in'e gönderir.",
-      "source": {
-        "name": "Iguazu",
-        "description": "Iguazu: favorites, a letter rail and a corner button, weather from where you are, the next event, and an optional Duolingo streak. Sends your approximate location to wttr.in."
-      }
-    },
     "rat0sh1/tty0": {
       "name": "tty0",
       "description": "tmux oturumu tarzında bir Arch Linux paneli: bölmeler ve bir durum çubuğu",
       "source": {
         "name": "tty0",
         "description": "An Arch Linux dashboard styled as a tmux session: panes and a status bar"
-      }
-    },
-    "raushan2015/raushans-phone": {
-      "name": "Raushan's-Phone",
-      "description": "Telefonun bir bakışta: saat, sistem yükü, pil sağlığı, müzik, hızlı düğmeler, bildirimler ve son uygulamalar tek sayfada",
-      "source": {
-        "name": "Raushan's-Phone",
-        "description": "Your phone at a glance: clock, system load, battery health, music, quick toggles, notifications and recent apps on one page"
-      }
-    },
-    "rudrakashyap6674-code/solar-system": {
-      "name": "güneş sistemi",
-      "description": "Hareket halindeki güneş sistemi: bir gezegeni ve uydularını ziyaret etmek için dokun, duraklatmak için basılı tut",
-      "source": {
-        "name": "solar-system",
-        "description": "The solar system in motion: tap a planet to visit it and its moons, hold to pause"
       }
     },
     "rystedtcreative/rivian": {
@@ -6634,22 +5730,6 @@
       "source": {
         "name": "my apps",
         "description": "Your apps in categories: sorted automatically at first, then arranged your way"
-      }
-    },
-    "seanhsimpson/koi-garden": {
-      "name": "koi bahçesi",
-      "description": "Günün saatini ve wttr.in hava durumunu izleyen tam ekran piksel sanatı bahçede koi besle. Gizli oyunları bul: Koi Dive, Frog Crossing ve Heron Flight.",
-      "source": {
-        "name": "koi garden",
-        "description": "Feed koi in a full-screen pixel art garden that follows the time of day and the weather from wttr.in. Find the hidden games: Koi Dive, Frog Crossing and Heron Flight."
-      }
-    },
-    "seanhsimpson/living-scripture": {
-      "name": "Living Scripture",
-      "description": "Günde altı kez değişen 42 resimli BSB ayeti. Geri sayım, hızlı uygulamalar, bildirimler, isteğe bağlı hava durumu ve aktivite. Ayarlar için tarihe dokun.",
-      "source": {
-        "name": "Living Scripture",
-        "description": "42 illustrated BSB passages rotate six times daily. Custom countdown, quick apps, notifications, optional weather and activity. Tap the date for settings."
       }
     },
     "sifi11/christmas-tree": {
@@ -6700,46 +5780,6 @@
         "description": "Mission control: live CPU, memory, storage and latency, processes you can kill, a shell, a terminal, your inbox, phone switches and an agent prompt"
       }
     },
-    "simonschubert/copperplate": {
-      "name": "copperplate",
-      "description": "Günün, hayali bir adanın gravür deniz haritası: kıyısı 24 saat, etkinlikler liman, bir gemi şu anki saatte yol alıyor, mesajlar tekneyle geliyor. Geceleri koyu",
-      "source": {
-        "name": "copperplate",
-        "description": "Your day as an engraved chart of an invented island: its coast is the 24 hours, events are harbours, a ship sails at the present time and messages come in by boat. Coloured by hand, dark at night"
-      }
-    },
-    "simonschubert/corner-street": {
-      "name": "corner street",
-      "description": "Telefonunla yaşayan minik izometrik bir sokak köşesi: ışık güneşi izler; sokağın altındaki istasyon etkinliklerini, posta odası mesajlarını, bodrum da müziğini gösterir",
-      "source": {
-        "name": "corner-street",
-        "description": "A tiny isometric street corner that lives with your phone: the light follows the sun, and under the street a station shows your events, a mail room your messages and a cellar your music"
-      }
-    },
-    "simonschubert/cutaway": {
-      "name": "cutaway",
-      "description": "Ortadan kesilmiş bir denizaltı: saat kulesindeki numara, mesajlar telsiz odasında, etkinlikler haritada, pil ise geminin aküsü. Sen gelince gövde kaplaması kayarak açılır",
-      "source": {
-        "name": "cutaway",
-        "description": "A submarine cut open: the time is the number on its sail, messages lie in the radio room, events on the chart, and the battery is the battery. The plating slides off as you arrive"
-      }
-    },
-    "simonschubert/flower-cards": {
-      "name": "flower cards",
-      "description": "Minder üstünde Japon çiçek kartları: ayın kartı, kâğıt şeritlerde etkinlikler, sade kartlarda mesajlar, pilin olan deste ve yağmurda çıkan yağmur kartı",
-      "source": {
-        "name": "flower cards",
-        "description": "Japanese flower cards dealt on a mat: the card of the month, your events on paper ribbons, messages on plain cards, a draw pile that is your battery, and a rain card when it rains"
-      }
-    },
-    "simonschubert/interchange": {
-      "name": "interchange",
-      "description": "Günün bir metro haritası: etkinlikler durak, mesajlar bir hat, pil ve şarkı üzerinde tren giden ray, hava durumu bir nehir. Sen gelince hatlar kendini çizer",
-      "source": {
-        "name": "interchange",
-        "description": "Your day as a transit map: events are stops, messages a line, the battery and your song tracks a train runs along, the weather a river. The lines draw themselves as you arrive"
-      }
-    },
     "simonschubert/letterpress": {
       "name": "letterpress",
       "description": "u/Every_Comparison_992'nin Paper Launcher düzeninden esinlenen iki mürekkepli afiş: siyah ve kırmızı saat, dikine gün, zirvelerin ardında saniyeli dağlar, müzik, hava, pil ve uygulamalar",
@@ -6764,22 +5804,6 @@
         "description": "A quiet page: a thin clock, the day as a hairline, one line about the phone and your most used apps as plain words"
       }
     },
-    "simonschubert/neon-coast": {
-      "name": "neon sahil",
-      "description": "Synthwave bir gece sürüşü: çizgili güneşin üstünde krom saat, müziğinle hızlanan yol ve yakıt, kaset, mesaj ve uygulamalarla bir gösterge paneli. Neon sahil uygulama çekmecesiyle uyumlu",
-      "source": {
-        "name": "neon coast",
-        "description": "A synthwave night drive: a chrome clock over a striped sun, a road that speeds up with your music, and a dashboard with fuel, tape, messages and apps. Matches the neon coast app drawer"
-      }
-    },
-    "simonschubert/object-chamber": {
-      "name": "object chamber",
-      "description": "Gününle dolu bir kaleydoskop: etkinlikler cam çubuk, mesajlar boncuk, pil altın, hava ise içindeki yağ. Çevir, eğ ya da dokun, parçalar yuvarlansın",
-      "source": {
-        "name": "object-chamber",
-        "description": "A kaleidoscope filled with your day: events are glass canes, messages beads, the battery gold, the weather the oil they drift in. Turn it, tilt it or tap it, and the pieces tumble"
-      }
-    },
     "simonschubert/omarchy": {
       "name": "omarchy",
       "description": "Bir Omarchy oturumu: bir çubuk, döşenmiş pencereler, fastfetch, quattro commit'leri ve uygulamaların",
@@ -6788,36 +5812,12 @@
         "description": "An Omarchy session: a bar, tiled windows, fastfetch, quattro commits, and your apps"
       }
     },
-    "simonschubert/paperback": {
-      "name": "paperback",
-      "description": "E-mürekkep için eski bir kitap sayfası: saate göre değişen bir gravür, bir paragrafta günün, içindekiler olarak uygulamaların, dipnot olarak mesajlar. Beyaz üstüne siyah, hiçbir şey kıpırdamaz",
-      "source": {
-        "name": "paperback",
-        "description": "A page of an old book, made for e-ink: an engraving that follows the hour, your day told as a paragraph, your apps as the contents and messages as footnotes. Black on white, and nothing moves"
-      }
-    },
-    "simonschubert/pinstripe": {
-      "name": "ince çizgi",
-      "description": "2000'lerin başından bir masaüstü: sürükleyip dock'a küçülttüğün çizgili pencereler, jel düğmeler, metal bir oynatıcı ve parmağının altında büyüyen bir dock. Uygulama çekmecesiyle uyumlu",
-      "source": {
-        "name": "pinstripe",
-        "description": "A desktop from the early 2000s: striped windows you drag, close and shrink into the dock, gel buttons, a brushed metal player and a dock that swells under your finger. Matches the pinstripe app drawer"
-      }
-    },
     "simonschubert/pixel": {
       "name": "piksel",
       "description": "Güne ve havaya uyan 8-bit bir manzara; kalp olarak pil, jeton olarak bildirimler ve envanter olarak uygulamaların",
       "source": {
         "name": "pixel",
         "description": "An 8-bit landscape that follows the day and the weather, with the battery as hearts, notifications as coins and your apps as an inventory"
-      }
-    },
-    "simonschubert/scrollwheel": {
-      "name": "scrollwheel",
-      "description": "Telefonun cep müzik çalar olsun: büyük tekerleği mesajlar, müzik ve tüm uygulamalar arasında çevir, açmak için bas, onunla tuğla kırma oyna. Altı metal rengi. scrollwheel çekmecesiyle uyumlu",
-      "source": {
-        "name": "scrollwheel",
-        "description": "Your phone as a pocket music player: spin the big wheel through messages, music and every app, press to open, and play bricks with it. In six metal colors. Matches the scrollwheel app drawer"
       }
     },
     "simonschubert/skywatcher": {
@@ -6834,22 +5834,6 @@
       "source": {
         "name": "sleeve",
         "description": "A fifties record sleeve of a home page: time on side A or B, date, a VU battery meter, an album cover of guitars and a record, what's playing, search and apps as record labels"
-      }
-    },
-    "simonschubert/soft-plaza": {
-      "name": "yumuşak meydan",
-      "description": "Mermer ve damalı zeminli bir vaporwave avlusu, üstünde eski bir masaüstü: krom küre, müzik, gökyüzü ve mesaj pencereleri, sürükleyince iz bırakan bir saat. Uygulama çekmecesiyle uyumlu",
-      "source": {
-        "name": "soft plaza",
-        "description": "A vaporwave courtyard of marble and checkerboard with an old desktop on it: a chrome ball, windows for music, sky and mail, and a clock you drag to leave a trail. Matches the soft plaza drawer"
-      }
-    },
-    "simonschubert/star-signal": {
-      "name": "yıldız sinyali",
-      "description": "Sihirli bir kahramanın pastel tonlu radyo programı: arkasında büyük bir saat, yayında müziğin, hayran mektubu olarak bildirimlerin ve asasına güç veren yıldızlar olarak pilin",
-      "source": {
-        "name": "star signal",
-        "description": "A magical heroine's radio show in pastels: a big clock behind her, your music on air, your notifications as fan letters and your battery as the stars that power her staff"
       }
     },
     "simonschubert/terminal": {
@@ -6916,28 +5900,12 @@
         "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
       }
     },
-    "v-neonshift/night-run": {
-      "name": "gece sürüşü",
-      "description": "Codex sınırlarınız değiştikçe neon trafikte yarışın. Yerel oturum jetonlarını sayar, ikinci sayfada beş saatlik ve haftalık kullanımı karşılaştırır.",
-      "source": {
-        "name": "Night Run",
-        "description": "Race through neon traffic as your Codex limits change. Track local session tokens and compare five-hour and weekly usage on a second page."
-      }
-    },
     "v-yagutkin/holo-engine": {
       "name": "Holo Engine",
       "description": "8 etkileşimli modlu (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 temalı ve 3D jiroskoplu tam ekran holografik bilim kurgu yüzü.",
       "source": {
         "name": "Holo Engine",
         "description": "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
-      }
-    },
-    "v-yagutkin/phosphor": {
-      "name": "PHOSPHOR",
-      "description": "Kedili endüstriyel çöl ve karlı şehir sahneleri, favori uygulamalar, gruplanmış bildirimler, iki haftalık planlayıcı ve sistem kontrolleri.",
-      "source": {
-        "name": "PHOSPHOR",
-        "description": "Industrial desert and snowy city scenes with cats, favorite apps, grouped notifications, a two-week planner and system controls."
       }
     },
     "virrann/daily-learning": {
@@ -6982,30 +5950,6 @@
     }
   },
   "panels": {
-    "2smallblls/cube-drawer": {
-      "name": "küp çekmece",
-      "description": "Tüm uygulamalarınız döndürebileceğiniz, arayabileceğiniz, gruplayıp yeniden şekillendirebileceğiniz bloklardan 3D bir figür; kendi şekilleriniz de olur",
-      "source": {
-        "name": "cube drawer",
-        "description": "All your apps as a 3D figure of blocks to turn, search, group and reshape, with your own shapes too."
-      }
-    },
-    "2smallblls/t-300-drawer": {
-      "name": "uygulama çekmecesi",
-      "description": "Başlatıcının uygulama çekmecesi, T-300 kasasına koyduğunuz uygulamalar olmadan. Kasa listesi için Linux gerekir",
-      "source": {
-        "name": "app drawer",
-        "description": "The launcher's app drawer, leaving out the apps you put in the T-300 vault. Needs Linux for the vault's list"
-      }
-    },
-    "aikudev/glass-controls": {
-      "name": "cam kontroller",
-      "description": "Koyu buzlu cam üzerinde kontroller ve bildirimler: bağlantılar, medya, parlaklık ve ses, ses kanalları, AirPods, hızlı düğmeler, odak modları ve kaydırılabilir bildirimler",
-      "source": {
-        "name": "glass controls",
-        "description": "Controls and notifications on dark frosted glass: connectivity orbs, media deck, brightness & volume capsules, audio streams, AirPods, quick toggles, focus modes, and swipeable notifications."
-      }
-    },
     "bloknayrb/categorized-drawer": {
       "name": "kategorili çekmece",
       "description": "Uygulama çekmecesi: harf şeridiyle A'dan Z'ye, kurulum tarihine göre ya da kategori klasörleriyle. app categories widget'ıyla yeni uygulama adları Claude Code üzerinden Anthropic'e gider",
@@ -7030,36 +5974,12 @@
         "description": "Swipe up for most-used apps, recent ones, then every app by letter, with favs in reach above the bar"
       }
     },
-    "electrocrem/holo-control": {
-      "name": "holo kontrol",
-      "description": "Aşağı kaydırınca açılan Ghost in the Shell tarzı kontrol paneli: anahtarlar, ses, medya, bildirimler ve ayarlar",
-      "source": {
-        "name": "holo control",
-        "description": "A Ghost in the Shell style control panel for a swipe down: switches, volume, media, notifications and settings"
-      }
-    },
-    "gvarga091/category-dock": {
-      "name": "kategori doku",
-      "description": "Uygulamaları kategorilere ayıran uygulama çekmecesi: her birine bir sayfa, altta dokunup kaydırmak için bir dok; kendi kategorilerinizi oluşturun",
-      "source": {
-        "name": "category dock",
-        "description": "An app drawer that sorts apps into categories, one page each, with a dock of them at the bottom to tap or swipe; make your own"
-      }
-    },
-    "kgnt7/emberdeck": {
-      "name": "emberdeck",
-      "description": "Cep konsolu biçiminde bir uygulama çekmecesi: ok tuşları uygulamalarında gezinir, GO onları açar, küçük bir piksel ejderha da sana eşlik eder. Altı kasa",
-      "source": {
-        "name": "emberdeck",
-        "description": "An app drawer as a pocket console: arrow keys run through your apps, GO opens them, and a little pixel dragon keeps you company. Six shells"
-      }
-    },
     "ombhortake/app-drawer-plus": {
       "name": "uygulama çekmecesi plus",
-      "description": "Evrensel aramalı uygulama çekmecesi: 3 düzen, canlı döviz ve birim çevirici, otomatik kategoriler, PIN korumalı gizli uygulamalar, ızgara ve boyut ayarları",
+      "description": "Evrensel aramalı uygulama çekmecesi: 3 düzen, canlı döviz ve birim çevirici, otomatik kategoriler, PIN kasası, ızgara ve boyut ayarları",
       "source": {
         "name": "App Drawer Plus",
-        "description": "Universal search app drawer: 3 layouts, live currency & unit converter, auto-categories, PIN-gated hidden apps, grid & size controls"
+        "description": "Universal search app drawer: 3 layouts, live currency & unit converter, auto-categories, PIN vault, grid & size controls"
       }
     },
     "phoenixbyrd/modern-drawer": {
@@ -7078,44 +5998,12 @@
         "description": "A modern Android-style swipe-down shade: quick-settings tiles, brightness and volume, media and notifications"
       }
     },
-    "ratefag/typewriter-calc": {
-      "name": "daktilo hesap makinesi",
-      "description": "Daktilo tarzı hesap makinesi: aşağı kaydır, yuvarlak tuşlar, siyah beyaz görünüm",
-      "source": {
-        "name": "typewriter-calc",
-        "description": "Typewriter-style calculator: swipe down, round keys, black-and-white aesthetic"
-      }
-    },
     "simonschubert/bloom": {
       "name": "çiçek",
       "description": "Simgelerin kullanımla büyüdüğü bir uygulama çekmecesi: en çok açtığın uygulamalar en büyük, hiç açmadıkların sonda küçük durur. Şu an kullandığını izler",
       "source": {
         "name": "bloom",
         "description": "An app drawer where icons grow with use: the apps you open most are the biggest, the ones you never open sit small at the end. It follows what you use now"
-      }
-    },
-    "simonschubert/copperplate": {
-      "name": "copperplate",
-      "description": "Uygulama çekmecesi eski bir gravür yol haritası: A'dan Z'ye tek bir yol, uygulamaların yol kenarındaki yerler, en çok kullandıkların üstteki planda. copperplate yüzüyle uyumlu",
-      "source": {
-        "name": "copperplate",
-        "description": "The app drawer as an old engraved strip map: one road from A to Z with your apps as the places beside it, and the ones you open most on a plan at the top. Matches the copperplate face"
-      }
-    },
-    "simonschubert/corner-street": {
-      "name": "corner street",
-      "description": "Uygulama çekmecesi izometrik bir kasaba: her uygulamanın tabelasında simgesi olan küçük bir evi var, A’dan Z’ye sokak sokak, geceleri ışıklı. corner-street yüzüyle uyumlu",
-      "source": {
-        "name": "corner-street",
-        "description": "The app drawer as an isometric town: every app has its own little house with its icon on the sign, street after street from A to Z, lit up at night. Matches the corner-street face"
-      }
-    },
-    "simonschubert/cutaway": {
-      "name": "cutaway",
-      "description": "Uygulama çekmecesi bir denizaltının güverte planı: her harfe bir bölme, her uygulamaya bir ranza, en çok kullandıkların baş tarafta. cutaway yüzüyle uyumlu",
-      "source": {
-        "name": "cutaway",
-        "description": "The app drawer as a submarine's deck plan: a compartment for every letter, a berth for every app, and your most used ones in the bow. Matches the cutaway face"
       }
     },
     "simonschubert/day-ahead": {
@@ -7134,28 +6022,12 @@
         "description": "An app drawer for one thumb: apps on arcs around the corner your thumb rests in, letters on the outer ring. Slide along the letters, swing the arcs for more; left or right hand"
       }
     },
-    "simonschubert/flower-cards": {
-      "name": "flower cards",
-      "description": "Uygulama çekmecesi bir Japon çiçek kartı destesi: her harfe bir çiçek, her uygulamaya bir kart, en çok kullandıkların elinde. flower cards yüzüyle uyumlu",
-      "source": {
-        "name": "flower cards",
-        "description": "The app drawer as a deck of Japanese flower cards: a suit for every letter, a card for every app and the ones you use most in your hand. Matches the flower cards face"
-      }
-    },
     "simonschubert/hive": {
       "name": "kovan",
       "description": "Uygulamaların büyüteç altında bir petekte: en çok kullanılanlar ortada büyük, kalanlar kenarlara doğru küçülür. Gezinmek için sürükle, hepsini görmek için iki parmağını aç",
       "source": {
         "name": "hive",
         "description": "Your apps on a honeycomb under a lens: the most used ones big in the middle, the rest shrinking toward the edges. Drag to roam it, pinch out to see them all"
-      }
-    },
-    "simonschubert/interchange": {
-      "name": "interchange",
-      "description": "Uygulama çekmecesi bir metro haritası: her harfe bir hat, her uygulamaya bir istasyon, en çok kullandıkların çember hattında. Arama sana bir rota çizer. interchange yüzüyle uyumlu",
-      "source": {
-        "name": "interchange",
-        "description": "The app drawer as a transit map: a branch line for every letter, a station for every app, and your most used ones on the Circle. Search draws you a route. Matches the interchange face"
       }
     },
     "simonschubert/letters": {
@@ -7166,68 +6038,12 @@
         "description": "An app drawer by first letter: tap a letter for its apps, the ones you used last along the top, and search as you type"
       }
     },
-    "simonschubert/manga": {
-      "name": "manga",
-      "description": "Manga sayfası gibi bir uygulama çekmecesi: en çok açtıkların büyük karelerde başrolde, her harfin kendi karesi var, en iyi sonuç hız çizgilerinden fırlar. manga ekranıyla uyumlu",
-      "source": {
-        "name": "manga",
-        "description": "An app drawer drawn as a manga page: your most used apps star in the splash panels, every letter gets its own panel, and a search's best match bursts out of speed lines. Matches the manga face"
-      }
-    },
-    "simonschubert/neon-coast": {
-      "name": "neon sahil",
-      "description": "80'lerin araba radyosu gibi bir uygulama çekmecesi: neon tuşlar, en çok kullanılanlar sol şeritte ve başparmağının altında harfe ayarlanan bir kadran. Neon sahil sayfasıyla uyumlu",
-      "source": {
-        "name": "neon coast",
-        "description": "An app drawer like an 80s car radio: your apps as neon keys, the most used in the fast lane, and a dial by your thumb that tunes the list to a letter. Matches the neon coast face"
-      }
-    },
-    "simonschubert/object-chamber": {
-      "name": "object chamber",
-      "description": "Uygulama çekmecesi bir kaleydoskop ustasının tepsisi: her uygulama kendi camının altında, harf harf. Arama, sonucu aynaların arasına koyar. object-chamber yüzüyle uyumlu",
-      "source": {
-        "name": "object-chamber",
-        "description": "The app drawer as a kaleidoscope maker's tray: every app in its own brass ring, sorted by letter. Search puts the best match between the mirrors. Matches the object-chamber face"
-      }
-    },
-    "simonschubert/paperback": {
-      "name": "paperback",
-      "description": "Kitabın sonundaki dizin, e-mürekkep için: tüm uygulamalar harf harf iki sütunda, kaydırılan değil çevrilen sayfalarda. Beyaz üstüne siyah, hiçbir şey kıpırdamaz. paperback yüzüyle uyumlu",
-      "source": {
-        "name": "paperback",
-        "description": "The index at the back of a book, made for e-ink: every app by its letter in two columns, on pages you turn instead of scrolling. Black on white, and nothing moves. Matches the paperback face"
-      }
-    },
-    "simonschubert/pinstripe": {
-      "name": "ince çizgi",
-      "description": "2000'lerin başından bir pencere gibi uygulama çekmecesi: çizgili liste ya da simgeler, en çok kullandıkların üstte, başparmağının yanında mavi jelden harf çubuğu. ince çizgi ekranıyla uyumlu",
-      "source": {
-        "name": "pinstripe",
-        "description": "An app drawer like an early 2000s desktop window: every app in a striped list or as icons, your most used in the toolbar, and a blue gel scrollbar of letters by your thumb. Matches the pinstripe face"
-      }
-    },
     "simonschubert/riffle": {
       "name": "kaydır",
       "description": "Uygulamaların sakin tek bir isim sütunu olarak: başparmağını kenardaki harflerde gezdir, harfler ona doğru kabarır ve liste oraya atlar. Yıldızlılar üstte, yazarken arama",
       "source": {
         "name": "riffle",
         "description": "Your apps as one quiet column of names: run a thumb down the letters on the edge and they swell toward it, jumping the list there. Starred apps on top, search as you type"
-      }
-    },
-    "simonschubert/scrollwheel": {
-      "name": "scrollwheel",
-      "description": "Cep müzik çaları gibi bir uygulama çekmecesi: tekerleği çevir, uygulamaların kayıp geçsin; hızlı çevirdikçe hızlanır, harfi büyük görünür. Açmak için bas. scrollwheel sayfasıyla uyumlu",
-      "source": {
-        "name": "scrollwheel",
-        "description": "An app drawer like a pocket music player: spin the big wheel and your apps glide past, faster the faster you turn, with their letter shown large. Press to open. Matches the scrollwheel face"
-      }
-    },
-    "simonschubert/soft-plaza": {
-      "name": "yumuşak meydan",
-      "description": "Eski bir masaüstünün dosya yöneticisi gibi uygulama çekmecesi: her harfe bir klasör, en çok kullandıkların üstte, başparmağının yanında harfli kaydırma çubuğu. Yumuşak meydan yüzüyle uyumlu",
-      "source": {
-        "name": "soft plaza",
-        "description": "An app drawer like an old desktop's file manager: apps in a folder per letter, your most used on top, and a chunky scrollbar of letters by your thumb. Matches the soft plaza face"
       }
     },
     "simonschubert/sorted": {
@@ -7268,104 +6084,6 @@
       "source": {
         "name": "reclight transport",
         "description": "Cassette deck faceplate: clock, VU meters, fader, keys"
-      }
-    }
-  },
-  "wallpapers": {
-    "aikudev/hilltop-2001": {
-      "name": "tepe 2001",
-      "description": "2000’lerin başındaki masaüstlerinden esinlenen 90’lar VGA piksel sanatı bir çayır: noktalı bulutlar, uçan kuşlar, kır çiçekleri ve gece gündüz değişen gökyüzü",
-      "source": {
-        "name": "hilltop 2001",
-        "description": "A 90s VGA pixel-art meadow inspired by early-2000s desktops, with billowing ordered-dither clouds, flapping birds, wildflowers and a day/night sky"
-      }
-    },
-    "aikudev/my-cat": {
-      "name": "kedim",
-      "description": "Noel şapkalı bir piksel kedi, kuzey ışıkları altında karlı bir açıklıkta dolaşır: ışıklı kulübe, ağaç, kardan adam ve hafif kar yağışı",
-      "source": {
-        "name": "my cat",
-        "description": "A Santa-hat pixel cat wandering a snowy Christmas clearing under flowing northern lights, with a glowing cabin, tree, snowman, and gentle snowfall"
-      }
-    },
-    "kurai021/japanese-ink": {
-      "name": "japon mürekkebi",
-      "description": "Sepya washi kâğıdında canlı sumi-e mürekkebi: fırçayla çizilmiş dağlar, siyah ve kızıl koiler, bambu, sakura ve kuşlar",
-      "source": {
-        "name": "japanese-ink",
-        "description": "Sepia washi paper with living sumi-e ink: brush-painted mountains, black and vermilion koi, bamboo, sakura and birds"
-      }
-    },
-    "shrekisss/alice-violet": {
-      "name": "alice mor",
-      "description": "Mor sis, soluk bir ay, gotik siluetler ve süzülen güveler",
-      "source": {
-        "name": "alice-violet",
-        "description": "Violet mist, a pale moon, gothic silhouettes and drifting moths"
-      }
-    },
-    "simonschubert/event-horizon": {
-      "name": "olay ufku",
-      "description": "Çevresinde parlayan bir disk dönen kara delik; telefon şarj olurken daha da kızışır",
-      "source": {
-        "name": "event horizon",
-        "description": "A black hole with a glowing disk turning around it, hotter while the phone charges"
-      }
-    },
-    "simonschubert/fireflies": {
-      "name": "ateş böcekleri",
-      "description": "Sisli bir orman açıklığında ateş böcekleri; müzik çalarken hep birlikte yanıp sönerler",
-      "source": {
-        "name": "fireflies",
-        "description": "Fireflies over a misty forest clearing, blinking together while music plays"
-      }
-    },
-    "simonschubert/ink-drop": {
-      "name": "mürekkep damlası",
-      "description": "Her dakika suda bir mürekkep damlası açılır, sonra öylece asılı kalır",
-      "source": {
-        "name": "ink drop",
-        "description": "A drop of ink opens in water every minute, then hangs there"
-      }
-    },
-    "simonschubert/one-line": {
-      "name": "tek çizgi",
-      "description": "Dağ sırtı çizen, müzikle hareket eden ve telefon şarj olurken ışıkla dolan parlak tek bir çizgi",
-      "source": {
-        "name": "one line",
-        "description": "One glowing line that draws a mountain ridge, moving with music and filling with light as the phone charges"
-      }
-    },
-    "simonschubert/paper-dunes": {
-      "name": "kâğıt kumullar",
-      "description": "Günün saatini izleyen bir güneşin altında kesme kâğıttan kumullar; kısa süre hareket eder, sonra dinlenir",
-      "source": {
-        "name": "paper dunes",
-        "description": "Dunes of cut paper under a sun that follows the time of day, drifting for a moment, then resting"
-      }
-    },
-    "simonschubert/rainy-window": {
-      "name": "yağmurlu pencere",
-      "description": "Gece pencereden süzülen yağmur, arkasında temanızın renklerinde şehir ışıkları",
-      "source": {
-        "name": "rainy window",
-        "description": "Rain running down a window at night, with your theme's colors as city lights behind"
-      }
-    },
-    "simonschubert/silk": {
-      "name": "ipek",
-      "description": "Temanızın vurgu renginde saten kıvrımlar; kısa süre hareket eder, sonra dinlenir",
-      "source": {
-        "name": "silk",
-        "description": "Folds of satin in your theme's accent that shift for a moment, then rest"
-      }
-    },
-    "v-neonshift/pixel-metropolis": {
-      "name": "pixel metropolis",
-      "description": "Köprüleri, ışıklı pencereleri ve minik arabalarıyla özgün bir piksel şehir. Işık yerel saate göre değişir. Bölgenizin haritası için City Weather ile kullanın.",
-      "source": {
-        "name": "Pixel Metropolis",
-        "description": "An original pixel city with bridges, glowing windows and tiny cars. Local time shifts the light. Pair with City Weather for a local map."
       }
     }
   }

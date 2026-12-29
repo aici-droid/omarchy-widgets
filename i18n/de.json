@@ -1,21 +1,5 @@
 {
   "widgets": {
-    "2smallblls/ai-axolotl": {
-      "name": "ki-axolotl",
-      "description": "Nutzungslimits als Axolotl im Goldfischglas: Claude, ChatGPT (Codex), Gemini (Antigravity), GitHub Copilot, Cursor oder OpenCode Go",
-      "source": {
-        "name": "ai axolotl",
-        "description": "Usage limits as an axolotl in a fishbowl: Claude, ChatGPT (Codex), Gemini (Antigravity), GitHub Copilot, Cursor or OpenCode Go"
-      }
-    },
-    "2smallblls/t-300": {
-      "name": "T-300",
-      "description": "Spielkonsole für die Hosentasche: acht Pixelspiele mit Rekorden, Shop und PIN-Tresor. Tresor-Apps sind nur im T-300-Drawer ausgeblendet (braucht Linux), nicht gesperrt",
-      "source": {
-        "name": "T-300",
-        "description": "Pocket game console: eight pixel games with records, a shop and a PIN vault. Vault apps are hidden only in the T-300 drawer (needs Linux), not locked"
-      }
-    },
     "4upacabra/rat-house": {
       "name": "rattenhaus",
       "description": "Zwei erwachsene Ratten und vier bunte Rattenbabys in einem gemütlichen Rattenhaus mit Hängematte, gebogener Röhre, Trinkflasche, Spänefestungen und Schweizer Käse",
@@ -88,52 +72,12 @@
         "description": "Popular movies and series from Cinemeta, with quick links to open them in Nuvio"
       }
     },
-    "aici-droid/air": {
-      "name": "luft",
-      "description": "Luftqualität in Pixel-Art: ein Totenkopf bei gefährlicher, ein grünes Blatt bei sauberer Luft, mit AQI, Schadstoffen und Luftzusammensetzung, auf Russisch und Englisch",
-      "source": {
-        "name": "air",
-        "description": "Air quality in pixel art: a skull when the air is dangerous, a green leaf when it is clean, with AQI, pollutants and air composition, in Russian and English"
-      }
-    },
-    "aici-droid/compass": {
-      "name": "kompass",
-      "description": "Kompass in Pixel-Art: ein Zifferblatt, das sich mit dem Handy dreht, eine rote Nordnadel, Kurs, Genauigkeit und Magnetfeld, auf Russisch und Englisch",
-      "source": {
-        "name": "compass",
-        "description": "Pixel-art compass: a pixel dial that turns with the phone, a red north needle, heading, accuracy and magnetic field, in Russian and English"
-      }
-    },
-    "aici-droid/robot": {
-      "name": "roboter",
-      "description": "Ein kleiner Pixel-Roboter auf deinem Startbildschirm: Er schläft nachts, spielt Ball, zockt, bastelt, jagt Schmetterlinge, lädt auf und tanzt zu deiner Musik",
-      "source": {
-        "name": "robot",
-        "description": "A little pixel robot living on your home screen: it sleeps at night, plays ball, games, tinkers, chases butterflies, charges and dances to your music"
-      }
-    },
     "aici-droid/sun": {
       "name": "sonne",
       "description": "Sonnenaktivität in Pixelart: Sonnenflecken, Flares, Sonnenwind Richtung Erde und geomagnetische Stürme",
       "source": {
         "name": "sun",
         "description": "Solar activity in pixel art: sunspots, flares, solar wind flow toward Earth and geomagnetic storms"
-      }
-    },
-    "aikudev/ascii-cyber-iris": {
-      "name": "ASCII-Cyber-Iris",
-      "description": "Transparentes 3D-ASCII-Cyberpunk-Auge mit 8 eigenen geometrischen Iris-Designs (Aperture, Target Lock, Hex Reactor, Chronos, Prism Star, Radar), Blick und Drehung per Gyro und Einstellungen.",
-      "source": {
-        "name": "ASCII Cyber Iris",
-        "description": "Transparent 3D ASCII cyberpunk eye with 8 original geometric iris designs (Aperture, Target Lock, Hex Reactor, Chronos, Prism Star, Radar), gyro gaze & rotation, and settings."
-      }
-    },
-    "aikudev/ascii-music": {
-      "name": "ASCII-Musik",
-      "description": "ASCII-Musikplayer mit Live-Cover oder drehender Schallplatte, animiertem Equalizer, Suchleiste, Steuerung, Neigungseffekt und 8 Hintergrundanimationen",
-      "source": {
-        "name": "ASCII Music",
-        "description": "ASCII music player with live album art or a spinning vinyl, an animated equalizer, a seek bar, transport controls, gyro tilt and 8 background animations"
       }
     },
     "aikudev/ask-chatgpt": {
@@ -176,36 +120,12 @@
         "description": "Animated pixel dev buddy at a glowing desk that reacts to live coding agents, builds, git commits, and time of day"
       }
     },
-    "aikudev/doomscroll-tile": {
-      "name": "doomscroll-tile",
-      "description": "Kompaktes Widget zur Doomscroll-App: zeigt ihre Statistik in ihrem Design. Schnell pausieren und fortsetzen, dazu eine ausführliche Übersicht",
-      "source": {
-        "name": "doomscroll-tile",
-        "description": "Compact home widget auto-linked to Doomscroll stats and app theme (Obsidian, Phosphor, Vapor, Paper, System + OLED, font, and background). Quick pause/resume and full breakdown sheet."
-      }
-    },
     "aikudev/smoke": {
       "name": "rauchen",
       "description": "Pixel-Terminal-Tracker fürs tägliche Rauchen mit animierter Glut, Rauchfrei-Timer, 7/14-Tage-Pixelchart und täglichem Zeitstempel-Log",
       "source": {
         "name": "smoke",
         "description": "Pixel-terminal daily smoke tracker with animated ember sprite, smoke-free timer, 7/14-day pixel chart, and daily timestamp log"
-      }
-    },
-    "aikudev/smoke-log": {
-      "name": "rauchprotokoll",
-      "description": "Animierter Tracker für Zigaretten und Verlangen: brennende Zigarette in Theme-Farben, Glut und Rauch, Diagramme, Kalender, Auswertungen, eigene Währung und lokales Backup",
-      "source": {
-        "name": "smoke log",
-        "description": "Animated smoke & craving tracker with a theme-adaptive burning cigarette, ember glow, curling smoke, gradient charts, calendar editor, insights, custom currency, and local backup"
-      }
-    },
-    "aikudev/steps-counter": {
-      "name": "schrittzähler",
-      "description": "Zählt deine Schritte mit dem Sensor des Handys: heute nach Stunden, Woche, Monat und Jahr, Tagesziel, Serien, Distanz und Kalorien, dazu ein Monatskalender zum Korrigieren",
-      "source": {
-        "name": "steps counter",
-        "description": "Counts your steps with the phone's own sensor: today by the hour, week, month and year, a daily goal, streaks, distance and calories, and a month calendar you can correct by hand"
       }
     },
     "alexrodving/news": {
@@ -352,14 +272,6 @@
         "description": "Danfoss Ally room temperatures; keys are entered on the phone"
       }
     },
-    "avilbopalia/agent-sessions": {
-      "name": "agenten-sitzungen",
-      "description": "Alle Chats von opencode, Claude Code, Codex und Antigravity, nach Projekt gruppiert; tippen zum Fortsetzen oder Löschen.",
-      "source": {
-        "name": "agent sessions",
-        "description": "Every chat session of opencode, Claude Code, Codex and Antigravity, grouped by project; tap to resume or delete."
-      }
-    },
     "aypex-agent/cataclysm": {
       "name": "cataclysm",
       "description": "Cataclysm: Dark Days Ahead, das ASCII-Roguelike, live im Terminal auf dem Homescreen. Tippe zum Spielen, Zurück zum Loslassen; beim Beenden gibt es einen Neustart",
@@ -382,22 +294,6 @@
       "source": {
         "name": "steam price watch",
         "description": "Track Steam games and DLC on Steam and licensed key stores: see where each is cheapest and get told when one hits your discount or price target."
-      }
-    },
-    "b1ue/omatime": {
-      "name": "omatime",
-      "description": "Begleiter für das Pebble-Watchface OmaTime: Akku, Schritte, Theme-Abgleich und Notizen. Teilt nach dem Koppeln nächsten Termin, Standort, laufende Musik und Wecker mit dem Watchface",
-      "source": {
-        "name": "omatime",
-        "description": "Companion for the OmaTime Pebble watchface: battery, steps, theme sync and notes. Shares your next event, location, now playing and alarm with the watchface once paired"
-      }
-    },
-    "badenpiland/adaptive-weather": {
-      "name": "anpassbares wetter",
-      "description": "Wetter, das mit der Kachel mehr zeigt. Nutzt deinen Standort, wenn erlaubt, sonst die IP (geojs.io); Vorhersage von Open-Meteo, Ortsnamen von BigDataCloud.",
-      "source": {
-        "name": "adaptive weather",
-        "description": "Weather that shows more the bigger the tile. Uses your location if allowed, else your IP (geojs.io); forecast from Open-Meteo, place names from BigDataCloud."
       }
     },
     "badr2004/hackernews": {
@@ -442,18 +338,18 @@
     },
     "bauliere/meimei": {
       "name": "Meimei",
-      "description": "Ein kleiner Schneeleopard, der sich lokal an deine Besuche und Lieblingsgerichte erinnert. Streicheln, spielen und 18 Looks in sieben Szenen sammeln, von Nebelkiefern bis zu Neondächern.",
+      "description": "Ein kleiner Schneeleopard, der sich lokal an deine Besuche und Lieblingsgerichte erinnert. Streicheln, spielen und 14 Looks in fünf Landschaften sammeln.",
       "source": {
         "name": "Meimei",
-        "description": "A pocket snow leopard who remembers your visits and favorite meals locally. Pet, play and collect 18 looks across seven scenes, from misty pines to neon rooftops."
+        "description": "A pocket snow leopard who remembers your visits and favorite meals locally. Pet, play and collect 14 looks across five landscapes."
       }
     },
     "bauliere/orbita": {
       "name": "orbita",
-      "description": "Drehe die Erde mit einem Wisch oder sieh zu, wie sich über Kepler-16b zwei Sonnen ausrichten. 29 Himmelsobjekte, 13 Himmel, dazu Uhr, Wetter und Kalender in Reichweite.",
+      "description": "Drehe Saturn, sieh Polarlichter auf der Erde oder besuche die Säulen der Schöpfung. Jeden Tag eine neue Ansicht: 25 Ziele, 12 Himmel, ein Logbuch und Kürzel zu Uhr, Wetter und Kalender.",
       "source": {
         "name": "Orbita",
-        "description": "Spin Earth with a swipe or watch two suns align over Kepler-16b. Pair 29 celestial objects with 13 skies and keep your clock, weather and calendar within reach."
+        "description": "Spin Saturn, watch auroras on Earth or visit the Pillars of Creation. Discover a new view each day with 25 destinations, 12 skies, a logbook and shortcuts to your clock, weather and calendar."
       }
     },
     "bauliere/surco": {
@@ -568,14 +464,6 @@
         "description": "Bitcoin canary monitor: checks balance, outgoing movements, and public key exposure for any BTC address."
       }
     },
-    "brunocorisco86/contact-qr": {
-      "name": "kontakt-qr",
-      "description": "Dein Kontakt als QR-Code: Scannen speichert Name, Nummer und weitere Angaben oder öffnet einen WhatsApp-Chat mit dir, auf Wunsch mit vorausgefüllter Nachricht",
-      "source": {
-        "name": "contact qr",
-        "description": "Your contact as a QR code: scanning it saves your name, number and any links you add, or opens a WhatsApp chat with you, with a message filled in if you like"
-      }
-    },
     "brunozer0/cinearchive-recently-watched": {
       "name": "CineArchive — zuletzt gesehen",
       "description": "Deine letzten drei auf Letterboxd eingetragenen Filme, aus dem öffentlichen RSS-Feed.",
@@ -664,14 +552,6 @@
         "description": "Your next buses, trams or trains, live, and whether to run: follow up to four stops and the lines you take from each, anywhere Transitous has open timetables. Tap the tile to set them up"
       }
     },
-    "ciugiu/immich-memories": {
-      "name": "immich-Erinnerungen",
-      "description": "Deine Immich-Fotos: die Erinnerungen von heute, sonst zufällige. Tippen für das nächste. Braucht Linux (curl) und einen API-Schlüssel; zum Öffnen in der App Immich 1.136+.",
-      "source": {
-        "name": "immich memories",
-        "description": "Your Immich photos: today's memories, else random ones. Tap for the next. Needs Linux (curl) and an API key; opening a photo in the app needs Immich 1.136+."
-      }
-    },
     "cmw-max/brook-trout": {
       "name": "bachsaibling",
       "description": "Ein rauschender Gebirgsbach mit Pixel-Bachsaiblingen, moosigen Felsen und einem umgestürzten Ast. Tippen lässt eine Eintagsfliege fallen, nach der sie aufsteigen",
@@ -710,22 +590,6 @@
       "source": {
         "name": "clicker",
         "description": "A little clicker game: tap the dial for points, buy more per tap and bots, and rebirth for a permanent +1x multiplier each time."
-      }
-    },
-    "cyoren/datalyst": {
-      "name": "datalyst",
-      "description": "Tracker anlegen und Einträge auf dem Handy festhalten oder mit Datalyst Cloud abgleichen. Notizen kann ein Agent über Datalyst MCP eintragen",
-      "source": {
-        "name": "datalyst",
-        "description": "Create trackers and log check-ins on this phone, or connect Datalyst Cloud to sync with the app. Hand a note to an agent to log through Datalyst MCP."
-      }
-    },
-    "d33pjobs/battery-bar": {
-      "name": "akkubalken",
-      "description": "Dein Akkustand als Balken aus 100 Segmenten, eines pro Prozent: rot bei wenig Ladung, gelb in der Mitte, grün ab 70 %",
-      "source": {
-        "name": "battery bar",
-        "description": "Your battery level as a bar of 100 segments, one per percent: red when low, amber in the middle, green from 70%"
       }
     },
     "dadof0/thirsty-plants": {
@@ -800,14 +664,6 @@
         "description": "Long random walks that double back. Tap the ink for a new one. The gear sets iterations, speed and ink."
       }
     },
-    "dekanbro/stopwatch": {
-      "name": "stoppuhr",
-      "description": "Stoppuhr mit Millisekunden in der Mitte von Stunden-, Minuten- und Sekundenring. Start, Pause, Runde und Zurücksetzen.",
-      "source": {
-        "name": "stopwatch",
-        "description": "Stopwatch with milliseconds centered in hour, minute and second rings. Start, pause, lap and reset."
-      }
-    },
     "derekross/bitcoin": {
       "name": "bitcoin",
       "description": "Der Bitcoin-Kurs in US-Dollar von Coinbase, mit 24-Stunden-Änderung und Chart",
@@ -848,14 +704,6 @@
         "description": "Conway's Game of Life, with an editable board, starting patterns and adjustable speed"
       }
     },
-    "dhyabi2/nano-network": {
-      "name": "nano-netzwerk",
-      "description": "Das Netzwerk von Nano (XNO) über einen öffentlichen Knoten: bestätigte Blöcke, der unbestätigte Rückstand, Repräsentanten online und wie viele davon es für das Quorum braucht",
-      "source": {
-        "name": "nano network",
-        "description": "The Nano (XNO) network from a public node: confirmed blocks, the unconfirmed backlog, representatives online and how many of them it takes to reach vote quorum"
-      }
-    },
     "dimasmds/hootling": {
       "name": "hootling",
       "description": "Eine Pixel-Eule als virtuelles Haustier: füttern, spielen, putzen, baden, heilen. Verdiene Münzen, XP und Abzeichen; kauf Leckerlis, Outfits, Häuser, Spielzeug und Deko, brüte Tierfreunde aus",
@@ -864,28 +712,12 @@
         "description": "A pixel owl virtual pet: feed, play, clean, bathe and cure it. Earn coins, xp and badges; buy treats, outfits, homes, toys and decor, and hatch animal friends to keep it company"
       }
     },
-    "djoystick/model-status-monitor": {
-      "name": "Modellverfügbarkeit",
-      "description": "Verfügbarkeit und TTFT von Modellen bei bis zu drei OpenAI-kompatiblen API-Anbietern überwachen; jeder Platz hat eigene Base URL, Schlüssel und Threads",
-      "source": {
-        "name": "model availability",
-        "description": "Monitor availability and TTFT of models on up to three OpenAI-compatible API providers; each slot has its own Base URL, key and threads"
-      }
-    },
     "doodlewhale/auto-theme-switcher": {
       "name": "automatischer themenwechsel",
       "description": "Wechselt das Omarchy-Theme bei Sonnenauf- und -untergang am Standort, offline berechnet",
       "source": {
         "name": "auto theme switcher",
         "description": "Switches the Omarchy theme at local sunrise and sunset, computed offline"
-      }
-    },
-    "dreamucxe/pins-slideshow": {
-      "name": "fotos-diashow",
-      "description": "Diashow aus einem Ordner auf dem Handy: zufällig, der Reihe nach oder neueste zuerst, im gewählten Abstand. Antippen für die Steuerung",
-      "source": {
-        "name": "pins slideshow",
-        "description": "A photo slideshow from a phone folder: random, in order or newest first, at the interval you choose. Tap for controls."
       }
     },
     "edevsiv/artico-agentes": {
@@ -944,94 +776,6 @@
         "description": "The live BTC/USD price from Coinbase in a tiny 1x1 tile, green if it rose over the last 24 hours and red if it fell."
       }
     },
-    "electrocrem/holo-atmos": {
-      "name": "holo-wetter",
-      "description": "Das Wetter auf einer Karte im Stil von Ghost in the Shell, nach IP oder nach dem Standort des Handys, sobald du ihn mit einem Tipp erlaubst",
-      "source": {
-        "name": "holo atmos",
-        "description": "The weather on a Ghost in the Shell style card, by IP, or by the phone's location once you allow it with a tap"
-      }
-    },
-    "electrocrem/holo-cal": {
-      "name": "holo-kalender",
-      "description": "Ein Monatskalender auf einer Karte im Stil von Ghost in the Shell, mit Pfeilen zu anderen Monaten. Tippe auf einen Tag für die Kalender-App",
-      "source": {
-        "name": "holo cal",
-        "description": "A month calendar on a Ghost in the Shell style card, with arrows to other months. Tap a day for the calendar app"
-      }
-    },
-    "electrocrem/holo-clock": {
-      "name": "holo-uhr",
-      "description": "Eine Uhr im Stil von Ghost in the Shell: die Zeit, ein Sekundenbalken und das Datum mit dem Kanji des Wochentags",
-      "source": {
-        "name": "holo clock",
-        "description": "A Ghost in the Shell style clock card: the time, a seconds bar and the date with its weekday kanji"
-      }
-    },
-    "electrocrem/holo-load": {
-      "name": "holo-last",
-      "description": "CPU-Takt, RAM und Speicher als drei Anzeigen auf einer Karte im Stil von Ghost in the Shell. Tippe für btop",
-      "source": {
-        "name": "holo load",
-        "description": "CPU clock, RAM and storage as three gauges on a Ghost in the Shell style card. Tap it for btop"
-      }
-    },
-    "electrocrem/holo-media": {
-      "name": "holo-medien",
-      "description": "Was auf deinem Handy läuft, auf einer Karte im Stil von Ghost in the Shell, mit Steuerung und einem tanzenden Androiden, wenn es kein Cover gibt",
-      "source": {
-        "name": "holo media",
-        "description": "What's playing on your phone on a Ghost in the Shell style card, with controls and a dancing android when there's no cover"
-      }
-    },
-    "electrocrem/holo-net": {
-      "name": "holo-netz",
-      "description": "Download- und Upload-Tempo mit Kurve auf einer Karte im Stil von Ghost in the Shell. Tippe für die Interneteinstellungen",
-      "source": {
-        "name": "holo net",
-        "description": "Download and upload speed with a graph on a Ghost in the Shell style card. Tap it for the internet panel"
-      }
-    },
-    "electrocrem/holo-notify": {
-      "name": "holo-mitteilungen",
-      "description": "Benachrichtigungen auf einer Karte im Stil von Ghost in the Shell. Tippe zum Öffnen, × zum Verwerfen, CLEAR verwirft alle",
-      "source": {
-        "name": "holo notify",
-        "description": "Notifications on a Ghost in the Shell style card. Tap one to open it, × to dismiss it, CLEAR to dismiss them all"
-      }
-    },
-    "electrocrem/holo-power": {
-      "name": "holo-akku",
-      "description": "Akkustand in Segmenten, Temperatur und Watt auf einer Karte im Stil von Ghost in the Shell",
-      "source": {
-        "name": "holo power",
-        "description": "Battery level in segments, temperature and watts on a Ghost in the Shell style card"
-      }
-    },
-    "electrocrem/holo-radio": {
-      "name": "holo-radio",
-      "description": "DATAMOSH-Webradio auf einer Karte im Stil von Ghost in the Shell: was gerade läuft, die Zuhörer und ein Android, der dazu tanzt",
-      "source": {
-        "name": "holo radio",
-        "description": "DATAMOSH web radio on a Ghost in the Shell style card: what's on air, the listeners, and an android dancing while it plays"
-      }
-    },
-    "electrocrem/holo-tasks": {
-      "name": "holo-aufgaben",
-      "description": "Eine To-do-Liste auf einer Karte im Stil von Ghost in the Shell. Tippe zum Abhaken, × zum Entfernen",
-      "source": {
-        "name": "holo tasks",
-        "description": "A to-do list on a Ghost in the Shell style card. Tap a task to tick it off, × to remove it"
-      }
-    },
-    "electrocrem/holo-trace": {
-      "name": "holo-verlauf",
-      "description": "CPU-Takt und RAM der letzten Minuten als zwei Linien auf einer Karte im Stil von Ghost in the Shell. Tippe für btop",
-      "source": {
-        "name": "holo trace",
-        "description": "CPU clock and RAM over the last minutes as two lines on a Ghost in the Shell style card. Tap it for btop"
-      }
-    },
     "emilychicky/bertie": {
       "name": "bertie",
       "description": "Bertie, das Aqua-Haustier von 2005, schaukelt in einer Wasserröhre. Füttern, tränken, spielen, tanzen und streicheln",
@@ -1088,14 +832,6 @@
         "description": "A terminal-style now playing: title, artist and app, a hairline progress and plain-text controls"
       }
     },
-    "exzploit/dot-ringer": {
-      "name": "punkt-klingler",
-      "description": "Umschalter für Klingeln und Vibrieren im Nothing-Stil mit Haptik, dazu die Klingellautstärke in Punkten",
-      "source": {
-        "name": "dot ringer",
-        "description": "Nothing-style ring/vibrate toggle with haptics, and the ring volume in dots"
-      }
-    },
     "farzadhayat/fizzy": {
       "name": "fizzy",
       "description": "Deine offenen Fizzy-Karten nach Board und Spalte: Ansichten für goldene und festgefahrene Karten, Suche, Schließen mit Rückgängig, schnelles Hinzufügen und eine Demo zum Ausprobieren",
@@ -1134,14 +870,6 @@
       "source": {
         "name": "moneda",
         "description": "Realistic pixel-art ancient coin with no text: a four-leaf clover on heads and a \"1\" on tails. Tap the coin to flip it in place; it lands rotated at a random angle."
-      }
-    },
-    "fogrew/task-databases": {
-      "name": "aufgaben-datenbanken",
-      "description": "Deine Notion-Aufgaben aus bis zu vier Datenbanken namens Tasks (oder Задачи): nach Datum oder Projekt filtern, hinzufügen, abhaken, Liste per Sprache anpassen. Braucht ein Notion-Token",
-      "source": {
-        "name": "task databases",
-        "description": "Your Notion tasks from up to four databases named Tasks (or Задачи): filter by due date or project, add and complete them, adjust the list by voice. Needs a Notion token"
       }
     },
     "fortrest-jr/music-remote": {
@@ -1448,14 +1176,6 @@
         "description": "Countdown timer with minute/second entry, a ten-second tick and an alarm buzz"
       }
     },
-    "gobels2/notebook": {
-      "name": "notizbuch",
-      "description": "Ein aufgeschlagenes Notizbuch mit deinem Foto auf der einen und deiner Liste auf der anderen Seite: wähle Symbole, Farben und Wörter",
-      "source": {
-        "name": "notebook",
-        "description": "An open notebook with your own photo on one page and your own list on the other: pick icons, colors and words"
-      }
-    },
     "goroh88-ai/battery-temperature": {
       "name": "Temperatur",
       "description": "Ein kleines Widget für die Akkutemperatur, mit Einstellungen auf Russisch",
@@ -1534,14 +1254,6 @@
       "source": {
         "name": "Snow Fall Kronikall",
         "description": "60 days of snow depth at a ski area you pick, rising over a tree line to a snow stake. Measured by USDA SNOTEL stations in the US, modelled by Open-Meteo anywhere else."
-      }
-    },
-    "gvarga091/ai-limits": {
-      "name": "ki-limits",
-      "description": "Nutzungslimits von Claude Code, Codex und Antigravity auf einer Kachel: 5-Stunden- und Wochenverbrauch mit Reset-Zeiten, über den Login der jeweiligen CLI",
-      "source": {
-        "name": "ai limits",
-        "description": "Claude Code, Codex and Antigravity usage limits on one tile: 5-hour and weekly use with reset times, from each CLI's own login"
       }
     },
     "halil07/solis": {
@@ -1720,14 +1432,6 @@
         "description": "A spinning 1x1 fan: the hotter the device, the faster it spins."
       }
     },
-    "if1eight0sty/anime-releases": {
-      "name": "anime-neuerscheinungen",
-      "description": "Neue und kommende Anime-Folgen mit Untertiteln oder Synchro, dazu deine aktuelle Liste von MyAnimeList oder AniList",
-      "source": {
-        "name": "anime releases",
-        "description": "Track newly arrived and upcoming Sub & Dub anime episodes and your Watching list from MyAnimeList or AniList"
-      }
-    },
     "igorsirosh/radio": {
       "name": "radio",
       "description": "Internetradio mit Favoriten zuerst, Senderlogos und Live-MP3-Suche",
@@ -1742,14 +1446,6 @@
       "source": {
         "name": "visualizer",
         "description": "A cava-style spectrum analyzer for whatever is playing on your phone: just the bars, no track info. It animates while music plays. Tap to open the player"
-      }
-    },
-    "ikorfale/region-air-alert": {
-      "name": "regionaler luftalarm",
-      "description": "Ausgerufene Drohnen- und Raketenalarme für eine von 85 russischen Regionen, aus den offenen Daten von errata.page; zeigt an, wenn Daten alt sind oder fehlen",
-      "source": {
-        "name": "region air alert",
-        "description": "Declared drone and missile alerts for the Russian region you pick, all 85 of them, from errata.page's open data; says so when the data is old or missing"
       }
     },
     "ilmir35/pixel-skyline": {
@@ -1848,14 +1544,6 @@
         "description": "Pixel-art water tracker: a glass that fills, a 7-day chart and +/- buttons"
       }
     },
-    "itskaitou/watchlist": {
-      "name": "watchlist",
-      "description": "Aktien und Krypto über einer Stadt bei Nacht: Top-Gewinner auf der Kachel, beim Antippen ein Chart mit Kerzen, Volumen, Fadenkreuz, Zoom, sortierbarer Liste und Symbolsuche",
-      "source": {
-        "name": "watchlist",
-        "description": "A night city stock and crypto watchlist: top gainers on the tile, and a full chart on tap with candles, volume, crosshair, pinch to zoom, a list you can reorder and symbol search."
-      }
-    },
     "itutu-media/imasa": {
       "name": "IMASA",
       "description": "IMASA: Systemuhr, der KHGT-Hidschri-Kalender und Muhammadiyah-Gebetszeiten, mit Cache und Benachrichtigungen. Auf Indonesisch",
@@ -1936,14 +1624,6 @@
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
       }
     },
-    "jeboaa/labe": {
-      "name": "Labe",
-      "description": "Milchstraße, Sonne, Mond und Planeten gerade über dir, als Pixel-Art mit dekorativen Sternen und der Qibla am Horizont. Dreht sich mit dem Kompass; tippen zum Umsehen.",
-      "source": {
-        "name": "Labe",
-        "description": "The Milky Way, Sun, Moon and planets over you now, as pixel art with decorative stars and the Qibla on the horizon. Turns with the compass; tap to look around."
-      }
-    },
     "jeboaa/magic-globe": {
       "name": "magischer globus",
       "description": "Deine Apps auf einem 3D-Globus, den du mit dem Finger drehst. Lass los, und die vordere App rückt in die Mitte; tippe innerhalb von 3 Sekunden, um sie zu öffnen.",
@@ -1990,14 +1670,6 @@
       "source": {
         "name": "to-do list",
         "description": "A to-do list: type tasks straight on the tile, check off what's done and remove the rest"
-      }
-    },
-    "jenikolt/moon": {
-      "name": "mond",
-      "description": "Die aktuelle Mondphase: ein Foto der Mondoberfläche mit der dunklen Seite im Schatten, beleuchteter Anteil, Mondtag und der nächste Voll- oder Neumond",
-      "source": {
-        "name": "moon",
-        "description": "The moon's phase right now: a photo of the lunar surface with its unlit side in shadow, how much is lit, the lunar day and the next full or new moon."
       }
     },
     "jenskock/minimal-server-stats": {
@@ -2144,14 +1816,6 @@
         "description": "Turn ideas into Android apps with Claude Code, Codex or OpenCode. Build on your phone, review changes, sync with GitHub and prepare Google Play releases."
       }
     },
-    "kivi12-ar/ascii-photo": {
-      "name": "ascii-foto",
-      "description": "Verwandelt ein ausgewähltes Foto in animierte ASCII-Kunst für deinen Startbildschirm",
-      "source": {
-        "name": "ascii photo",
-        "description": "Turn a picked photo into animated ASCII art for your home screen"
-      }
-    },
     "kkoder-cyclone/oddlist-todo": {
       "name": "oddlist-todo",
       "description": "Eine Checkliste im ODDFRAME-Stil: Abschnitte als Filter-Chips, tippe eine Zeile an, um sie abzuhaken, × entfernt sie, neue Zeilen kommen aus dem Eingabefeld. Alles im Widget, keine Dateien.",
@@ -2190,14 +1854,6 @@
       "source": {
         "name": "recent20",
         "description": "Recent apps on a faceted ball you roll with your finger, tapping the facet turned toward you to open that app"
-      }
-    },
-    "legado/search-bar-plus": {
-      "name": "suchleiste plus",
-      "description": "Eine Suchleiste für Google: Live-Vorschläge, letzte und angesagte Suchen, deine Apps, Sprachsuche, Lens und KI-Modus mit einem Tipp. Spricht 18 Sprachen.",
-      "source": {
-        "name": "search bar plus",
-        "description": "A search bar for Google: live suggestions, recent and trending searches, your apps, voice search, Lens and AI Mode one tap away. Speaks 18 languages."
       }
     },
     "leprosmoar/owl-manager": {
@@ -2240,30 +1896,6 @@
         "description": "Mechanical split-flap day board: time, date, weather, calendar events and quick tasks. Tap for the forecast and finishes. With no location set, it finds your city by IP (geojs.io)"
       }
     },
-    "lexashpik/bank-balance": {
-      "name": "kontostand",
-      "description": "Dein Kontostand aus der letzten Benachrichtigung der Yandex Bank. Wird nur auf dem Handy gelesen und nirgends hingesendet; braucht Zugriff auf Benachrichtigungen",
-      "source": {
-        "name": "bank balance",
-        "description": "Your balance from the latest Yandex Bank notification. It's read on the phone and sent nowhere; needs notification access"
-      }
-    },
-    "lexashpik/home-switches": {
-      "name": "hausschalter",
-      "description": "Lampen, Steckdosen, Gruppen und Szenarien eines Yandex-Smart-Homes als Schalter auf dem Startbildschirm. Braucht ein kostenloses Yandex-Token.",
-      "source": {
-        "name": "home switches",
-        "description": "Lights, sockets, groups and scenarios of a Yandex smart home as switches on your home screen. Needs a free Yandex token."
-      }
-    },
-    "lexashpik/middle-finger": {
-      "name": "mittelfinger",
-      "description": "Eine Hand, die den Mittelfinger zeigt. Schieb den Regler, um den Finger zu heben oder zu senken.",
-      "source": {
-        "name": "middle finger",
-        "description": "A hand that gives the middle finger. Slide the bar to raise or lower the finger."
-      }
-    },
     "linienfox/opencode-go-limit": {
       "name": "OpenCode Go Limit",
       "description": "Nutzung deines OpenCode-Go-Kontos: 5-Stunden-, Wochen- und Monatsbalken mit Gos Prozentwerten und der Zeit bis zum Reset. Tippe für das Monatslimit jedes Modells.",
@@ -2294,22 +1926,6 @@
       "source": {
         "name": "timetree",
         "description": "TimeTree shared calendar with monthly view, agenda, quick app launch, and phone notification reminders"
-      }
-    },
-    "luciy90/terminal-ai-hub": {
-      "name": "terminal-ki-hub",
-      "description": "Letzte lokale Coding-Chats und Token-Verbrauch seit Mitternacht. Tippe auf einen Chat, um ihn in seinem Arbeitsordner fortzusetzen.",
-      "source": {
-        "name": "terminal ai hub",
-        "description": "Recent local coding chats and token usage since midnight. Tap a chat to resume it in its working directory."
-      }
-    },
-    "luciy90/terminal-weather": {
-      "name": "terminal-wetter",
-      "description": "Animiertes ASCII-Wetter von Open-Meteo oder wttr.in. Wähle eine Stadt oder nutze den ungefähren Standort. Tippe für die stündliche und tägliche Vorhersage.",
-      "source": {
-        "name": "terminal weather",
-        "description": "Animated ASCII weather from Open-Meteo or wttr.in. Pick a city or use approximate location. Tap for hourly and daily forecasts."
       }
     },
     "lucypyrefeet/hololive-streams": {
@@ -2488,14 +2104,6 @@
         "description": "A pixel otter floating on its back in a pond, holding its favourite stone. Pet, tickle, scritch and feed it, splash the water; it naps at night and shelters from the rain (weather from wttr.in)"
       }
     },
-    "melzlord/assistant-bar": {
-      "name": "assistenten-leiste",
-      "description": "Inoffizielle Kurzbefehle für die ChatGPT-App: Öffnen, Sprache, Kamera, Bilder, Dots und Anrufe. Sprache und Dots brauchen Bildschirmzugriff und die App auf Englisch oder Russisch.",
-      "source": {
-        "name": "assistant bar",
-        "description": "Unofficial shortcuts for the ChatGPT app: open, voice, camera, images, Dots and Dots calls. Voice and Dots press the app's own buttons, so they need screen access and the app in English or Russian."
-      }
-    },
     "merzeria/distro-news": {
       "name": "distro-news",
       "description": "Die neuesten Beiträge von der Startseite von DistroWatch, jeweils mit der Distribution verlinkt. Antippen für Zusammenfassungen und neue Releases",
@@ -2510,22 +2118,6 @@
       "source": {
         "name": "quran-verse",
         "description": "A verse of the day from the Qur'an, in Arabic and in your language"
-      }
-    },
-    "michaelt025/hourly-cities": {
-      "name": "stündlich und städte",
-      "description": "Die nächsten 24 Stunden Wetter in einer wischbaren Reihe, darunter Weltuhren für beliebige Städte. Antippen für die Woche, °C oder °F, 12 oder 24 Stunden und die Städteauswahl",
-      "source": {
-        "name": "hourly and cities",
-        "description": "The next 24 hours of weather in a row you swipe, with world clocks for cities anywhere under it. Tap it for the week, °C or °F, 12 or 24 hour times, and to pick the cities"
-      }
-    },
-    "michaelt025/vinyl": {
-      "name": "vinyl",
-      "description": "Was auf dem Handy läuft, als drehende Schallplatte mit dem Cover in der Mitte, vor dem unscharfen Cover. Mit Spulen, Zufall und Gefällt mir, wo der Player sie anbietet.",
-      "source": {
-        "name": "vinyl",
-        "description": "Whatever is playing on your phone, as a spinning record with the cover in its middle, over the blurred cover. With seek, shuffle and like where the player offers them."
       }
     },
     "mihirrai/cricket": {
@@ -2680,108 +2272,12 @@
         "description": "A launcher widget for shell scripts"
       }
     },
-    "mr-zapi/animated-folder": {
-      "name": "animierter ordner",
-      "description": "Animierte Ordner auf dem Startbildschirm: eine 1x1-Kachel mit App-Symbolen; Antippen öffnet eine Karte mit App-Auswahl, Umbenennen und neuem leeren Ordner",
-      "source": {
-        "name": "animated folder",
-        "description": "Animated folders on home: a 1x1 tile of app icons; tap for a centered card with app picker, rename and new empty folder."
-      }
-    },
-    "mr-zapi/processes": {
-      "name": "prozesse",
-      "description": "Linux-Prozessmanager: CPU, Speicher und Swap, sortier- und durchsuchbare Prozessliste, tmux-Terminal öffnen (tmux muss laufen) und KILL mit Rückfrage. Antippen für Vollbild",
-      "source": {
-        "name": "processes",
-        "description": "A live Linux process manager: CPU, memory and swap, a sortable/searchable process list, tmux terminal attach (tmux must be running), and KILL with confirmation. Tap the tile to open full screen."
-      }
-    },
     "mrx-arafat/feed-gate": {
       "name": "feed-schranke",
       "description": "Öffne Instagram nur hierüber: 10 Mal am Tag, alle 10 Minuten ein Hinweis, was die Zeit kostet, bessere Ideen und ein Pixel-Kumpel, der jubelt, wenn du die App löschst",
       "source": {
         "name": "feed gate",
         "description": "Open Instagram only through this: 10 opens a day, a nudge every 10 minutes with the time it costs, better things to do, and a pixel buddy that cheers once you delete the app"
-      }
-    },
-    "mt0wa1ther/card-binder": {
-      "name": "kartenalbum",
-      "description": "Ein Sammelalbum für Karten des Pokemon TCG: Karten per Name oder TCGdex-Link hinzufügen, mehrere Gruppen speichern, die Karte der Kachel wählen und automatisch wechseln lassen",
-      "source": {
-        "name": "card-binder",
-        "description": "A card binder for Pokemon TCG cards: add cards by name or TCGdex link, save several groups, choose the tile card and auto-rotate locally"
-      }
-    },
-    "mt0wa1ther/english-tutor": {
-      "name": "englisch-tutor",
-      "description": "Englische Wörter für Russischsprachige: 2.500 Wörter mit verteilter Wiederholung, Schreibquiz in beide Richtungen, Schwierigkeitsstufen und Tageszielen",
-      "source": {
-        "name": "english-tutor",
-        "description": "English words for Russian speakers: 2,500 words with spaced repetition, a typing quiz both ways, difficulty levels and daily goals"
-      }
-    },
-    "mt0wa1ther/walk-air": {
-      "name": "spaziergang · luft",
-      "description": "Luftqualität für den Spaziergang: europäischer AQI, ob du rausgehen solltest, und Werte für PM2.5, PM10 und NO₂",
-      "source": {
-        "name": "walk · air",
-        "description": "Air quality for a walk: the European AQI index, a verdict on whether to go out, and PM2.5, PM10 and NO₂ levels."
-      }
-    },
-    "mt0wa1ther/walk-bingo": {
-      "name": "spaziergang · bingo",
-      "description": "Spaziergang-Bingo: sechs kleine Aufgaben für unterwegs. Erledigtes abhaken, der Stand bleibt gespeichert; danach beginnt eine neue Runde",
-      "source": {
-        "name": "walk · bingo",
-        "description": "A walking bingo: six small things to do on a walk. Tick what you have done, progress is saved; when all are done, start a new round."
-      }
-    },
-    "mt0wa1ther/walk-compass": {
-      "name": "spaziergang · kompass",
-      "description": "Kompass für Spaziergänge: Die Scheibe dreht sich mit, dazu Grad und eine zufällige Richtung für spontane Runden",
-      "source": {
-        "name": "walk · compass",
-        "description": "A walking compass: the live dial turns as you turn, with a heading in degrees and a random direction challenge for a spontaneous walk."
-      }
-    },
-    "mt0wa1ther/walk-log": {
-      "name": "spaziergang · tagebuch",
-      "description": "Spaziergang-Tagebuch: Tag antippen, Wochenziel und Serie verfolgen. Alles bleibt auf dem Handy",
-      "source": {
-        "name": "walk · log",
-        "description": "A walking diary: tap a day to log a walk, keep a weekly goal and a streak. Everything is saved on the phone."
-      }
-    },
-    "mt0wa1ther/walk-snack": {
-      "name": "spaziergang · snack",
-      "description": "Cafés, Bäckereien und Imbisse in der Nähe: Entfernung, Gehzeit und mit einem Tippen in der Karte öffnen",
-      "source": {
-        "name": "walk · snack",
-        "description": "Nearest cafes, bakeries and snack spots for a walk: distance, walking time and one tap to open the place in maps."
-      }
-    },
-    "mt0wa1ther/walk-sunset": {
-      "name": "spaziergang · sonnenuntergang",
-      "description": "Wie lange es bis Sonnenuntergang oder -aufgang dauert, wann die goldene Stunde ist und die heutigen Zeiten",
-      "source": {
-        "name": "walk · sunset",
-        "description": "How long until sunset or sunrise, when golden hour is and today's sunrise and sunset times — so you don't miss a walk."
-      }
-    },
-    "mt0wa1ther/walk-timer": {
-      "name": "spaziergang · timer",
-      "description": "Timer für 10, 20, 30 oder 45 Minuten: Countdown-Ring, geschätzte Strecke und eine Nachricht, wenn es Zeit zum Umkehren ist",
-      "source": {
-        "name": "walk · timer",
-        "description": "A walk timer for 10, 20, 30 or 45 minutes: a countdown ring, an estimated distance and a notification when it is time to head back."
-      }
-    },
-    "mt0wa1ther/walk-weather": {
-      "name": "spaziergang · wetter",
-      "description": "Wetter für den Spaziergang: ob du jetzt losgehen solltest, was du anziehst und wie die nächsten Stunden werden",
-      "source": {
-        "name": "walk · weather",
-        "description": "Weather for a walk: whether to go out now, what to wear and when the best walking window is in the next hours."
       }
     },
     "mtolhuys/amp": {
@@ -2808,14 +2304,6 @@
         "description": "A continuous waterfall spectrum from VisBridge's 24 log-spaced bands: time on the x axis, 45 Hz to 14 kHz up the y axis. Tap it for the window and gain. Needs the VisBridge Android app."
       }
     },
-    "natedekaka/oma-minum": {
-      "name": "oma-minum",
-      "description": "Erinnert dich ans Wassertrinken: Countdown bis zum nächsten Glas, Tagesziel und auf Wunsch gesprochene Erinnerungen, auf Englisch und Indonesisch",
-      "source": {
-        "name": "oma-minum",
-        "description": "Reminds you to drink water: a countdown to the next glass, a daily goal and optional spoken reminders, in English and Indonesian"
-      }
-    },
     "nazarkq-cmd/cyberpunk-snake": {
       "name": "cyberpunk-snake",
       "description": "Neon-Snake im Cyberpunk-Stil mit animiertem Shader-Raster, Scanlines, Steuerung per Neigen, Wischen und Analogstick, Bonuskernen, die das Tempo drosseln, und gespeichertem Rekord",
@@ -2826,10 +2314,10 @@
     },
     "netjabellan/compact-battery": {
       "name": "kompakter akku",
-      "description": "Ladestand, Leistung und Temperatur in einem kompakten Pixel-Art-Akku mit anpassbarer Größe. Tippe für den Verlauf der letzten 24 Stunden, Ladevorgänge und Anzeigeoptionen.",
+      "description": "Akkustand, Leistung und Temperatur auf einen Blick, in einem kompakten Pixel-Art-Widget mit anpassbarer Größe. Tippe für genaue Messwerte.",
       "source": {
         "name": "Compact Battery",
-        "description": "Track charge, power and temperature with a compact, resizable pixel-art battery. Tap to view up to 24 hours of battery history, review charging sessions and customize the widget."
+        "description": "Track battery charge, power and temperature at a glance with a compact, resizable pixel-art widget. Tap for detailed readings."
       }
     },
     "netjabellan/fusion-4096": {
@@ -2846,14 +2334,6 @@
       "source": {
         "name": "Weather companion",
         "description": "Find all your weather information in one place. A pixel-art soldier dresses for the weather and waves when tapped. Check the forecast, air quality and pollen levels."
-      }
-    },
-    "nickdc8/pocket-grandad": {
-      "name": "taschen-opa",
-      "description": "Ein kleiner Opa, der auf deinem Startbildschirm wohnt. Halte ihn satt, froh und beschäftigt, hör dir seine Geschichten und Witze an und sammelt gemeinsam Erinnerungen. Und vergiss seinen Tee nicht!",
-      "source": {
-        "name": "Pocket Grandad",
-        "description": "A little Grandad who lives on your home screen. Keep him fed, happy and entertained, listen to his stories and jokes, and make memories together. Don't forget his cuppa!"
       }
     },
     "nicomaure/chrome": {
@@ -2944,14 +2424,6 @@
         "description": "Generic Android VPN interface status, live network speed and traffic totals."
       }
     },
-    "noambh-sec/circuits": {
-      "name": "platinen",
-      "description": "Animierte 6x2-Schau elektronischer Platinen (Mainboard, GPU, MCU, SDR, DAC, Netzteil) im Punktmatrix- und ASCII-Stil mit laufenden Signalimpulsen",
-      "source": {
-        "name": "circuits",
-        "description": "Animated 6x2 showcase of electronic boards (motherboard, GPU, MCU, SDR, DAC, PSU) in dot-matrix and ASCII styles with live signal pulses"
-      }
-    },
     "noor-shalaby/hijri-days-until": {
       "name": "hijriDaysUntil",
       "description": "Tage bis zu islamischen Daten im nächsten Jahr, das nächste zuerst. Nach dem Umm-al-Qura-Hidschri-Kalender (Saudi-Arabien); andere Sichtungen weichen evtl. um einen Tag ab. Tippe zum Bearbeiten.",
@@ -2982,14 +2454,6 @@
       "source": {
         "name": "tailscale",
         "description": "Whether this phone's Tailscale VPN is on, its exit node and public IP (ipinfo.io), and your tailnet's devices via the Tailscale API. Approve exit nodes from the device list"
-      }
-    },
-    "ohnil53pow/creature-of-the-day": {
-      "name": "wesen des tages",
-      "description": "Jeden Tag ein zufälliges Pokémon mit Bild, Nummer, Name und Typ. Tippe für den Pokédex-Eintrag",
-      "source": {
-        "name": "creature of the day",
-        "description": "A random Pokémon each day with its picture, number, name and type. Tap it for its Pokédex entry"
       }
     },
     "omnium8/voice": {
@@ -3128,14 +2592,6 @@
         "description": "A living creature of colored light swimming in a terminal, drawn by ternimal: tap to play, shuffle its shape and colors, save it by name and load it back"
       }
     },
-    "pinkpamax/song-lines": {
-      "name": "liedzeilen",
-      "description": "Die gerade gesungene Zeile und die nächste, im Takt der Musik. Texte von lrclib.net; braucht Zugriff auf Benachrichtigungen",
-      "source": {
-        "name": "song lines",
-        "description": "The line being sung now and the next one, in time with the music. Lyrics from lrclib.net; needs notification access"
-      }
-    },
     "placq/life": {
       "name": "jeder tag zählt",
       "description": "Gelebtes und verbleibendes Leben als Zeitleiste aus Pixelsegmenten.",
@@ -3152,52 +2608,12 @@
         "description": "Tasks with reminders: due time typed in words, dictation, priority, sections, tags, subtasks, repeats, snooze and gestures (→ done, ← edit)."
       }
     },
-    "plugman16/buds-pixel": {
-      "name": "pixel-kopfhörer",
-      "description": "Akku der verbundenen Bluetooth-Kopfhörer im Pixel-Stil, mit Pixel-Kopfhörer-Symbol, wenn nichts verbunden ist, und Animation beim Verbinden und Trennen",
-      "source": {
-        "name": "buds pixel",
-        "description": "Pixel-style Bluetooth headphone battery widget: shows charge of the connected device only, and a pixel headphone icon when disconnected, with connect/disconnect animation."
-      }
-    },
     "prashantwosti/upbank-balance": {
       "name": "upbank-balance",
       "description": "Dein Kontostand bei Up Bank Australia (up.com.au) auf einer Kachel: Ausgaben, Sparkonten, gemeinsames 2up oder alles, darunter nach Konten. Tippe ⚙ für Token, Farbe, Intervall und ob 2up zählt",
       "source": {
         "name": "upbank-balance",
         "description": "Your balance at Up Bank Australia (up.com.au) on a tile: spending, savers, joint 2up or all, split across accounts underneath. Tap ⚙ for the token, colour, interval and if all counts 2up"
-      }
-    },
-    "prathamesr/hourglass": {
-      "name": "sanduhr",
-      "description": "Eine Pixel-Sanduhr mit simuliertem Sand als Timer: zum Umdrehen tippen, 1 bis 60 Minuten, kippen und schütteln",
-      "source": {
-        "name": "hourglass",
-        "description": "A pixel hourglass timer with simulated sand: tap to turn it over, 1 to 60 minutes, tilt and shake it"
-      }
-    },
-    "prathamesr/koi-pond-clock": {
-      "name": "koiteich-uhr",
-      "description": "Uhr und Datum in einem Pixel-Koiteich in deinen Theme-Farben. Tippe aufs Wasser, um die Kois zu füttern, oder fünfmal schnell auf ein Seerosenblatt für eine Überraschung. Nach SimonSchuberts koi pond.",
-      "source": {
-        "name": "koi pond clock",
-        "description": "A clock and the date in a pixel-art koi pond in your theme's colors. Tap the water to feed the koi, or a lily pad five times quickly for a surprise. Based on SimonSchubert's koi pond."
-      }
-    },
-    "prathamesr/racetrack": {
-      "name": "rennbahn",
-      "description": "Ein Wettrennen, das du durch Gehen läufst, gegen fünf erfundene Rivalen, mit Siegerehrung nach Mitternacht",
-      "source": {
-        "name": "racetrack",
-        "description": "A running race you're in by walking, against five made-up rivals, with the podium after midnight"
-      }
-    },
-    "prathamesr/sky-tonight": {
-      "name": "himmel heute nacht",
-      "description": "Sterne, Planeten, Mond und Sternbilder dort, wohin das Handy zeigt, und wann es dunkel wird. Tippe zum Ziehen, Zoomen, Suchen oder für Rotlicht. Lädt einmal eine 13 MB große Lichtverschmutzungskarte.",
-      "source": {
-        "name": "sky tonight",
-        "description": "Stars, planets, the Moon and constellations where you point the phone, and when it gets dark. Tap to drag, pinch, find things or see it in red. Downloads a 13 MB light pollution map once."
       }
     },
     "punxhouse-lab/weather-art": {
@@ -3334,14 +2750,6 @@
       "source": {
         "name": "social",
         "description": "A themed app folder: pick a theme and Claude Code sorts your apps into it. Add or remove apps by hand."
-      }
-    },
-    "ratefag/prism-pocket": {
-      "name": "prism pocket",
-      "description": "Prism Pocket: ein Emulator für Farbspiele im Taschenformat, in einer gezeichneten Konsole mit Touch-Steuerung",
-      "source": {
-        "name": "Prism Pocket",
-        "description": "Prism Pocket: an emulator of pocket color games in a drawn console with touch controls"
       }
     },
     "rcrohmana/breakout": {
@@ -3520,14 +2928,6 @@
         "description": "What's playing, on a pocket player: a click wheel for playback and volume, MENU for music apps, listening history, controls, speakers and settings, and a shell that takes the album art's color"
       }
     },
-    "rzgrozt/kin": {
-      "name": "kin",
-      "description": "Kin • Ein Wäldchen für die Hosentasche und ein goldener Chinchilla-Begleiter, der mit dir wächst",
-      "source": {
-        "name": "Kin",
-        "description": "Kin • A pocket woodland and a golden chinchilla companion who grows with you"
-      }
-    },
     "sadrec/moscow-air-alert": {
       "name": "luftalarm moskau",
       "description": "Luftalarm für die Stadt Moskau: aktueller Status, Art der Gefahr, Beginn und der letzte Alarm, aus den offenen Daten von errata.page",
@@ -3576,14 +2976,6 @@
         "description": "Your next appointments from all of the phone's calendars, grouped by day, in calm colors."
       }
     },
-    "sedekus/omaprojects-widget": {
-      "name": "omaprojects",
-      "description": "Projektdateien öffnen und den gewählten Coding-Agenten direkt vom Startbildschirm starten.",
-      "source": {
-        "name": "omaprojects",
-        "description": "Open project files and launch your selected coding agent from the home screen."
-      }
-    },
     "sergeylyadov93-collab/school": {
       "name": "stundenplan",
       "description": "Ein wöchentlicher Stundenplan für die Schule: die laufende Stunde, was als Nächstes kommt, und ein Editor",
@@ -3598,46 +2990,6 @@
       "source": {
         "name": "omaprayer",
         "description": "Prayer times timetable and Horizon day strip with Aladhan & Kemenag RI methods, Madhab Asr, ihtiyat tuning, city search, and 7-day schedule"
-      }
-    },
-    "shashmama/calendar-month": {
-      "name": "kalendermonat",
-      "description": "Blättere durch den Monat und sieh anstehende Termine aus den Kalendern deines Telefons",
-      "source": {
-        "name": "calendar month",
-        "description": "Browse a month and see upcoming events from your phone's calendars"
-      }
-    },
-    "shrekisss/alice-clock": {
-      "name": "alice-uhr",
-      "description": "Violette Gothic-Uhr mit schwebendem Nachtfalter und leuchtendem Mond",
-      "source": {
-        "name": "alice-clock",
-        "description": "Violet gothic clock with a drifting moth and a glowing keyhole"
-      }
-    },
-    "shrekisss/alice-quote": {
-      "name": "alice-zitat",
-      "description": "Eine Zeile aus dem violetten Traum, neu bei jedem Tippen oder alle zwei Minuten",
-      "source": {
-        "name": "alice-quote",
-        "description": "A line from the violet dream, changing on a tap or every two minutes"
-      }
-    },
-    "shrekisss/alice-sys": {
-      "name": "alice-system",
-      "description": "Arbeitsspeicher und Speicherplatz im violetten Traum, mit weichem Nebelbalken",
-      "source": {
-        "name": "alice-sys",
-        "description": "Memory and disk in the violet dream, with a soft mist bar"
-      }
-    },
-    "sidorovkos-art/traffic": {
-      "name": "datenverkehr",
-      "description": "Mobil- und WLAN-Datenverkehr in Pixel-Art, mit Tages- und Monatssummen und Verlaufskurven",
-      "source": {
-        "name": "traffic",
-        "description": "Pixel-art mobile and Wi-Fi traffic widget with daily/monthly totals and graphs."
       }
     },
     "simonschubert/air-and-pollen": {
@@ -4282,10 +3634,10 @@
     },
     "thamaago/radio": {
       "name": "radio",
-      "description": "Weltradio und Studio: über 40.000 Sender, Wischtuner, Cover von Deezer, Titelverlauf mit Spotify/YT-Links, Audioausgang, Sleeptimer mit Ausblenden, Datensparmodus und Radiowecker",
+      "description": "Eigenständiges Weltradio-Studio mit über 40.000 Sendern nach Land und Genre, UKW-Skala, Live-ICY-Titeln, eigenen Favoriten und Radiowecker mit Einblenden",
       "source": {
         "name": "radio",
-        "description": "World radio widget & studio: 40,000+ stations, swipe tuner, cover art from Deezer, track history with Spotify/YT links, audio output badge, fade-out sleep timer, data saver & Radio Alarm"
+        "description": "Standalone world radio studio with 40,000+ stations by country & genre, FM tuner dial, live ICY tracks, custom presets, and fade-in Radio Alarm"
       }
     },
     "theaaryanom/cve-sentinel": {
@@ -4350,30 +3702,6 @@
       "source": {
         "name": "spider",
         "description": "A pet jumping spider: it wanders a scrolling meadow, grooms, looks around, courts, blinks, and pounces on a fly you drop with a tap. Left alone, it falls asleep and wakes on a double tap."
-      }
-    },
-    "tlubowe/market-tape": {
-      "name": "börsenticker",
-      "description": "Laufband mit Aktienkursen und prozentualen Änderungen von Yahoo Finance. Tippen, um bis zu 12 Werte, Farben und Tempo zu ändern.",
-      "source": {
-        "name": "Market Tape",
-        "description": "Scroll through stock prices and percentage changes from Yahoo Finance. Tap to edit up to 12 listings, colors and speed."
-      }
-    },
-    "tlubowe/pixel-art": {
-      "name": "pixel-art",
-      "description": "Macht aus jedem Foto Retro-Pixel-Art, mit eigenen Paletten, Dithering und Bildausschnitt",
-      "source": {
-        "name": "pixel art",
-        "description": "Turn any photo into retro pixel art with custom palettes, dithering, and framing"
-      }
-    },
-    "tlubowe/web-search": {
-      "name": "websuche",
-      "description": "Suchleiste mit Sprachsuche und wählbarer Suchmaschine",
-      "source": {
-        "name": "web search",
-        "description": "Search bar with voice search and a choice of search engines"
       }
     },
     "toniavanza/agy-limits": {
@@ -4490,10 +3818,10 @@
     },
     "tuchnyak/currency-rate": {
       "name": "wechselkurs",
-      "description": "Aktueller Wechselkurs eines Währungspaars, von ExchangeRate-API",
+      "description": "Wechselkurs eines Währungspaars von Google Finance, mit einem Diagramm für einen Tag, eine Woche oder einen Monat",
       "source": {
         "name": "currency rate",
-        "description": "Current exchange rate of a currency pair, from ExchangeRate-API"
+        "description": "Exchange rate of a currency pair from Google Finance, with a chart for a day, a week or a month"
       }
     },
     "tuchnyak/disk-bars": {
@@ -4514,18 +3842,10 @@
     },
     "tuchnyak/globe": {
       "name": "globus",
-      "description": "Eine 8-Bit-Erde mit Tag und Nacht live, Hurrikanen, Blitzen, Mond, Sonne, 5000 echten Sternen und Sternbildlinien mit Namen auf Latein, Englisch oder Russisch. Zufällige Ereignisse.",
+      "description": "Eine 8-Bit-Erde mit Tag und Nacht live, Hurrikanen, Blitzen, Mond und Mondschatten, Sonne und 5000 echten Sternen. Zufällig: Polarlicht, Asteroiden, UFO, Rakete, ISS, Taube, Väterchen Frost.",
       "source": {
         "name": "globe",
-        "description": "An 8-bit Earth with live day and night, hurricanes, lightning, the Moon, the Sun, 5000 real stars and constellation lines named in Latin, English or Russian. Random events."
-      }
-    },
-    "tuchnyak/go": {
-      "name": "go",
-      "description": "Spiele Go (Weiqi, Baduk) gegen GNU Go auf 9x9, 13x13 oder 19x19 mit Vorgabe und Zählung, und wähle eine von sechs Anime-Gegnerinnen mit lebendigen Szenen im Vollbild.",
-      "source": {
-        "name": "go",
-        "description": "Play Go (weiqi, baduk) against GNU Go on 9x9, 13x13 or 19x19 with handicap and scoring, and pick one of six anime opponents with living scenes on the full screen."
+        "description": "An 8-bit Earth with live day and night, hurricanes, lightning, the Moon and its shadow, the Sun, and 5000 real stars. Random events: aurora, asteroids, UFO, rocket, ISS, a dove, Ded Moroz."
       }
     },
     "tuchnyak/panelka": {
@@ -4608,14 +3928,6 @@
         "description": "Describe a widget in plain words and Claude Code writes and checks it. You see what it runs before you add it to your home screen"
       }
     },
-    "v-neonshift/city-weather": {
-      "name": "stadtwetter",
-      "description": "Zeichnet auf Wunsch ein Pixel-Metropolis-Hintergrundbild deiner Umgebung. Schickt das ungefähre Gebiet an OpenStreetMap und Open-Meteo. Braucht Linux.",
-      "source": {
-        "name": "City Weather",
-        "description": "Opt in to make a local Pixel Metropolis wallpaper. Sends approximate area to OpenStreetMap and Open-Meteo. Requires Linux."
-      }
-    },
     "v-yagutkin/alphabet-menu": {
       "name": "Alphabet-Menü",
       "description": "Ein alphabetisches App-Menü mit Suche, Favoriten, Ordnern und Schnellnavigation von beiden Rändern aus",
@@ -4638,14 +3950,6 @@
       "source": {
         "name": "sea battle",
         "description": "Classic 10x10 sea battle against a local bot with an animated idle battle scene, ranks, and skins."
-      }
-    },
-    "vatalasasidhar/daily-pulse": {
-      "name": "tagespuls",
-      "description": "Wetter, Luftqualität, Börsenindizes und Schlagzeilen (Top, Märkte, KI) der letzten Stunden, neueste zuerst. Tippen für Überblick, Stadt und Zeitraum",
-      "source": {
-        "name": "daily pulse",
-        "description": "Weather, air quality, market indices, and live headlines (top, markets, AI) filtered to the last N hours and sorted newest-first. Tap for full briefing, city, and hours setting."
       }
     },
     "vberson/radio-player": {
@@ -4750,14 +4054,6 @@
       "source": {
         "name": "weather & wear",
         "description": "Local weather and practical outfit suggestions with saved clothing preferences. Requires Codex installed and signed in."
-      }
-    },
-    "vplite/signal-clock": {
-      "name": "signaluhr",
-      "description": "Terminal-Uhr mit Oszilloskop, das den Liedtext in seine Welle schreibt. Titel und Künstler gehen für den Text an LRCLIB, dein ungefährer Standort fürs Wetter an wttr.in",
-      "source": {
-        "name": "signal-clock",
-        "description": "A terminal clock with an oscilloscope that writes the lyrics of the playing song into its wave. Song and artist go to LRCLIB for the lyrics, your rough location to wttr.in for the weather"
       }
     },
     "w-m-hill/julia-lamp": {
@@ -4872,22 +4168,6 @@
         "description": "A native tty-clock: big block digits in terminal green, live seconds, a full-screen clock, settings, and minutes over hours in portrait"
       }
     },
-    "wowant/battery-live": {
-      "name": "akku live",
-      "description": "Akkustand, Spannung und Lade- oder Entladestrom mit segmentierter Ladeanzeige. Der Strom wird alle drei Sekunden aktualisiert.",
-      "source": {
-        "name": "Battery Live",
-        "description": "Track battery level, voltage and charging or discharge current with a segmented charge bar. Current refreshes every three seconds."
-      }
-    },
-    "wowant/code-chat": {
-      "name": "code-chat",
-      "description": "Chatte mit OpenCode 2, häng Bilder an, wähle Modelle und verwalte oder lösche Sitzungen. Startet den lokalen Dienst und speichert Chats auf dem Gerät.",
-      "source": {
-        "name": "code chat",
-        "description": "Chat with OpenCode 2, attach images, select models and manage or delete sessions. Starts the local service and saves chats on the device."
-      }
-    },
     "yoshkin-code/lexicon": {
       "name": "lexicon",
       "description": "Wörter, die du lernst: auf der Kachel tippen oder diktieren, sehen, wie oft dein KI-Assistent sie benutzt, und öffnen für die ganze Liste, Erklärungen und Bearbeitung.",
@@ -4926,14 +4206,6 @@
       "source": {
         "name": "quran",
         "description": "A daily Quran verse with Arabic, transliteration and an English meaning"
-      }
-    },
-    "zimixin/day-dial": {
-      "name": "tageszifferblatt",
-      "description": "Runder Tagesplaner: Kalendertermine als Sektoren auf einem 12-/24-Stunden-Zifferblatt, mit scrollbarer Terminliste",
-      "source": {
-        "name": "day-dial",
-        "description": "Circular day planner: calendar events as sectors on a 12/24-hour dial with a scrollable agenda list."
       }
     },
     "zshadow168-hub/christmas-snow-globe": {
@@ -5010,20 +4282,12 @@
         "description": "8x8 block puzzle with glossy beveled pieces, combo streaks, multi-line clear bonuses, and procedural audio SFX"
       }
     },
-    "aikudev/doomscroll": {
-      "name": "doomscroll",
-      "description": "Liest den ganzen Tag im Hintergrund den Bildschirm über Bedienungshilfen (nicht im Google-Play-Build) und zählt, wie viel du scrollst, mit Themes, Diagrammen und Hinweisen.",
-      "source": {
-        "name": "Doomscroll",
-        "description": "Runs in the background all day reading the screen via accessibility access (not in the Google Play build) to count scrolls with themes, charts, and nudges."
-      }
-    },
     "aikudev/rail-rush": {
       "name": "rail rush",
-      "description": "3D-Endlosläufer durch Dschungelruinen: wische, um Zügen auszuweichen, sammle Münzen und verbessere deine Boosts",
+      "description": "Rail Rush: 3D-Endlos-Runner im Vollbild mit eigenen Helden, Patrouillendrohnen, Hoverboards, Upgrades und prozeduraler Synthmusik",
       "source": {
         "name": "rail rush",
-        "description": "A 3D endless runner through jungle ruins: swipe to dodge trains, collect coins and upgrade your boosts"
+        "description": "Rail Rush: full-screen 3D endless runner with original heroes, patrol drones, hoverboards, upgrades, and procedural synth music"
       }
     },
     "alexanderalimp/video-wallpapers": {
@@ -5180,10 +4444,10 @@
     },
     "dreamucxe/dino-hunter": {
       "name": "dino-jäger",
-      "description": "Dino-Survival-Shooter von oben: 16 Stufen, Survival und ein Story-Modus mit 16 Zonen und 97 Quests; 17 Dinos, Bestiarium, 14 Waffen, Stufen I-V, 18 Skills und 76 Erfolge. Ganz offline.",
+      "description": "Dino-Survival-Shooter von oben: fünf Stufen plus Survival, Ruinen, Geschütz, T. rex, Supersaurus, Jet-Finale, Bosse, acht Waffen, Nahkampf, Perks, Talentbäume und Waffenkammer. Ganz offline.",
       "source": {
         "name": "Dino Hunter",
-        "description": "Top-down dino survival shooter: 16 stages, Survival and a 16-zone Story Mode with 97 quests; 17 dinos, a Bestiary, 14 guns, Tiers I-V, 18 skills and 76 achievements. Fully offline."
+        "description": "Top-down dino survival shooter: five stages plus survival, ruins, mounted gun, T. rex, Supersaurus, jet finale, bosses, eight guns, melee, perks, skill trees and a coin armory. Fully offline."
       }
     },
     "ghostonthe3rdfloor/bismuth": {
@@ -5224,14 +4488,6 @@
       "source": {
         "name": "wallpaper cycle",
         "description": "Auto-cycle theme wallpapers with per-theme time, order and resume position; marks the wallpaper on screen; add or exclude images, and save the theme's accent color to Documents"
-      }
-    },
-    "gustig/money-manager": {
-      "name": "geldmanager",
-      "description": "Einfacher Geldmanager mit Kategorie-Symbolen, Summen, Zeiträumen und eigenen Kategorien",
-      "source": {
-        "name": "money manager",
-        "description": "Simple money manager with category icons, totals, date ranges and custom categories"
       }
     },
     "hermes-os/die-trying": {
@@ -5322,14 +4578,6 @@
         "description": "Pick a file and get its link or its QR code: the whole OWL file travels inside, and the other phone opens it in the launcher"
       }
     },
-    "kotyarastih-droid/wifi-scan": {
-      "name": "wlan-scan",
-      "description": "Scannt nur das WLAN, in dem dieses Handy ist: Geräte, offene Ports und mDNS-/Tuya-/TLS-/HTTP-Merkmale. Öffentliche IP und Anbieter über ipwho.is nur auf Tippen.",
-      "source": {
-        "name": "Wi-Fi scan",
-        "description": "Scans only the Wi-Fi network this phone is on: devices, open ports and mDNS/Tuya/TLS/HTTP fingerprints. Public IP and provider via ipwho.is only on tap."
-      }
-    },
     "lev333-loh/pixel-sand": {
       "name": "pixel-sand",
       "description": "16-Bit-Fallsand-Alchemie-Sandbox mit echten Reaktionen (Glasschmelze, Säure, kochender Regen, Blitzleitung), Neigungsschwerkraft in 4 Richtungen, 4 Experimente, 5 Paletten und eigene Hintergründe.",
@@ -5356,10 +4604,10 @@
     },
     "mp5k/cube-timer": {
       "name": "würfeltimer",
-      "description": "Ein Timer für den Zauberwürfel: 15 s Inspektion, 3D-Scrambles, Statistiken, Farbthemen, Training für Cross, F2L, OLL und PLL mit animierten Algorithmen, ein PLL-Quiz und Weihnachtsschmuck im Dezember",
+      "description": "Ein Timer für den Zauberwürfel: 15 s Inspektion, 3D-Scrambles, Statistik, Farbthemen und Training für Cross, F2L, OLL und PLL mit animierten, austauschbaren Algorithmen, Zufallstrainer und PLL-Quiz",
       "source": {
         "name": "cube timer",
-        "description": "A Rubik's cube timer: 15 s inspection, 3D scrambles, stats, colour themes, practice for cross, F2L, OLL and PLL with animated algorithms, a PLL quiz, and holiday decorations in December"
+        "description": "A Rubik's cube timer: 15 s inspection, 3D scrambles, stats, colour themes, and practice for cross, F2L, OLL and PLL with animated algorithms you can replace, a random trainer and a PLL quiz"
       }
     },
     "nikitaseroun-ux/now-playing": {
@@ -5440,14 +4688,6 @@
       "source": {
         "name": "ISS Live",
         "description": "Shows the ISS position on a world map in real time and visible pass schedule for a chosen city"
-      }
-    },
-    "sedekus/omaprojects": {
-      "name": "omaprojects",
-      "description": "Lokale Projekte, Git-Branches, Commits und Omalauncher-Agenten je Projekt verwalten.",
-      "source": {
-        "name": "omaprojects",
-        "description": "Manage local projects, Git branches, commits and project-specific Omalauncher agents."
       }
     },
     "serkonnet/full-screen-clock": {
@@ -5882,14 +5122,6 @@
         "description": "A Readeck client for a server or an export: lists, labels, search, a reader with pictures, notes and bulk changes. Summary and tidy-up use Claude Code, which sends the text to Anthropic"
       }
     },
-    "tuchnyak/call-by-phone": {
-      "name": "Call by Phone",
-      "description": "Kontakte und Anrufe in 8-Bit: ein angehefteter Kontakt zum Anrufen mit einem Tipp, Favoriten, letzte Anrufe, alle Kontakte an einem welligen Alphabet, Wähltasten, SMS und die Kontakte-App",
-      "source": {
-        "name": "Call by Phone",
-        "description": "Contacts and calls in 8-bit: a pinned contact for a one-tap quick call, favorites, recent calls, every contact on a wavy alphabet to slide along, a keypad, texts and the contacts app a tap away"
-      }
-    },
     "tuchnyak/disk-usage": {
       "name": "speicherbelegung",
       "description": "Sieh, was den Speicher füllt: eine Treemap und eine Ordnerliste für Linux und für die mit ihm geteilten Handyordner",
@@ -6012,44 +5244,12 @@
         "description": "Spanish ASCII face for the Latin community: 3D spin, Matrix rain, swarm, five palettes, clock, news and an editable photo gallery. Remix images and RSS with your agent."
       }
     },
-    "chaitu87/error-cards": {
-      "name": "fehlerkarten",
-      "description": "Deine sentry.io-Projekte als Karten mit den Fehlern der letzten 24 Stunden und den Issues jedes Projekts. Braucht ein Auth-Token von sentry.io.",
-      "source": {
-        "name": "error cards",
-        "description": "Your sentry.io projects as cards with the last 24 hours of errors, and each project's issues. Needs an auth token from sentry.io."
-      }
-    },
-    "chaitu87/hacker-news": {
-      "name": "hacker news",
-      "description": "Hacker News als Terminal: Startseite, Neues, Ask und Show sowie Threads zum Lesen",
-      "source": {
-        "name": "hacker news",
-        "description": "Hacker News as a terminal: front page, newest, Ask and Show, and a thread you can read"
-      }
-    },
     "codercat346/hex-nest": {
       "name": "hex nest",
       "description": "Ein Theme-bewusstes Befehlsdeck über einem Hex-Nest im Dragon-Stil: zum Starten ziehen, Modus wechseln zum Zoomen und Schwenken. Basiert auf druspects Hex Command.",
       "source": {
         "name": "hex nest",
         "description": "A theme-aware command deck above a Dragon-style hex nest: drag to launch, switch modes to zoom and pan. Based on druspect's Hex Command."
-      }
-    },
-    "cozygalvinism/news": {
-      "name": "nachrichten",
-      "description": "Google News: dein eigener Feed aus Themen, Quellen und Suchen, denen du folgst, dazu Schlagzeilen und Rubriken",
-      "source": {
-        "name": "news",
-        "description": "Google News: your own feed from followed topics, sources and searches, plus top stories and sections"
-      }
-    },
-    "cyoren/puzzlestack": {
-      "name": "puzzlestack-stapel",
-      "description": "Puzzlestack: der ganze Stapel Ein-Minuten-Rätsel, spielbar direkt im Launcher",
-      "source": {
-        "name": "puzzlestack deck",
-        "description": "Puzzlestack: the full deck of one-minute puzzles, playable inside your launcher"
       }
     },
     "daniil43ru/digital-eye": {
@@ -6090,14 +5290,6 @@
       "source": {
         "name": "Omagara",
         "description": "Niagara-inspired transparent home face with elastic alphabetical navigation, app and contact search, notifications, calendar, timers and world clocks"
-      }
-    },
-    "djoystick/launch-deck": {
-      "name": "Startdeck",
-      "description": "Ein Startdeck für deine Projekte: Startbefehle hinzufügen, bearbeiten und entfernen, dann eine Karte antippen, um den Befehl in einem Terminal zu öffnen.",
-      "source": {
-        "name": "Launch Deck",
-        "description": "A launch deck for your projects: add, edit and remove launch commands, then tap a card to open one in a terminal."
       }
     },
     "druspect/hex-command": {
@@ -6146,22 +5338,6 @@
       "source": {
         "name": "klipper",
         "description": "Klipper 3D printer monitor over Moonraker: temperatures, print status, fans, MCU load, sensors, output pins and macros"
-      }
-    },
-    "gedankenn/brutalistacyber": {
-      "name": "Brutalistacyber",
-      "description": "Vier Cyberdeck-Seiten auf Portugiesisch: Wetter, Termine und Deep Work; lokale KI-Nutzung, GitHub und Radar; Energie, Netzwerk und System als Oszilloskop; Apps, Medien und Shell.",
-      "source": {
-        "name": "Brutalistacyber",
-        "description": "Four cyberdeck pages in Portuguese: weather, agenda and Deep Work; local AI usage, GitHub and radar; power, network and system scopes; apps, media and shell."
-      }
-    },
-    "gedankenn/grafite-bruto": {
-      "name": "Grafite Bruto",
-      "description": "Vier Seiten auf Portugiesisch: Wetter und Termine, lokale KI-Nutzung und Codex-Kontingente, Apps und Systemwerte, Terminal und Koi.",
-      "source": {
-        "name": "Grafite Bruto",
-        "description": "Four pages in Portuguese: weather and agenda, local AI usage and Codex quotas, apps and system stats, terminal and koi."
       }
     },
     "ghostonthe3rdfloor/app-drawer": {
@@ -6244,36 +5420,12 @@
         "description": "The Guide's screen from the 2005 Hitchhiker's film, alive, in four pages: the film's index menu; time, sky and events; Claude Code and Codex; music and notifications"
       }
     },
-    "hermes-os/the-room": {
-      "name": "der raum",
-      "description": "Ein Haus aus Licht: Die Uhrzeit ist in die Vorderwand geschnitten, dahinter liegen Tag, Leute, Musik, Apps und Himmel als Räume. Geh hindurch.",
-      "source": {
-        "name": "the room",
-        "description": "A house of light: the time is cut through the front wall, and your day, people, music, apps and sky are rooms behind it. Walk through."
-      }
-    },
     "hermes-os/tide": {
       "name": "gezeit · plan",
       "description": "Vier Seiten Milchglas in deinem Theme: Monatskalender, Aufgaben und Uhrzeit, Benachrichtigungen und Schalter, ein Koiteich zum Füttern mit Musikplayer und ein Dock, das du per Gedrückthalten ordnest",
       "source": {
         "name": "tide · plan",
         "description": "Four pages of frosted glass in your theme: a month calendar, tasks and the time, notifications and switches, a koi pond to feed with a music player, and a dock you arrange by holding an app"
-      }
-    },
-    "hermes-os/twist": {
-      "name": "twist",
-      "description": "Dein Handy ist ein Turm: Jede Seite ist eine Ansicht, und jedes Stockwerk dreht sich einzeln unter deinem Finger",
-      "source": {
-        "name": "twist",
-        "description": "Your phone is a tower: every side is a page, and every floor turns on its own under your finger"
-      }
-    },
-    "hermes-os/unfold": {
-      "name": "unfold",
-      "description": "Dein Handy ist ein Pop-up-Buch: Blättere mit dem Daumen, und die nächste Papierszene steht auf, mit Tag, Briefen, Musik, Wetter, Apps und Schaltern.",
-      "source": {
-        "name": "unfold",
-        "description": "Your phone is a pop-up book: turn the page with your thumb and the next paper scene stands up, with your day, letters, music, weather, apps and switches."
       }
     },
     "howieduhzit/daybook": {
@@ -6330,14 +5482,6 @@
       "source": {
         "name": "old-style newspapers",
         "description": "Curious and tech news set as an old newspaper: Kazakh, Victorian London, Shanghai or Tokyo, in English, Russian or Kazakh"
-      }
-    },
-    "jenekf/amber-player": {
-      "name": "bernstein-player",
-      "description": "Ein Vollbild-Player für die App Yandex Music: Cover, Titel, Like, Suchleiste, Steuerung, Songtext, Ausgabegerät und Warteschlange, mit eigener Ansicht, wenn nichts läuft",
-      "source": {
-        "name": "amber player",
-        "description": "A full-screen player for the Yandex Music app: cover, track, like, seek bar, playback controls, lyrics, output device and queue, with a dedicated empty state."
       }
     },
     "jenskock/news": {
@@ -6420,14 +5564,6 @@
         "description": "Air raid alerts by city across Ukraine: status, type and direction of the threat, a rough arrival time and the Air Force's summary. Data: siren.pp.ua, @kpszsu. In Russian"
       }
     },
-    "luciy90/apps-md": {
-      "name": "Apps.md",
-      "description": "App-Starter im Markdown-Stil mit verschachtelten Kategorien, anpassbaren Farben und sortierbaren Symbolen. Basiert auf My Apps von schwartztps",
-      "source": {
-        "name": "Apps.md",
-        "description": "Markdown-style app launcher with nested categories, adjustable palettes and icon reordering. Based on My Apps by schwartztps."
-      }
-    },
     "madness807/servers": {
       "name": "server",
       "description": "Starte deine lokalen Webserver vom Homescreen: Start, Stopp, Logs, Live-Traffic, Absturzwarnungen mit Reparatur-Agent, Ollama-Speicher und Akkuschutz",
@@ -6458,14 +5594,6 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
-      }
-    },
-    "mechneerd/companion-deck": {
-      "name": "begleiter-deck",
-      "description": "Ein kompaktes Start-Dashboard mit Uhr, Monatskalender und Karten für Akku, Laden, Speicher, Wetter, Musik, RAM, Wecker und Netz",
-      "source": {
-        "name": "companion-deck",
-        "description": "A compact home dashboard with an overview clock, monthly calendar, and cards for battery, charging, storage, weather, music, memory, alarm and network"
       }
     },
     "melzlord/network": {
@@ -6556,44 +5684,12 @@
         "description": "Your GitHub as a terminal session: contributions, latest commits and repositories, from the gh CLI"
       }
     },
-    "prchchnk/habits": {
-      "name": "gewohnheiten",
-      "description": "Gewohnheiten mit Zielen und Limits für Tag, Woche, Monat, Quartal und Jahr, Serien und Kalender. Der Verlauf bleibt auf dem Handy. Die Symbolsuche fragt iconify.design.",
-      "source": {
-        "name": "Habits",
-        "description": "Habit tracker: goals and limits for day, week, month, quarter and year, with streaks and a calendar. History stays on the phone. Searching for an icon asks iconify.design."
-      }
-    },
-    "prchchnk/iguazu": {
-      "name": "iguazu",
-      "description": "Favoriten, Buchstabenleiste und Ecktaste, Wetter vor Ort, der nächste Termin und auf Wunsch die Duolingo-Serie. Schickt deinen ungefähren Standort an wttr.in.",
-      "source": {
-        "name": "Iguazu",
-        "description": "Iguazu: favorites, a letter rail and a corner button, weather from where you are, the next event, and an optional Duolingo streak. Sends your approximate location to wttr.in."
-      }
-    },
     "rat0sh1/tty0": {
       "name": "tty0",
       "description": "Ein Arch-Linux-Dashboard im Stil einer tmux-Sitzung: Panes und eine Statusleiste",
       "source": {
         "name": "tty0",
         "description": "An Arch Linux dashboard styled as a tmux session: panes and a status bar"
-      }
-    },
-    "raushan2015/raushans-phone": {
-      "name": "Raushan's-Phone",
-      "description": "Dein Handy auf einen Blick: Uhr, Systemlast, Akkuzustand, Musik, Schnellschalter, Benachrichtigungen und zuletzt genutzte Apps auf einer Seite",
-      "source": {
-        "name": "Raushan's-Phone",
-        "description": "Your phone at a glance: clock, system load, battery health, music, quick toggles, notifications and recent apps on one page"
-      }
-    },
-    "rudrakashyap6674-code/solar-system": {
-      "name": "sonnensystem",
-      "description": "Das Sonnensystem in Bewegung: Tippe auf einen Planeten, um ihn und seine Monde zu besuchen, halte zum Pausieren",
-      "source": {
-        "name": "solar-system",
-        "description": "The solar system in motion: tap a planet to visit it and its moons, hold to pause"
       }
     },
     "rystedtcreative/rivian": {
@@ -6634,22 +5730,6 @@
       "source": {
         "name": "my apps",
         "description": "Your apps in categories: sorted automatically at first, then arranged your way"
-      }
-    },
-    "seanhsimpson/koi-garden": {
-      "name": "koigarten",
-      "description": "Füttere Koi in einem bildschirmfüllenden Pixel-Art-Garten, der Tageszeit und Wetter von wttr.in folgt. Finde die versteckten Spiele: Koi Dive, Frog Crossing und Heron Flight.",
-      "source": {
-        "name": "koi garden",
-        "description": "Feed koi in a full-screen pixel art garden that follows the time of day and the weather from wttr.in. Find the hidden games: Koi Dive, Frog Crossing and Heron Flight."
-      }
-    },
-    "seanhsimpson/living-scripture": {
-      "name": "Living Scripture",
-      "description": "42 illustrierte BSB-Bibelstellen, sechsmal täglich wechselnd. Countdown, Schnellstart-Apps, Benachrichtigungen, optional Wetter und Aktivität. Datum antippen für Einstellungen.",
-      "source": {
-        "name": "Living Scripture",
-        "description": "42 illustrated BSB passages rotate six times daily. Custom countdown, quick apps, notifications, optional weather and activity. Tap the date for settings."
       }
     },
     "sifi11/christmas-tree": {
@@ -6700,46 +5780,6 @@
         "description": "Mission control: live CPU, memory, storage and latency, processes you can kill, a shell, a terminal, your inbox, phone switches and an agent prompt"
       }
     },
-    "simonschubert/copperplate": {
-      "name": "copperplate",
-      "description": "Dein Tag als gestochene Seekarte einer erfundenen Insel: Die Küste sind die 24 Stunden, Termine sind Häfen, ein Schiff segelt zur jetzigen Zeit, Nachrichten kommen per Boot. Nachts dunkel",
-      "source": {
-        "name": "copperplate",
-        "description": "Your day as an engraved chart of an invented island: its coast is the 24 hours, events are harbours, a ship sails at the present time and messages come in by boat. Coloured by hand, dark at night"
-      }
-    },
-    "simonschubert/corner-street": {
-      "name": "corner street",
-      "description": "Eine kleine isometrische Straßenecke, die mit dem Handy lebt: Licht nach Sonnenstand, und unter der Straße zeigt ein Bahnhof deine Termine, eine Poststelle Nachrichten und ein Keller die Musik",
-      "source": {
-        "name": "corner-street",
-        "description": "A tiny isometric street corner that lives with your phone: the light follows the sun, and under the street a station shows your events, a mail room your messages and a cellar your music"
-      }
-    },
-    "simonschubert/cutaway": {
-      "name": "cutaway",
-      "description": "Ein aufgeschnittenes U-Boot: Die Zeit steht am Turm, Nachrichten liegen im Funkraum, Termine auf der Seekarte, und der Akku ist die Batterie. Die Außenhaut gleitet weg, sobald du ankommst",
-      "source": {
-        "name": "cutaway",
-        "description": "A submarine cut open: the time is the number on its sail, messages lie in the radio room, events on the chart, and the battery is the battery. The plating slides off as you arrive"
-      }
-    },
-    "simonschubert/flower-cards": {
-      "name": "flower cards",
-      "description": "Japanische Blumenkarten auf der Matte: die Karte des Monats, Termine auf Papierstreifen, Nachrichten auf einfachen Karten, der Kartenstapel ist dein Akku, und bei Regen kommt die Regenkarte",
-      "source": {
-        "name": "flower cards",
-        "description": "Japanese flower cards dealt on a mat: the card of the month, your events on paper ribbons, messages on plain cards, a draw pile that is your battery, and a rain card when it rains"
-      }
-    },
-    "simonschubert/interchange": {
-      "name": "interchange",
-      "description": "Dein Tag als Liniennetz: Termine sind Haltestellen, Nachrichten eine Linie, auf Akku und Lied fährt ein Zug, das Wetter ist ein Fluss. Die Linien zeichnen sich, sobald du ankommst",
-      "source": {
-        "name": "interchange",
-        "description": "Your day as a transit map: events are stops, messages a line, the battery and your song tracks a train runs along, the weather a river. The lines draw themselves as you arrive"
-      }
-    },
     "simonschubert/letterpress": {
       "name": "letterpress",
       "description": "Ein Zweifarbplakat nach dem Paper-Launcher-Setup von u/Every_Comparison_992: Uhrzeit in Schwarz und Rot, Tag hochkant, Berge mit den Sekunden hinter den Gipfeln, Musik, Wetter, Akku, Apps",
@@ -6764,22 +5804,6 @@
         "description": "A quiet page: a thin clock, the day as a hairline, one line about the phone and your most used apps as plain words"
       }
     },
-    "simonschubert/neon-coast": {
-      "name": "Neonküste",
-      "description": "Eine Synthwave-Nachtfahrt: verchromte Uhr über gestreifter Sonne, eine Straße, die mit deiner Musik schneller wird, und ein Cockpit mit Tank, Kassette, Nachrichten und Apps. Passt zum App-Drawer",
-      "source": {
-        "name": "neon coast",
-        "description": "A synthwave night drive: a chrome clock over a striped sun, a road that speeds up with your music, and a dashboard with fuel, tape, messages and apps. Matches the neon coast app drawer"
-      }
-    },
-    "simonschubert/object-chamber": {
-      "name": "object chamber",
-      "description": "Ein Kaleidoskop, gefüllt mit deinem Tag: Termine sind Glasstäbe, Nachrichten Perlen, der Akku Gold, das Wetter das Öl darin. Dreh, kipp oder tipp es an, und die Stücke purzeln",
-      "source": {
-        "name": "object-chamber",
-        "description": "A kaleidoscope filled with your day: events are glass canes, messages beads, the battery gold, the weather the oil they drift in. Turn it, tilt it or tap it, and the pieces tumble"
-      }
-    },
     "simonschubert/omarchy": {
       "name": "omarchy",
       "description": "Eine Omarchy-Sitzung: eine Leiste, gekachelte Fenster, fastfetch, quattro-Commits und deine Apps",
@@ -6788,36 +5812,12 @@
         "description": "An Omarchy session: a bar, tiled windows, fastfetch, quattro commits, and your apps"
       }
     },
-    "simonschubert/paperback": {
-      "name": "paperback",
-      "description": "Eine Seite aus einem alten Buch, für E-Ink gemacht: ein Stich, der der Stunde folgt, dein Tag als Absatz, deine Apps als Inhaltsverzeichnis, Nachrichten als Fußnoten. Schwarz auf Weiß, ganz ruhig",
-      "source": {
-        "name": "paperback",
-        "description": "A page of an old book, made for e-ink: an engraving that follows the hour, your day told as a paragraph, your apps as the contents and messages as footnotes. Black on white, and nothing moves"
-      }
-    },
-    "simonschubert/pinstripe": {
-      "name": "Nadelstreifen",
-      "description": "Ein Desktop der frühen 2000er: gestreifte Fenster zum Ziehen und Ablegen im Dock, Gel-Knöpfe, ein Player aus gebürstetem Metall und ein Dock, das unter dem Finger wächst. Passt zum App-Drawer",
-      "source": {
-        "name": "pinstripe",
-        "description": "A desktop from the early 2000s: striped windows you drag, close and shrink into the dock, gel buttons, a brushed metal player and a dock that swells under your finger. Matches the pinstripe app drawer"
-      }
-    },
     "simonschubert/pixel": {
       "name": "pixel",
       "description": "Eine 8-Bit-Landschaft, die Tag und Wetter folgt, mit dem Akku als Herzen, Benachrichtigungen als Münzen und deinen Apps als Inventar",
       "source": {
         "name": "pixel",
         "description": "An 8-bit landscape that follows the day and the weather, with the battery as hearts, notifications as coins and your apps as an inventory"
-      }
-    },
-    "simonschubert/scrollwheel": {
-      "name": "scrollwheel",
-      "description": "Dein Handy als Musikplayer für die Hosentasche: Dreh das große Rad durch Nachrichten, Musik und Apps, drück zum Öffnen, spiel Bricks damit. Sechs Metallfarben. Passt zum App-Drawer scrollwheel",
-      "source": {
-        "name": "scrollwheel",
-        "description": "Your phone as a pocket music player: spin the big wheel through messages, music and every app, press to open, and play bricks with it. In six metal colors. Matches the scrollwheel app drawer"
       }
     },
     "simonschubert/skywatcher": {
@@ -6834,22 +5834,6 @@
       "source": {
         "name": "sleeve",
         "description": "A fifties record sleeve of a home page: time on side A or B, date, a VU battery meter, an album cover of guitars and a record, what's playing, search and apps as record labels"
-      }
-    },
-    "simonschubert/soft-plaza": {
-      "name": "sanfte Plaza",
-      "description": "Ein Vaporwave-Hof aus Marmor und Schachbrett, darauf ein alter Desktop: Chromkugel, Fenster für Musik, Himmel und Post und eine Uhr, die beim Ziehen eine Spur hinterlässt. Passt zum App-Drawer",
-      "source": {
-        "name": "soft plaza",
-        "description": "A vaporwave courtyard of marble and checkerboard with an old desktop on it: a chrome ball, windows for music, sky and mail, and a clock you drag to leave a trail. Matches the soft plaza drawer"
-      }
-    },
-    "simonschubert/star-signal": {
-      "name": "Sternsignal",
-      "description": "Die Radioshow einer magischen Heldin in Pastell: eine große Uhr hinter ihr, deine Musik auf Sendung, Mitteilungen als Fanpost und der Akku als Sterne, die ihren Stab speisen",
-      "source": {
-        "name": "star signal",
-        "description": "A magical heroine's radio show in pastels: a big clock behind her, your music on air, your notifications as fan letters and your battery as the stars that power her staff"
       }
     },
     "simonschubert/terminal": {
@@ -6916,28 +5900,12 @@
         "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
       }
     },
-    "v-neonshift/night-run": {
-      "name": "nachtfahrt",
-      "description": "Rase durch den Neonverkehr, während sich deine Codex-Limits ändern. Zählt lokale Sitzungstokens; die zweite Seite vergleicht 5-Stunden- und Wochenverbrauch.",
-      "source": {
-        "name": "Night Run",
-        "description": "Race through neon traffic as your Codex limits change. Track local session tokens and compare five-hour and weekly usage on a second page."
-      }
-    },
     "v-yagutkin/holo-engine": {
       "name": "Holo Engine",
       "description": "Holografisches Sci-Fi-Vollbild-Face mit 8 interaktiven Modi (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 Themes und 3D-Gyroskop.",
       "source": {
         "name": "Holo Engine",
         "description": "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
-      }
-    },
-    "v-yagutkin/phosphor": {
-      "name": "PHOSPHOR",
-      "description": "Industriewüste und verschneite Stadt mit Katzen, Lieblings-Apps, gruppierten Benachrichtigungen, einem Zwei-Wochen-Planer und Systemsteuerung.",
-      "source": {
-        "name": "PHOSPHOR",
-        "description": "Industrial desert and snowy city scenes with cats, favorite apps, grouped notifications, a two-week planner and system controls."
       }
     },
     "virrann/daily-learning": {
@@ -6982,30 +5950,6 @@
     }
   },
   "panels": {
-    "2smallblls/cube-drawer": {
-      "name": "würfel-drawer",
-      "description": "Alle deine Apps als 3D-Figur aus Blöcken zum Drehen, Durchsuchen, Gruppieren und Umformen, auch mit eigenen Formen",
-      "source": {
-        "name": "cube drawer",
-        "description": "All your apps as a 3D figure of blocks to turn, search, group and reshape, with your own shapes too."
-      }
-    },
-    "2smallblls/t-300-drawer": {
-      "name": "app-drawer",
-      "description": "Der App-Drawer des Launchers ohne die Apps aus deinem T-300-Tresor. Die Liste des Tresors braucht Linux",
-      "source": {
-        "name": "app drawer",
-        "description": "The launcher's app drawer, leaving out the apps you put in the T-300 vault. Needs Linux for the vault's list"
-      }
-    },
-    "aikudev/glass-controls": {
-      "name": "glas-steuerung",
-      "description": "Steuerung und Benachrichtigungen auf dunklem Milchglas: Verbindungen, Medien, Helligkeit und Lautstärke, Audiokanäle, AirPods, Schnellschalter, Fokusmodi und wischbare Benachrichtigungen",
-      "source": {
-        "name": "glass controls",
-        "description": "Controls and notifications on dark frosted glass: connectivity orbs, media deck, brightness & volume capsules, audio streams, AirPods, quick toggles, focus modes, and swipeable notifications."
-      }
-    },
     "bloknayrb/categorized-drawer": {
       "name": "kategorisierter drawer",
       "description": "App-Drawer: A bis Z mit Buchstabenleiste, nach Installationsdatum oder ein Ordner pro Kategorie. Mit dem Widget app categories gehen Namen neuer Apps über Claude Code an Anthropic",
@@ -7030,36 +5974,12 @@
         "description": "Swipe up for most-used apps, recent ones, then every app by letter, with favs in reach above the bar"
       }
     },
-    "electrocrem/holo-control": {
-      "name": "holo-steuerung",
-      "description": "Ein Kontrollzentrum im Stil von Ghost in the Shell zum Herunterwischen: Schalter, Lautstärke, Medien, Benachrichtigungen und Einstellungen",
-      "source": {
-        "name": "holo control",
-        "description": "A Ghost in the Shell style control panel for a swipe down: switches, volume, media, notifications and settings"
-      }
-    },
-    "gvarga091/category-dock": {
-      "name": "kategorie-dock",
-      "description": "App-Drawer, der Apps in Kategorien sortiert, je eine Seite, mit einem Dock der Kategorien unten zum Tippen oder Wischen; eigene Kategorien möglich",
-      "source": {
-        "name": "category dock",
-        "description": "An app drawer that sorts apps into categories, one page each, with a dock of them at the bottom to tap or swipe; make your own"
-      }
-    },
-    "kgnt7/emberdeck": {
-      "name": "emberdeck",
-      "description": "Eine App-Schublade als Taschenkonsole: Pfeiltasten blättern durch deine Apps, GO öffnet sie, und ein kleiner Pixeldrache leistet dir Gesellschaft. Sechs Gehäuse",
-      "source": {
-        "name": "emberdeck",
-        "description": "An app drawer as a pocket console: arrow keys run through your apps, GO opens them, and a little pixel dragon keeps you company. Six shells"
-      }
-    },
     "ombhortake/app-drawer-plus": {
       "name": "app-drawer plus",
-      "description": "App-Drawer mit Universalsuche: 3 Layouts, Live-Umrechner für Währungen und Einheiten, automatische Kategorien, versteckte Apps hinter PIN, Raster und Größen einstellbar",
+      "description": "App-Drawer mit universeller Suche: 3 Layouts, Live-Umrechner für Währungen und Einheiten, automatische Kategorien, PIN-Tresor, Raster- und Größeneinstellungen",
       "source": {
         "name": "App Drawer Plus",
-        "description": "Universal search app drawer: 3 layouts, live currency & unit converter, auto-categories, PIN-gated hidden apps, grid & size controls"
+        "description": "Universal search app drawer: 3 layouts, live currency & unit converter, auto-categories, PIN vault, grid & size controls"
       }
     },
     "phoenixbyrd/modern-drawer": {
@@ -7078,44 +5998,12 @@
         "description": "A modern Android-style swipe-down shade: quick-settings tiles, brightness and volume, media and notifications"
       }
     },
-    "ratefag/typewriter-calc": {
-      "name": "schreibmaschinen-rechner",
-      "description": "Taschenrechner im Schreibmaschinenstil: nach unten wischen, runde Tasten, Schwarz-Weiß-Optik",
-      "source": {
-        "name": "typewriter-calc",
-        "description": "Typewriter-style calculator: swipe down, round keys, black-and-white aesthetic"
-      }
-    },
     "simonschubert/bloom": {
       "name": "blüte",
       "description": "Eine App-Übersicht, in der Symbole mit der Nutzung wachsen: die Apps, die du am meisten öffnest, sind am größten, die nie geöffneten liegen klein am Ende. Sie folgt dem, was du gerade nutzt",
       "source": {
         "name": "bloom",
         "description": "An app drawer where icons grow with use: the apps you open most are the biggest, the ones you never open sit small at the end. It follows what you use now"
-      }
-    },
-    "simonschubert/copperplate": {
-      "name": "copperplate",
-      "description": "Der App-Drawer als alte gestochene Streifenkarte: eine Straße von A bis Z, deine Apps sind die Orte daran, die meistgenutzten stehen oben auf einem Plan. Passt zum Face copperplate",
-      "source": {
-        "name": "copperplate",
-        "description": "The app drawer as an old engraved strip map: one road from A to Z with your apps as the places beside it, and the ones you open most on a plan at the top. Matches the copperplate face"
-      }
-    },
-    "simonschubert/corner-street": {
-      "name": "corner street",
-      "description": "Der App-Drawer als isometrische Stadt: Jede App hat ihr eigenes Häuschen mit dem Symbol auf dem Schild, Straße um Straße von A bis Z, nachts beleuchtet. Passt zum Face corner-street",
-      "source": {
-        "name": "corner-street",
-        "description": "The app drawer as an isometric town: every app has its own little house with its icon on the sign, street after street from A to Z, lit up at night. Matches the corner-street face"
-      }
-    },
-    "simonschubert/cutaway": {
-      "name": "cutaway",
-      "description": "Der App-Drawer als Decksplan eines U-Boots: für jeden Buchstaben eine Abteilung, für jede App eine Koje, die meistgenutzten im Bug. Passt zum Face cutaway",
-      "source": {
-        "name": "cutaway",
-        "description": "The app drawer as a submarine's deck plan: a compartment for every letter, a berth for every app, and your most used ones in the bow. Matches the cutaway face"
       }
     },
     "simonschubert/day-ahead": {
@@ -7134,28 +6022,12 @@
         "description": "An app drawer for one thumb: apps on arcs around the corner your thumb rests in, letters on the outer ring. Slide along the letters, swing the arcs for more; left or right hand"
       }
     },
-    "simonschubert/flower-cards": {
-      "name": "flower cards",
-      "description": "Der App-Drawer als japanisches Blumenkartenspiel: für jeden Buchstaben eine Farbe, für jede App eine Karte, die meistgenutzten auf der Hand. Passt zum Face flower cards",
-      "source": {
-        "name": "flower cards",
-        "description": "The app drawer as a deck of Japanese flower cards: a suit for every letter, a card for every app and the ones you use most in your hand. Matches the flower cards face"
-      }
-    },
     "simonschubert/hive": {
       "name": "wabe",
       "description": "Deine Apps auf einer Honigwabe unter einer Lupe: die meistgenutzten groß in der Mitte, der Rest wird zum Rand hin kleiner. Zieh, um herumzuwandern, und zieh zwei Finger auseinander, um alle zu sehen",
       "source": {
         "name": "hive",
         "description": "Your apps on a honeycomb under a lens: the most used ones big in the middle, the rest shrinking toward the edges. Drag to roam it, pinch out to see them all"
-      }
-    },
-    "simonschubert/interchange": {
-      "name": "interchange",
-      "description": "Der App-Drawer als Liniennetz: für jeden Buchstaben eine Linie, für jede App eine Station, die meistgenutzten auf dem Ring. Die Suche zeichnet eine Route. Passt zum Face interchange",
-      "source": {
-        "name": "interchange",
-        "description": "The app drawer as a transit map: a branch line for every letter, a station for every app, and your most used ones on the Circle. Search draws you a route. Matches the interchange face"
       }
     },
     "simonschubert/letters": {
@@ -7166,68 +6038,12 @@
         "description": "An app drawer by first letter: tap a letter for its apps, the ones you used last along the top, and search as you type"
       }
     },
-    "simonschubert/manga": {
-      "name": "manga",
-      "description": "Ein App-Drawer als Mangaseite: Deine meistgenutzten Apps spielen die Hauptrolle, jeder Buchstabe hat sein Panel, und der beste Treffer schießt aus Speedlines. Passt zum Face manga",
-      "source": {
-        "name": "manga",
-        "description": "An app drawer drawn as a manga page: your most used apps star in the splash panels, every letter gets its own panel, and a search's best match bursts out of speed lines. Matches the manga face"
-      }
-    },
-    "simonschubert/neon-coast": {
-      "name": "Neonküste",
-      "description": "Ein App-Drawer wie ein Autoradio der 80er: Apps als Neontasten, die meistgenutzten auf der Überholspur und eine Skala am Daumen, die zum Buchstaben springt. Passt zum Face Neonküste",
-      "source": {
-        "name": "neon coast",
-        "description": "An app drawer like an 80s car radio: your apps as neon keys, the most used in the fast lane, and a dial by your thumb that tunes the list to a letter. Matches the neon coast face"
-      }
-    },
-    "simonschubert/object-chamber": {
-      "name": "object chamber",
-      "description": "Der App-Drawer als Tablett eines Kaleidoskopbauers: jede App unter eigenem Glas, nach Buchstaben sortiert. Die Suche stellt den Treffer zwischen die Spiegel. Passt zum Face object-chamber",
-      "source": {
-        "name": "object-chamber",
-        "description": "The app drawer as a kaleidoscope maker's tray: every app in its own brass ring, sorted by letter. Search puts the best match between the mirrors. Matches the object-chamber face"
-      }
-    },
-    "simonschubert/paperback": {
-      "name": "paperback",
-      "description": "Das Register am Ende eines Buchs, für E-Ink gemacht: alle Apps nach Buchstaben in zwei Spalten, auf Seiten zum Umblättern statt Scrollen. Schwarz auf Weiß. Passt zum Face paperback",
-      "source": {
-        "name": "paperback",
-        "description": "The index at the back of a book, made for e-ink: every app by its letter in two columns, on pages you turn instead of scrolling. Black on white, and nothing moves. Matches the paperback face"
-      }
-    },
-    "simonschubert/pinstripe": {
-      "name": "Nadelstreifen",
-      "description": "Ein App-Drawer wie ein Fenster der frühen 2000er: Apps als gestreifte Liste oder Symbole, die meistgenutzten oben und eine blaue Gel-Bildlaufleiste mit Buchstaben. Passt zum Face Nadelstreifen",
-      "source": {
-        "name": "pinstripe",
-        "description": "An app drawer like an early 2000s desktop window: every app in a striped list or as icons, your most used in the toolbar, and a blue gel scrollbar of letters by your thumb. Matches the pinstripe face"
-      }
-    },
     "simonschubert/riffle": {
       "name": "blättern",
       "description": "Deine Apps als eine ruhige Spalte aus Namen: Fahr mit dem Daumen die Buchstaben am Rand entlang, sie wölben sich ihm entgegen und die Liste springt dorthin. Favoriten oben, Suche beim Tippen",
       "source": {
         "name": "riffle",
         "description": "Your apps as one quiet column of names: run a thumb down the letters on the edge and they swell toward it, jumping the list there. Starred apps on top, search as you type"
-      }
-    },
-    "simonschubert/scrollwheel": {
-      "name": "scrollwheel",
-      "description": "Ein App-Drawer wie ein Musikplayer: Dreh das große Rad, und deine Apps gleiten vorbei, je schneller, desto flotter, mit großem Buchstaben. Drücken öffnet. Passt zum Face scrollwheel",
-      "source": {
-        "name": "scrollwheel",
-        "description": "An app drawer like a pocket music player: spin the big wheel and your apps glide past, faster the faster you turn, with their letter shown large. Press to open. Matches the scrollwheel face"
-      }
-    },
-    "simonschubert/soft-plaza": {
-      "name": "sanfte Plaza",
-      "description": "Ein App-Drawer wie der Dateimanager eines alten Desktops: ein Ordner je Buchstabe, die meistgenutzten Apps oben und eine Buchstaben-Bildlaufleiste am Daumen. Passt zum Face sanfte Plaza",
-      "source": {
-        "name": "soft plaza",
-        "description": "An app drawer like an old desktop's file manager: apps in a folder per letter, your most used on top, and a chunky scrollbar of letters by your thumb. Matches the soft plaza face"
       }
     },
     "simonschubert/sorted": {
@@ -7268,104 +6084,6 @@
       "source": {
         "name": "reclight transport",
         "description": "Cassette deck faceplate: clock, VU meters, fader, keys"
-      }
-    }
-  },
-  "wallpapers": {
-    "aikudev/hilltop-2001": {
-      "name": "hügel 2001",
-      "description": "Eine Pixel-Art-Wiese im VGA-Stil der 90er, inspiriert von Desktops der frühen 2000er, mit Dither-Wolken, Vögeln, Wildblumen und Tag-Nacht-Himmel",
-      "source": {
-        "name": "hilltop 2001",
-        "description": "A 90s VGA pixel-art meadow inspired by early-2000s desktops, with billowing ordered-dither clouds, flapping birds, wildflowers and a day/night sky"
-      }
-    },
-    "aikudev/my-cat": {
-      "name": "meine katze",
-      "description": "Eine Pixelkatze mit Weihnachtsmütze streift unter Polarlichtern über eine verschneite Lichtung, mit leuchtender Hütte, Baum, Schneemann und sanftem Schneefall",
-      "source": {
-        "name": "my cat",
-        "description": "A Santa-hat pixel cat wandering a snowy Christmas clearing under flowing northern lights, with a glowing cabin, tree, snowman, and gentle snowfall"
-      }
-    },
-    "kurai021/japanese-ink": {
-      "name": "japanische tusche",
-      "description": "Sepiafarbenes Washi-Papier mit lebendiger Sumi-e-Tusche: gemalte Berge, schwarze und zinnoberrote Koi, Bambus, Kirschblüten und Vögel",
-      "source": {
-        "name": "japanese-ink",
-        "description": "Sepia washi paper with living sumi-e ink: brush-painted mountains, black and vermilion koi, bamboo, sakura and birds"
-      }
-    },
-    "shrekisss/alice-violet": {
-      "name": "alice-violett",
-      "description": "Violetter Nebel, ein blasser Mond, gotische Silhouetten und schwebende Nachtfalter",
-      "source": {
-        "name": "alice-violet",
-        "description": "Violet mist, a pale moon, gothic silhouettes and drifting moths"
-      }
-    },
-    "simonschubert/event-horizon": {
-      "name": "ereignishorizont",
-      "description": "Ein schwarzes Loch, um das sich eine glühende Scheibe dreht, heißer während das Handy lädt",
-      "source": {
-        "name": "event horizon",
-        "description": "A black hole with a glowing disk turning around it, hotter while the phone charges"
-      }
-    },
-    "simonschubert/fireflies": {
-      "name": "glühwürmchen",
-      "description": "Glühwürmchen über einer nebligen Waldlichtung, die bei Musik im Takt miteinander blinken",
-      "source": {
-        "name": "fireflies",
-        "description": "Fireflies over a misty forest clearing, blinking together while music plays"
-      }
-    },
-    "simonschubert/ink-drop": {
-      "name": "tintentropfen",
-      "description": "Jede Minute öffnet sich ein Tintentropfen im Wasser und bleibt dann schweben",
-      "source": {
-        "name": "ink drop",
-        "description": "A drop of ink opens in water every minute, then hangs there"
-      }
-    },
-    "simonschubert/one-line": {
-      "name": "eine linie",
-      "description": "Eine leuchtende Linie zeichnet einen Bergkamm, bewegt sich zur Musik und füllt sich mit Licht, während das Handy lädt",
-      "source": {
-        "name": "one line",
-        "description": "One glowing line that draws a mountain ridge, moving with music and filling with light as the phone charges"
-      }
-    },
-    "simonschubert/paper-dunes": {
-      "name": "papierdünen",
-      "description": "Dünen aus geschnittenem Papier unter einer Sonne, die der Tageszeit folgt; sie bewegen sich kurz und ruhen dann",
-      "source": {
-        "name": "paper dunes",
-        "description": "Dunes of cut paper under a sun that follows the time of day, drifting for a moment, then resting"
-      }
-    },
-    "simonschubert/rainy-window": {
-      "name": "verregnetes fenster",
-      "description": "Regen läuft nachts ein Fenster hinunter, dahinter die Farben deines Themes als Lichter der Stadt",
-      "source": {
-        "name": "rainy window",
-        "description": "Rain running down a window at night, with your theme's colors as city lights behind"
-      }
-    },
-    "simonschubert/silk": {
-      "name": "seide",
-      "description": "Satinfalten in der Akzentfarbe deines Themes, die sich kurz bewegen und dann ruhen",
-      "source": {
-        "name": "silk",
-        "description": "Folds of satin in your theme's accent that shift for a moment, then rest"
-      }
-    },
-    "v-neonshift/pixel-metropolis": {
-      "name": "pixel metropolis",
-      "description": "Eine eigene Pixelstadt mit Brücken, leuchtenden Fenstern und winzigen Autos. Die Ortszeit ändert das Licht. Mit City Weather wird daraus eine Karte deiner Umgebung.",
-      "source": {
-        "name": "Pixel Metropolis",
-        "description": "An original pixel city with bridges, glowing windows and tiny cars. Local time shifts the light. Pair with City Weather for a local map."
       }
     }
   }

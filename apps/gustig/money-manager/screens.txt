@@ -1,3 +1,0 @@
-# The month, then the categories.
-view = "main"
-view = "categories"

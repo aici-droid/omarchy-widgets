@@ -1,21 +1,5 @@
 {
   "widgets": {
-    "2smallblls/ai-axolotl": {
-      "name": "aksolotl ai",
-      "description": "Batas pemakaian sebagai aksolotl di akuarium: Claude, ChatGPT (Codex), Gemini (Antigravity), GitHub Copilot, Cursor, atau OpenCode Go",
-      "source": {
-        "name": "ai axolotl",
-        "description": "Usage limits as an axolotl in a fishbowl: Claude, ChatGPT (Codex), Gemini (Antigravity), GitHub Copilot, Cursor or OpenCode Go"
-      }
-    },
-    "2smallblls/t-300": {
-      "name": "T-300",
-      "description": "Konsol gim saku: delapan gim piksel dengan rekor, toko, dan brankas PIN. Aplikasi di brankas hanya disembunyikan di laci T-300 (perlu Linux), tidak dikunci",
-      "source": {
-        "name": "T-300",
-        "description": "Pocket game console: eight pixel games with records, a shop and a PIN vault. Vault apps are hidden only in the T-300 drawer (needs Linux), not locked"
-      }
-    },
     "4upacabra/rat-house": {
       "name": "rumah tikus",
       "description": "Dua tikus dewasa dan empat bayi tikus warna-warni di rumah tikus nyaman dengan hammock, tabung melengkung, botol minum, benteng serutan kayu, dan keju Swiss",
@@ -88,52 +72,12 @@
         "description": "Popular movies and series from Cinemeta, with quick links to open them in Nuvio"
       }
     },
-    "aici-droid/air": {
-      "name": "udara",
-      "description": "Kualitas udara dalam pixel art: tengkorak saat udara berbahaya, daun hijau saat bersih, dengan AQI, polutan, dan komposisi udara, dalam bahasa Rusia dan Inggris",
-      "source": {
-        "name": "air",
-        "description": "Air quality in pixel art: a skull when the air is dangerous, a green leaf when it is clean, with AQI, pollutants and air composition, in Russian and English"
-      }
-    },
-    "aici-droid/compass": {
-      "name": "kompas",
-      "description": "Kompas pixel art: piringan piksel yang berputar mengikuti ponsel, jarum utara merah, arah, akurasi, dan medan magnet, dalam bahasa Rusia dan Inggris",
-      "source": {
-        "name": "compass",
-        "description": "Pixel-art compass: a pixel dial that turns with the phone, a red north needle, heading, accuracy and magnetic field, in Russian and English"
-      }
-    },
-    "aici-droid/robot": {
-      "name": "robot",
-      "description": "Robot piksel kecil di layar utama: tidur di malam hari, main bola, main gim, mengutak-atik, mengejar kupu-kupu, mengisi daya, dan menari mengikuti musikmu",
-      "source": {
-        "name": "robot",
-        "description": "A little pixel robot living on your home screen: it sleeps at night, plays ball, games, tinkers, chases butterflies, charges and dances to your music"
-      }
-    },
     "aici-droid/sun": {
       "name": "matahari",
       "description": "Aktivitas matahari dalam seni piksel: bintik matahari, suar, aliran angin matahari ke Bumi, dan badai geomagnetik",
       "source": {
         "name": "sun",
         "description": "Solar activity in pixel art: sunspots, flares, solar wind flow toward Earth and geomagnetic storms"
-      }
-    },
-    "aikudev/ascii-cyber-iris": {
-      "name": "iris siber ASCII",
-      "description": "Mata cyberpunk ASCII 3D transparan dengan 8 desain iris geometris orisinal (Aperture, Target Lock, Hex Reactor, Chronos, Prism Star, Radar), tatapan dan putaran lewat giroskop, serta pengaturan.",
-      "source": {
-        "name": "ASCII Cyber Iris",
-        "description": "Transparent 3D ASCII cyberpunk eye with 8 original geometric iris designs (Aperture, Target Lock, Hex Reactor, Chronos, Prism Star, Radar), gyro gaze & rotation, and settings."
-      }
-    },
-    "aikudev/ascii-music": {
-      "name": "musik ASCII",
-      "description": "Pemutar musik ASCII dengan sampul album langsung atau piringan berputar, ekualizer animasi, bilah posisi, kontrol, efek kemiringan, dan 8 animasi latar",
-      "source": {
-        "name": "ASCII Music",
-        "description": "ASCII music player with live album art or a spinning vinyl, an animated equalizer, a seek bar, transport controls, gyro tilt and 8 background animations"
       }
     },
     "aikudev/ask-chatgpt": {
@@ -176,36 +120,12 @@
         "description": "Animated pixel dev buddy at a glowing desk that reacts to live coding agents, builds, git commits, and time of day"
       }
     },
-    "aikudev/doomscroll-tile": {
-      "name": "doomscroll-tile",
-      "description": "Widget ringkas untuk aplikasi Doomscroll: menampilkan statistiknya dengan tampilan yang sama. Jeda dan lanjutkan dengan cepat, plus rincian lengkap",
-      "source": {
-        "name": "doomscroll-tile",
-        "description": "Compact home widget auto-linked to Doomscroll stats and app theme (Obsidian, Phosphor, Vapor, Paper, System + OLED, font, and background). Quick pause/resume and full breakdown sheet."
-      }
-    },
     "aikudev/smoke": {
       "name": "rokok",
       "description": "Pelacak rokok harian bergaya terminal piksel dengan sprite bara beranimasi, timer bebas rokok, grafik piksel 7/14 hari, dan log waktu harian",
       "source": {
         "name": "smoke",
         "description": "Pixel-terminal daily smoke tracker with animated ember sprite, smoke-free timer, 7/14-day pixel chart, and daily timestamp log"
-      }
-    },
-    "aikudev/smoke-log": {
-      "name": "catatan rokok",
-      "description": "Pelacak rokok dan keinginan merokok beranimasi: rokok menyala sesuai warna tema, bara dan asap, grafik, kalender, wawasan, mata uang sendiri, dan cadangan lokal",
-      "source": {
-        "name": "smoke log",
-        "description": "Animated smoke & craving tracker with a theme-adaptive burning cigarette, ember glow, curling smoke, gradient charts, calendar editor, insights, custom currency, and local backup"
-      }
-    },
-    "aikudev/steps-counter": {
-      "name": "penghitung langkah",
-      "description": "Menghitung langkahmu dengan sensor ponsel: hari ini per jam, minggu, bulan, dan tahun, target harian, rekor beruntun, jarak dan kalori, serta kalender bulanan yang bisa dikoreksi",
-      "source": {
-        "name": "steps counter",
-        "description": "Counts your steps with the phone's own sensor: today by the hour, week, month and year, a daily goal, streaks, distance and calories, and a month calendar you can correct by hand"
       }
     },
     "alexrodving/news": {
@@ -352,14 +272,6 @@
         "description": "Danfoss Ally room temperatures; keys are entered on the phone"
       }
     },
-    "avilbopalia/agent-sessions": {
-      "name": "sesi agen",
-      "description": "Semua sesi chat opencode, Claude Code, Codex, dan Antigravity, dikelompokkan per proyek; ketuk untuk melanjutkan atau menghapus.",
-      "source": {
-        "name": "agent sessions",
-        "description": "Every chat session of opencode, Claude Code, Codex and Antigravity, grouped by project; tap to resume or delete."
-      }
-    },
     "aypex-agent/cataclysm": {
       "name": "cataclysm",
       "description": "Cataclysm: Dark Days Ahead, roguelike ASCII, berjalan di terminal live di layar utama. Ketuk untuk main, Kembali untuk melepas; keluar menawarkan mulai ulang",
@@ -382,22 +294,6 @@
       "source": {
         "name": "steam price watch",
         "description": "Track Steam games and DLC on Steam and licensed key stores: see where each is cheapest and get told when one hits your discount or price target."
-      }
-    },
-    "b1ue/omatime": {
-      "name": "omatime",
-      "description": "Pendamping watchface Pebble OmaTime: baterai, langkah, sinkronisasi tema, dan catatan. Setelah dipasangkan, membagikan acara berikutnya, lokasi, lagu yang diputar, dan alarm ke watchface",
-      "source": {
-        "name": "omatime",
-        "description": "Companion for the OmaTime Pebble watchface: battery, steps, theme sync and notes. Shares your next event, location, now playing and alarm with the watchface once paired"
-      }
-    },
-    "badenpiland/adaptive-weather": {
-      "name": "cuaca adaptif",
-      "description": "Cuaca yang makin lengkap di ukuran lebih besar. Memakai lokasi jika diizinkan, atau IP (geojs.io); prakiraan dari Open-Meteo, nama tempat dari BigDataCloud.",
-      "source": {
-        "name": "adaptive weather",
-        "description": "Weather that shows more the bigger the tile. Uses your location if allowed, else your IP (geojs.io); forecast from Open-Meteo, place names from BigDataCloud."
       }
     },
     "badr2004/hackernews": {
@@ -442,18 +338,18 @@
     },
     "bauliere/meimei": {
       "name": "Meimei",
-      "description": "Macan tutul salju mungil yang mengingat kunjungan dan makanan favoritmu di ponsel. Elus, ajak main, dan kumpulkan 18 penampilan di tujuh tempat, dari pinus berkabut hingga atap neon.",
+      "description": "Macan tutul salju mungil yang mengingat kunjungan dan makanan favoritmu di ponsel. Elus, ajak main, dan kumpulkan 14 penampilan di lima pemandangan.",
       "source": {
         "name": "Meimei",
-        "description": "A pocket snow leopard who remembers your visits and favorite meals locally. Pet, play and collect 18 looks across seven scenes, from misty pines to neon rooftops."
+        "description": "A pocket snow leopard who remembers your visits and favorite meals locally. Pet, play and collect 14 looks across five landscapes."
       }
     },
     "bauliere/orbita": {
       "name": "orbita",
-      "description": "Putar Bumi dengan usapan atau saksikan dua matahari sejajar di atas Kepler-16b. Padukan 29 benda langit dengan 13 langit, dengan jam, cuaca, dan kalender dalam jangkauan.",
+      "description": "Putar Saturnus, lihat aurora di Bumi, atau kunjungi Pilar Penciptaan. Pemandangan baru tiap hari: 25 tujuan, 12 langit, buku catatan, serta pintasan ke jam, cuaca, dan kalender.",
       "source": {
         "name": "Orbita",
-        "description": "Spin Earth with a swipe or watch two suns align over Kepler-16b. Pair 29 celestial objects with 13 skies and keep your clock, weather and calendar within reach."
+        "description": "Spin Saturn, watch auroras on Earth or visit the Pillars of Creation. Discover a new view each day with 25 destinations, 12 skies, a logbook and shortcuts to your clock, weather and calendar."
       }
     },
     "bauliere/surco": {
@@ -568,14 +464,6 @@
         "description": "Bitcoin canary monitor: checks balance, outgoing movements, and public key exposure for any BTC address."
       }
     },
-    "brunocorisco86/contact-qr": {
-      "name": "kontak qr",
-      "description": "Kontakmu sebagai kode QR: pindai untuk menyimpan nama, nomor, dan tautan yang kamu tambahkan, atau membuka chat WhatsApp denganmu, lengkap dengan pesan siap kirim jika mau",
-      "source": {
-        "name": "contact qr",
-        "description": "Your contact as a QR code: scanning it saves your name, number and any links you add, or opens a WhatsApp chat with you, with a message filled in if you like"
-      }
-    },
     "brunozer0/cinearchive-recently-watched": {
       "name": "CineArchive — baru ditonton",
       "description": "Tiga film terakhir yang kamu catat di Letterboxd, dari feed RSS publiknya.",
@@ -664,14 +552,6 @@
         "description": "Your next buses, trams or trains, live, and whether to run: follow up to four stops and the lines you take from each, anywhere Transitous has open timetables. Tap the tile to set them up"
       }
     },
-    "ciugiu/immich-memories": {
-      "name": "kenangan immich",
-      "description": "Foto Immich-mu: kenangan hari ini, kalau tidak ada foto acak. Ketuk untuk berikutnya. Perlu Linux (curl) dan kunci API; membuka di aplikasi perlu Immich 1.136+.",
-      "source": {
-        "name": "immich memories",
-        "description": "Your Immich photos: today's memories, else random ones. Tap for the next. Needs Linux (curl) and an API key; opening a photo in the app needs Immich 1.136+."
-      }
-    },
     "cmw-max/brook-trout": {
       "name": "ikan trout sungai",
       "description": "Sungai gunung yang deras dengan ikan trout pixel art, batu berlumut, dan dahan tumbang. Ketuk untuk menjatuhkan lalat capung yang akan mereka santap di permukaan",
@@ -710,22 +590,6 @@
       "source": {
         "name": "clicker",
         "description": "A little clicker game: tap the dial for points, buy more per tap and bots, and rebirth for a permanent +1x multiplier each time."
-      }
-    },
-    "cyoren/datalyst": {
-      "name": "datalyst",
-      "description": "Buat pelacak dan catat data di ponsel ini, atau hubungkan Datalyst Cloud untuk sinkronisasi. Agen bisa mencatatkan lewat Datalyst MCP",
-      "source": {
-        "name": "datalyst",
-        "description": "Create trackers and log check-ins on this phone, or connect Datalyst Cloud to sync with the app. Hand a note to an agent to log through Datalyst MCP."
-      }
-    },
-    "d33pjobs/battery-bar": {
-      "name": "bilah baterai",
-      "description": "Level baterai sebagai bilah berisi 100 segmen, satu per persen: merah saat rendah, kuning di tengah, hijau mulai 70%",
-      "source": {
-        "name": "battery bar",
-        "description": "Your battery level as a bar of 100 segments, one per percent: red when low, amber in the middle, green from 70%"
       }
     },
     "dadof0/thirsty-plants": {
@@ -800,14 +664,6 @@
         "description": "Long random walks that double back. Tap the ink for a new one. The gear sets iterations, speed and ink."
       }
     },
-    "dekanbro/stopwatch": {
-      "name": "stopwatch",
-      "description": "Stopwatch dengan milidetik di tengah cincin jam, menit, dan detik. Mulai, jeda, putaran, dan atur ulang.",
-      "source": {
-        "name": "stopwatch",
-        "description": "Stopwatch with milliseconds centered in hour, minute and second rings. Start, pause, lap and reset."
-      }
-    },
     "derekross/bitcoin": {
       "name": "bitcoin",
       "description": "Harga bitcoin dalam dolar AS dari Coinbase, dengan perubahan 24 jam dan grafiknya",
@@ -848,14 +704,6 @@
         "description": "Conway's Game of Life, with an editable board, starting patterns and adjustable speed"
       }
     },
-    "dhyabi2/nano-network": {
-      "name": "jaringan nano",
-      "description": "Jaringan Nano (XNO) dari node publik: blok terkonfirmasi, antrean yang belum terkonfirmasi, perwakilan yang online, dan berapa yang dibutuhkan untuk mencapai kuorum suara",
-      "source": {
-        "name": "nano network",
-        "description": "The Nano (XNO) network from a public node: confirmed blocks, the unconfirmed backlog, representatives online and how many of them it takes to reach vote quorum"
-      }
-    },
     "dimasmds/hootling": {
       "name": "hootling",
       "description": "Hewan peliharaan virtual burung hantu piksel: beri makan, ajak main, bersihkan, mandikan, dan obati. Kumpulkan koin, xp, dan lencana; beli camilan, baju, rumah, mainan, dekorasi, dan tetaskan teman",
@@ -864,28 +712,12 @@
         "description": "A pixel owl virtual pet: feed, play, clean, bathe and cure it. Earn coins, xp and badges; buy treats, outfits, homes, toys and decor, and hatch animal friends to keep it company"
       }
     },
-    "djoystick/model-status-monitor": {
-      "name": "ketersediaan model",
-      "description": "Pantau ketersediaan dan TTFT model di hingga tiga penyedia API yang kompatibel dengan OpenAI; tiap slot punya Base URL, kunci, dan thread sendiri",
-      "source": {
-        "name": "model availability",
-        "description": "Monitor availability and TTFT of models on up to three OpenAI-compatible API providers; each slot has its own Base URL, key and threads"
-      }
-    },
     "doodlewhale/auto-theme-switcher": {
       "name": "pengganti tema otomatis",
       "description": "Mengganti tema Omarchy saat matahari terbit dan terbenam setempat, dihitung secara offline",
       "source": {
         "name": "auto theme switcher",
         "description": "Switches the Omarchy theme at local sunrise and sunset, computed offline"
-      }
-    },
-    "dreamucxe/pins-slideshow": {
-      "name": "slideshow foto",
-      "description": "Slideshow foto dari folder ponsel: acak, berurutan, atau terbaru dulu, dengan jeda pilihanmu. Ketuk untuk kontrol",
-      "source": {
-        "name": "pins slideshow",
-        "description": "A photo slideshow from a phone folder: random, in order or newest first, at the interval you choose. Tap for controls."
       }
     },
     "edevsiv/artico-agentes": {
@@ -944,94 +776,6 @@
         "description": "The live BTC/USD price from Coinbase in a tiny 1x1 tile, green if it rose over the last 24 hours and red if it fell."
       }
     },
-    "electrocrem/holo-atmos": {
-      "name": "holo cuaca",
-      "description": "Cuaca di kartu bergaya Ghost in the Shell, berdasarkan IP, atau lokasi ponsel setelah kamu izinkan dengan ketukan",
-      "source": {
-        "name": "holo atmos",
-        "description": "The weather on a Ghost in the Shell style card, by IP, or by the phone's location once you allow it with a tap"
-      }
-    },
-    "electrocrem/holo-cal": {
-      "name": "holo kalender",
-      "description": "Kalender bulanan di kartu bergaya Ghost in the Shell, dengan panah ke bulan lain. Ketuk tanggal untuk membuka aplikasi kalender",
-      "source": {
-        "name": "holo cal",
-        "description": "A month calendar on a Ghost in the Shell style card, with arrows to other months. Tap a day for the calendar app"
-      }
-    },
-    "electrocrem/holo-clock": {
-      "name": "holo jam",
-      "description": "Kartu jam bergaya Ghost in the Shell: waktu, bilah detik, dan tanggal dengan kanji harinya",
-      "source": {
-        "name": "holo clock",
-        "description": "A Ghost in the Shell style clock card: the time, a seconds bar and the date with its weekday kanji"
-      }
-    },
-    "electrocrem/holo-load": {
-      "name": "holo beban",
-      "description": "Clock CPU, RAM, dan penyimpanan sebagai tiga pengukur di kartu bergaya Ghost in the Shell. Ketuk untuk btop",
-      "source": {
-        "name": "holo load",
-        "description": "CPU clock, RAM and storage as three gauges on a Ghost in the Shell style card. Tap it for btop"
-      }
-    },
-    "electrocrem/holo-media": {
-      "name": "holo media",
-      "description": "Yang sedang diputar di ponselmu di kartu bergaya Ghost in the Shell, dengan kontrol dan android yang menari saat tidak ada sampul",
-      "source": {
-        "name": "holo media",
-        "description": "What's playing on your phone on a Ghost in the Shell style card, with controls and a dancing android when there's no cover"
-      }
-    },
-    "electrocrem/holo-net": {
-      "name": "holo jaringan",
-      "description": "Kecepatan unduh dan unggah dengan grafik di kartu bergaya Ghost in the Shell. Ketuk untuk panel internet",
-      "source": {
-        "name": "holo net",
-        "description": "Download and upload speed with a graph on a Ghost in the Shell style card. Tap it for the internet panel"
-      }
-    },
-    "electrocrem/holo-notify": {
-      "name": "holo notifikasi",
-      "description": "Notifikasi di kartu bergaya Ghost in the Shell. Ketuk untuk membuka, × untuk menutup, CLEAR untuk menutup semua",
-      "source": {
-        "name": "holo notify",
-        "description": "Notifications on a Ghost in the Shell style card. Tap one to open it, × to dismiss it, CLEAR to dismiss them all"
-      }
-    },
-    "electrocrem/holo-power": {
-      "name": "holo baterai",
-      "description": "Level baterai dalam segmen, suhu, dan watt di kartu bergaya Ghost in the Shell",
-      "source": {
-        "name": "holo power",
-        "description": "Battery level in segments, temperature and watts on a Ghost in the Shell style card"
-      }
-    },
-    "electrocrem/holo-radio": {
-      "name": "holo radio",
-      "description": "Radio web DATAMOSH di kartu bergaya Ghost in the Shell: lagu yang mengudara, jumlah pendengar, dan android yang menari saat radio diputar",
-      "source": {
-        "name": "holo radio",
-        "description": "DATAMOSH web radio on a Ghost in the Shell style card: what's on air, the listeners, and an android dancing while it plays"
-      }
-    },
-    "electrocrem/holo-tasks": {
-      "name": "holo tugas",
-      "description": "Daftar tugas di kartu bergaya Ghost in the Shell. Ketuk tugas untuk mencentangnya, × untuk menghapusnya",
-      "source": {
-        "name": "holo tasks",
-        "description": "A to-do list on a Ghost in the Shell style card. Tap a task to tick it off, × to remove it"
-      }
-    },
-    "electrocrem/holo-trace": {
-      "name": "holo jejak",
-      "description": "Clock CPU dan RAM beberapa menit terakhir sebagai dua garis di kartu bergaya Ghost in the Shell. Ketuk untuk btop",
-      "source": {
-        "name": "holo trace",
-        "description": "CPU clock and RAM over the last minutes as two lines on a Ghost in the Shell style card. Tap it for btop"
-      }
-    },
     "emilychicky/bertie": {
       "name": "bertie",
       "description": "Bertie, hewan peliharaan aqua tahun 2005, terapung di tabung air. Beri makan, minum, ajak main, menari, dan elus",
@@ -1088,14 +832,6 @@
         "description": "A terminal-style now playing: title, artist and app, a hairline progress and plain-text controls"
       }
     },
-    "exzploit/dot-ringer": {
-      "name": "dering titik",
-      "description": "Sakelar dering/getar bergaya Nothing dengan haptik, dan volume dering dalam titik-titik",
-      "source": {
-        "name": "dot ringer",
-        "description": "Nothing-style ring/vibrate toggle with haptics, and the ring volume in dots"
-      }
-    },
     "farzadhayat/fizzy": {
       "name": "fizzy",
       "description": "Kartu Fizzy terbukamu per papan dan kolom: tampilan kartu emas dan macet, pencarian, tutup dengan urungkan, tambah cepat, dan demo untuk mencobanya dulu",
@@ -1134,14 +870,6 @@
       "source": {
         "name": "moneda",
         "description": "Realistic pixel-art ancient coin with no text: a four-leaf clover on heads and a \"1\" on tails. Tap the coin to flip it in place; it lands rotated at a random angle."
-      }
-    },
-    "fogrew/task-databases": {
-      "name": "basis data tugas",
-      "description": "Tugas Notion dari hingga empat basis data bernama Tasks (atau Задачи): saring per tanggal atau proyek, tambah dan selesaikan, atur daftar dengan suara. Perlu token Notion",
-      "source": {
-        "name": "task databases",
-        "description": "Your Notion tasks from up to four databases named Tasks (or Задачи): filter by due date or project, add and complete them, adjust the list by voice. Needs a Notion token"
       }
     },
     "fortrest-jr/music-remote": {
@@ -1448,14 +1176,6 @@
         "description": "Countdown timer with minute/second entry, a ten-second tick and an alarm buzz"
       }
     },
-    "gobels2/notebook": {
-      "name": "buku catatan",
-      "description": "Buku catatan terbuka dengan fotomu di satu halaman dan daftarmu di halaman lain: pilih ikon, warna, dan kata",
-      "source": {
-        "name": "notebook",
-        "description": "An open notebook with your own photo on one page and your own list on the other: pick icons, colors and words"
-      }
-    },
     "goroh88-ai/battery-temperature": {
       "name": "Suhu",
       "description": "Widget kecil suhu baterai, dengan pengaturan dalam bahasa Rusia",
@@ -1534,14 +1254,6 @@
       "source": {
         "name": "Snow Fall Kronikall",
         "description": "60 days of snow depth at a ski area you pick, rising over a tree line to a snow stake. Measured by USDA SNOTEL stations in the US, modelled by Open-Meteo anywhere else."
-      }
-    },
-    "gvarga091/ai-limits": {
-      "name": "batas ai",
-      "description": "Batas pemakaian Claude Code, Codex, dan Antigravity dalam satu ubin: pemakaian 5 jam dan mingguan dengan waktu reset, lewat login masing-masing CLI",
-      "source": {
-        "name": "ai limits",
-        "description": "Claude Code, Codex and Antigravity usage limits on one tile: 5-hour and weekly use with reset times, from each CLI's own login"
       }
     },
     "halil07/solis": {
@@ -1720,14 +1432,6 @@
         "description": "A spinning 1x1 fan: the hotter the device, the faster it spins."
       }
     },
-    "if1eight0sty/anime-releases": {
-      "name": "rilisan anime",
-      "description": "Pantau episode anime sub dan dub yang baru tayang dan akan datang, plus daftar tontonanmu dari MyAnimeList atau AniList",
-      "source": {
-        "name": "anime releases",
-        "description": "Track newly arrived and upcoming Sub & Dub anime episodes and your Watching list from MyAnimeList or AniList"
-      }
-    },
     "igorsirosh/radio": {
       "name": "radio",
       "description": "Pemutar radio internet dengan favorit di atas, logo stasiun, dan pencarian MP3 live",
@@ -1742,14 +1446,6 @@
       "source": {
         "name": "visualizer",
         "description": "A cava-style spectrum analyzer for whatever is playing on your phone: just the bars, no track info. It animates while music plays. Tap to open the player"
-      }
-    },
-    "ikorfale/region-air-alert": {
-      "name": "peringatan udara wilayah",
-      "description": "Peringatan drone dan rudal yang diumumkan untuk wilayah Rusia pilihanmu, dari 85 wilayah, dari data terbuka errata.page; memberi tahu bila data lama atau tidak ada",
-      "source": {
-        "name": "region air alert",
-        "description": "Declared drone and missile alerts for the Russian region you pick, all 85 of them, from errata.page's open data; says so when the data is old or missing"
       }
     },
     "ilmir35/pixel-skyline": {
@@ -1848,14 +1544,6 @@
         "description": "Pixel-art water tracker: a glass that fills, a 7-day chart and +/- buttons"
       }
     },
-    "itskaitou/watchlist": {
-      "name": "daftar pantau",
-      "description": "Pantauan saham dan kripto di atas kota malam: kenaikan teratas di petak, dan saat diketuk grafik dengan candle, volume, crosshair, zoom, daftar yang bisa diurutkan, dan pencarian",
-      "source": {
-        "name": "watchlist",
-        "description": "A night city stock and crypto watchlist: top gainers on the tile, and a full chart on tap with candles, volume, crosshair, pinch to zoom, a list you can reorder and symbol search."
-      }
-    },
     "itutu-media/imasa": {
       "name": "IMASA",
       "description": "IMASA: jam sistem, kalender KHGT, jadwal shalat Muhammadiyah dengan cache dan notifikasi",
@@ -1936,14 +1624,6 @@
         "description": "Upcoming SpaceX launches, booster landings, dockings and splashdowns, with the webcast when one is on."
       }
     },
-    "jeboaa/labe": {
-      "name": "Labe",
-      "description": "Bima Sakti, Matahari, Bulan, dan planet di atasmu saat ini, dalam pixel art dengan bintang hiasan dan arah kiblat di cakrawala. Berputar mengikuti kompas; ketuk untuk melihat sekeliling.",
-      "source": {
-        "name": "Labe",
-        "description": "The Milky Way, Sun, Moon and planets over you now, as pixel art with decorative stars and the Qibla on the horizon. Turns with the compass; tap to look around."
-      }
-    },
     "jeboaa/magic-globe": {
       "name": "bola ajaib",
       "description": "Aplikasimu di bola 3D yang kamu putar dengan jari. Lepaskan dan aplikasi terdepan bergeser ke tengah; ketuk dalam 3 detik untuk membukanya.",
@@ -1990,14 +1670,6 @@
       "source": {
         "name": "to-do list",
         "description": "A to-do list: type tasks straight on the tile, check off what's done and remove the rest"
-      }
-    },
-    "jenikolt/moon": {
-      "name": "bulan",
-      "description": "Fase bulan saat ini: foto permukaan bulan dengan sisi gelapnya dalam bayangan, bagian yang terang, hari bulan, dan purnama atau bulan baru berikutnya",
-      "source": {
-        "name": "moon",
-        "description": "The moon's phase right now: a photo of the lunar surface with its unlit side in shadow, how much is lit, the lunar day and the next full or new moon."
       }
     },
     "jenskock/minimal-server-stats": {
@@ -2144,14 +1816,6 @@
         "description": "Turn ideas into Android apps with Claude Code, Codex or OpenCode. Build on your phone, review changes, sync with GitHub and prepare Google Play releases."
       }
     },
-    "kivi12-ar/ascii-photo": {
-      "name": "foto ascii",
-      "description": "Ubah foto pilihanmu menjadi seni ASCII animasi untuk layar utama",
-      "source": {
-        "name": "ascii photo",
-        "description": "Turn a picked photo into animated ASCII art for your home screen"
-      }
-    },
     "kkoder-cyclone/oddlist-todo": {
       "name": "oddlist-todo",
       "description": "Daftar periksa bergaya ODDFRAME: bagian sebagai chip filter, ketuk baris untuk mencentangnya, × menghapusnya, dan baris baru dari kolom input. Tersimpan di widget, tanpa file.",
@@ -2190,14 +1854,6 @@
       "source": {
         "name": "recent20",
         "description": "Recent apps on a faceted ball you roll with your finger, tapping the facet turned toward you to open that app"
-      }
-    },
-    "legado/search-bar-plus": {
-      "name": "bilah pencarian plus",
-      "description": "Bilah pencarian untuk Google: saran langsung, pencarian terbaru dan tren, aplikasimu, pencarian suara, Lens, dan Mode AI sekali ketuk. Mendukung 18 bahasa.",
-      "source": {
-        "name": "search bar plus",
-        "description": "A search bar for Google: live suggestions, recent and trending searches, your apps, voice search, Lens and AI Mode one tap away. Speaks 18 languages."
       }
     },
     "leprosmoar/owl-manager": {
@@ -2240,30 +1896,6 @@
         "description": "Mechanical split-flap day board: time, date, weather, calendar events and quick tasks. Tap for the forecast and finishes. With no location set, it finds your city by IP (geojs.io)"
       }
     },
-    "lexashpik/bank-balance": {
-      "name": "saldo bank",
-      "description": "Saldomu dari notifikasi Yandex Bank terbaru. Dibaca di ponsel dan tidak dikirim ke mana pun; perlu akses notifikasi",
-      "source": {
-        "name": "bank balance",
-        "description": "Your balance from the latest Yandex Bank notification. It's read on the phone and sent nowhere; needs notification access"
-      }
-    },
-    "lexashpik/home-switches": {
-      "name": "sakelar rumah",
-      "description": "Lampu, soket, grup, dan skenario rumah pintar Yandex sebagai sakelar di layar utama. Butuh token Yandex gratis.",
-      "source": {
-        "name": "home switches",
-        "description": "Lights, sockets, groups and scenarios of a Yandex smart home as switches on your home screen. Needs a free Yandex token."
-      }
-    },
-    "lexashpik/middle-finger": {
-      "name": "jari tengah",
-      "description": "Tangan yang mengacungkan jari tengah. Geser bilah untuk menaikkan atau menurunkan jarinya.",
-      "source": {
-        "name": "middle finger",
-        "description": "A hand that gives the middle finger. Slide the bar to raise or lower the finger."
-      }
-    },
     "linienfox/opencode-go-limit": {
       "name": "OpenCode Go Limit",
       "description": "Pemakaian akun OpenCode Go: bar 5 jam, mingguan, dan bulanan dengan persentase dari Go dan waktu sampai reset. Ketuk untuk batas bulanan tiap model.",
@@ -2294,22 +1926,6 @@
       "source": {
         "name": "timetree",
         "description": "TimeTree shared calendar with monthly view, agenda, quick app launch, and phone notification reminders"
-      }
-    },
-    "luciy90/terminal-ai-hub": {
-      "name": "hub ai terminal",
-      "description": "Obrolan coding lokal terbaru dan pemakaian token sejak tengah malam. Ketuk obrolan untuk melanjutkannya di folder kerjanya.",
-      "source": {
-        "name": "terminal ai hub",
-        "description": "Recent local coding chats and token usage since midnight. Tap a chat to resume it in its working directory."
-      }
-    },
-    "luciy90/terminal-weather": {
-      "name": "cuaca terminal",
-      "description": "Cuaca ASCII beranimasi dari Open-Meteo atau wttr.in. Pilih kota atau pakai perkiraan lokasi. Ketuk untuk prakiraan per jam dan harian.",
-      "source": {
-        "name": "terminal weather",
-        "description": "Animated ASCII weather from Open-Meteo or wttr.in. Pick a city or use approximate location. Tap for hourly and daily forecasts."
       }
     },
     "lucypyrefeet/hololive-streams": {
@@ -2488,14 +2104,6 @@
         "description": "A pixel otter floating on its back in a pond, holding its favourite stone. Pet, tickle, scritch and feed it, splash the water; it naps at night and shelters from the rain (weather from wttr.in)"
       }
     },
-    "melzlord/assistant-bar": {
-      "name": "bilah asisten",
-      "description": "Pintasan tidak resmi untuk aplikasi ChatGPT: buka, suara, kamera, gambar, Dots, dan panggilan. Suara dan Dots perlu akses layar dan aplikasi berbahasa Inggris atau Rusia.",
-      "source": {
-        "name": "assistant bar",
-        "description": "Unofficial shortcuts for the ChatGPT app: open, voice, camera, images, Dots and Dots calls. Voice and Dots press the app's own buttons, so they need screen access and the app in English or Russian."
-      }
-    },
     "merzeria/distro-news": {
       "name": "berita distro",
       "description": "Postingan terbaru di halaman depan DistroWatch, masing-masing tertaut ke distribusinya. Ketuk untuk ringkasan dan rilis terbaru",
@@ -2510,22 +2118,6 @@
       "source": {
         "name": "quran-verse",
         "description": "A verse of the day from the Qur'an, in Arabic and in your language"
-      }
-    },
-    "michaelt025/hourly-cities": {
-      "name": "per jam dan kota",
-      "description": "Cuaca 24 jam ke depan dalam baris yang bisa digeser, dengan jam dunia untuk kota mana pun di bawahnya. Ketuk untuk sepekan, °C atau °F, format 12 atau 24 jam, dan memilih kota",
-      "source": {
-        "name": "hourly and cities",
-        "description": "The next 24 hours of weather in a row you swipe, with world clocks for cities anywhere under it. Tap it for the week, °C or °F, 12 or 24 hour times, and to pick the cities"
-      }
-    },
-    "michaelt025/vinyl": {
-      "name": "piringan hitam",
-      "description": "Apa pun yang diputar di ponselmu, sebagai piringan berputar dengan sampul di tengahnya, di atas sampul yang diburamkan. Dengan geser posisi, acak, dan suka jika pemutar menyediakannya.",
-      "source": {
-        "name": "vinyl",
-        "description": "Whatever is playing on your phone, as a spinning record with the cover in its middle, over the blurred cover. With seek, shuffle and like where the player offers them."
       }
     },
     "mihirrai/cricket": {
@@ -2680,108 +2272,12 @@
         "description": "A launcher widget for shell scripts"
       }
     },
-    "mr-zapi/animated-folder": {
-      "name": "folder animasi",
-      "description": "Folder animasi di beranda: petak 1x1 berisi ikon aplikasi; ketuk untuk kartu di tengah dengan pemilih aplikasi, ganti nama, dan folder kosong baru",
-      "source": {
-        "name": "animated folder",
-        "description": "Animated folders on home: a 1x1 tile of app icons; tap for a centered card with app picker, rename and new empty folder."
-      }
-    },
-    "mr-zapi/processes": {
-      "name": "proses",
-      "description": "Pengelola proses Linux: CPU, memori, dan swap, daftar proses yang bisa diurutkan dan dicari, buka terminal tmux (tmux harus berjalan), dan KILL dengan konfirmasi. Ketuk untuk layar penuh",
-      "source": {
-        "name": "processes",
-        "description": "A live Linux process manager: CPU, memory and swap, a sortable/searchable process list, tmux terminal attach (tmux must be running), and KILL with confirmation. Tap the tile to open full screen."
-      }
-    },
     "mrx-arafat/feed-gate": {
       "name": "gerbang feed",
       "description": "Buka Instagram hanya lewat ini: 10 kali sehari, pengingat tiap 10 menit tentang waktu yang terbuang, hal lebih baik untuk dilakukan, dan teman piksel yang bersorak saat kamu menghapus aplikasinya",
       "source": {
         "name": "feed gate",
         "description": "Open Instagram only through this: 10 opens a day, a nudge every 10 minutes with the time it costs, better things to do, and a pixel buddy that cheers once you delete the app"
-      }
-    },
-    "mt0wa1ther/card-binder": {
-      "name": "album kartu",
-      "description": "Album untuk kartu Pokemon TCG: tambah kartu lewat nama atau tautan TCGdex, simpan beberapa grup, pilih kartu di widget, dan putar otomatis",
-      "source": {
-        "name": "card-binder",
-        "description": "A card binder for Pokemon TCG cards: add cards by name or TCGdex link, save several groups, choose the tile card and auto-rotate locally"
-      }
-    },
-    "mt0wa1ther/english-tutor": {
-      "name": "tutor bahasa inggris",
-      "description": "Kata bahasa Inggris untuk penutur bahasa Rusia: 2.500 kata dengan pengulangan berjarak, kuis mengetik dua arah, tingkat kesulitan, dan target harian",
-      "source": {
-        "name": "english-tutor",
-        "description": "English words for Russian speakers: 2,500 words with spaced repetition, a typing quiz both ways, difficulty levels and daily goals"
-      }
-    },
-    "mt0wa1ther/walk-air": {
-      "name": "jalan · udara",
-      "description": "Kualitas udara untuk jalan kaki: indeks AQI Eropa, layak keluar atau tidak, serta kadar PM2.5, PM10, dan NO₂",
-      "source": {
-        "name": "walk · air",
-        "description": "Air quality for a walk: the European AQI index, a verdict on whether to go out, and PM2.5, PM10 and NO₂ levels."
-      }
-    },
-    "mt0wa1ther/walk-bingo": {
-      "name": "jalan · bingo",
-      "description": "Bingo jalan kaki: enam hal kecil untuk dilakukan. Centang yang selesai, kemajuan tersimpan; setelah lengkap, mulai babak baru",
-      "source": {
-        "name": "walk · bingo",
-        "description": "A walking bingo: six small things to do on a walk. Tick what you have done, progress is saved; when all are done, start a new round."
-      }
-    },
-    "mt0wa1ther/walk-compass": {
-      "name": "jalan · kompas",
-      "description": "Kompas jalan kaki: piringan ikut berputar, dengan arah dalam derajat dan tantangan arah acak untuk jalan spontan",
-      "source": {
-        "name": "walk · compass",
-        "description": "A walking compass: the live dial turns as you turn, with a heading in degrees and a random direction challenge for a spontaneous walk."
-      }
-    },
-    "mt0wa1ther/walk-log": {
-      "name": "jalan · catatan",
-      "description": "Buku harian jalan kaki: ketuk hari untuk mencatat, dengan target mingguan dan rekor beruntun. Semua tersimpan di ponsel",
-      "source": {
-        "name": "walk · log",
-        "description": "A walking diary: tap a day to log a walk, keep a weekly goal and a streak. Everything is saved on the phone."
-      }
-    },
-    "mt0wa1ther/walk-snack": {
-      "name": "jalan · camilan",
-      "description": "Kafe, toko roti, dan tempat camilan terdekat: jarak, waktu jalan kaki, dan sekali ketuk untuk membukanya di peta",
-      "source": {
-        "name": "walk · snack",
-        "description": "Nearest cafes, bakeries and snack spots for a walk: distance, walking time and one tap to open the place in maps."
-      }
-    },
-    "mt0wa1ther/walk-sunset": {
-      "name": "jalan · senja",
-      "description": "Berapa lama lagi matahari terbenam atau terbit, kapan golden hour, dan waktunya hari ini",
-      "source": {
-        "name": "walk · sunset",
-        "description": "How long until sunset or sunrise, when golden hour is and today's sunrise and sunset times — so you don't miss a walk."
-      }
-    },
-    "mt0wa1ther/walk-timer": {
-      "name": "jalan · timer",
-      "description": "Timer jalan kaki 10, 20, 30, atau 45 menit: cincin hitung mundur, perkiraan jarak, dan notifikasi saat waktunya pulang",
-      "source": {
-        "name": "walk · timer",
-        "description": "A walk timer for 10, 20, 30 or 45 minutes: a countdown ring, an estimated distance and a notification when it is time to head back."
-      }
-    },
-    "mt0wa1ther/walk-weather": {
-      "name": "jalan · cuaca",
-      "description": "Cuaca untuk jalan kaki: layak keluar sekarang atau tidak, pakai apa, dan keadaan beberapa jam ke depan",
-      "source": {
-        "name": "walk · weather",
-        "description": "Weather for a walk: whether to go out now, what to wear and when the best walking window is in the next hours."
       }
     },
     "mtolhuys/amp": {
@@ -2808,14 +2304,6 @@
         "description": "A continuous waterfall spectrum from VisBridge's 24 log-spaced bands: time on the x axis, 45 Hz to 14 kHz up the y axis. Tap it for the window and gain. Needs the VisBridge Android app."
       }
     },
-    "natedekaka/oma-minum": {
-      "name": "oma-minum",
-      "description": "Pengingat minum air: hitung mundur ke gelas berikutnya, target harian, dan pengingat suara opsional, dalam bahasa Inggris dan Indonesia",
-      "source": {
-        "name": "oma-minum",
-        "description": "Reminds you to drink water: a countdown to the next glass, a daily goal and optional spoken reminders, in English and Indonesian"
-      }
-    },
     "nazarkq-cmd/cyberpunk-snake": {
       "name": "ular cyberpunk",
       "description": "Game Snake neon cyberpunk dengan grid shader animasi, garis pindai, kontrol miring, geser dan stik analog, inti bonus yang memperlambat, dan skor tertinggi yang tersimpan",
@@ -2826,10 +2314,10 @@
     },
     "netjabellan/compact-battery": {
       "name": "baterai ringkas",
-      "description": "Pantau daya baterai, watt, dan suhu dengan baterai pixel art ringkas yang bisa diubah ukurannya. Ketuk untuk riwayat hingga 24 jam, sesi pengisian, dan pengaturan widget.",
+      "description": "Pantau isi, daya, dan suhu baterai sekilas lewat widget pixel-art ringkas yang bisa diubah ukurannya. Ketuk untuk data terperinci.",
       "source": {
         "name": "Compact Battery",
-        "description": "Track charge, power and temperature with a compact, resizable pixel-art battery. Tap to view up to 24 hours of battery history, review charging sessions and customize the widget."
+        "description": "Track battery charge, power and temperature at a glance with a compact, resizable pixel-art widget. Tap for detailed readings."
       }
     },
     "netjabellan/fusion-4096": {
@@ -2846,14 +2334,6 @@
       "source": {
         "name": "Weather companion",
         "description": "Find all your weather information in one place. A pixel-art soldier dresses for the weather and waves when tapped. Check the forecast, air quality and pollen levels."
-      }
-    },
-    "nickdc8/pocket-grandad": {
-      "name": "kakek saku",
-      "description": "Kakek kecil yang tinggal di layar utamamu. Jaga agar ia kenyang, senang, dan terhibur, dengarkan cerita dan leluconnya, dan buat kenangan bersama. Jangan lupa tehnya!",
-      "source": {
-        "name": "Pocket Grandad",
-        "description": "A little Grandad who lives on your home screen. Keep him fed, happy and entertained, listen to his stories and jokes, and make memories together. Don't forget his cuppa!"
       }
     },
     "nicomaure/chrome": {
@@ -2944,14 +2424,6 @@
         "description": "Generic Android VPN interface status, live network speed and traffic totals."
       }
     },
-    "noambh-sec/circuits": {
-      "name": "sirkuit",
-      "description": "Pameran animasi 6x2 papan elektronik (motherboard, GPU, MCU, SDR, DAC, PSU) bergaya dot-matrix dan ASCII dengan denyut sinyal yang bergerak",
-      "source": {
-        "name": "circuits",
-        "description": "Animated 6x2 showcase of electronic boards (motherboard, GPU, MCU, SDR, DAC, PSU) in dot-matrix and ASCII styles with live signal pulses"
-      }
-    },
     "noor-shalaby/hijri-days-until": {
       "name": "hijriDaysUntil",
       "description": "Menghitung hari menuju tanggal Islam dalam setahun ke depan, terdekat dulu. Memakai kalender Hijriah Umm al-Qura (Saudi); rukyat lain bisa beda sehari. Ketuk untuk tambah atau edit.",
@@ -2982,14 +2454,6 @@
       "source": {
         "name": "tailscale",
         "description": "Whether this phone's Tailscale VPN is on, its exit node and public IP (ipinfo.io), and your tailnet's devices via the Tailscale API. Approve exit nodes from the device list"
-      }
-    },
-    "ohnil53pow/creature-of-the-day": {
-      "name": "makhluk hari ini",
-      "description": "Satu Pokémon acak setiap hari dengan gambar, nomor, nama, dan tipenya. Ketuk untuk entri Pokédex-nya",
-      "source": {
-        "name": "creature of the day",
-        "description": "A random Pokémon each day with its picture, number, name and type. Tap it for its Pokédex entry"
       }
     },
     "omnium8/voice": {
@@ -3128,14 +2592,6 @@
         "description": "A living creature of colored light swimming in a terminal, drawn by ternimal: tap to play, shuffle its shape and colors, save it by name and load it back"
       }
     },
-    "pinkpamax/song-lines": {
-      "name": "baris lagu",
-      "description": "Baris yang sedang dinyanyikan dan baris berikutnya, seirama musik. Lirik dari lrclib.net; perlu akses notifikasi",
-      "source": {
-        "name": "song lines",
-        "description": "The line being sung now and the next one, in time with the music. Lyrics from lrclib.net; needs notification access"
-      }
-    },
     "placq/life": {
       "name": "setiap hari berarti",
       "description": "Hidup yang telah berlalu dan yang tersisa sebagai linimasa segmen piksel.",
@@ -3152,52 +2608,12 @@
         "description": "Tasks with reminders: due time typed in words, dictation, priority, sections, tags, subtasks, repeats, snooze and gestures (→ done, ← edit)."
       }
     },
-    "plugman16/buds-pixel": {
-      "name": "headphone piksel",
-      "description": "Baterai headphone Bluetooth yang terhubung bergaya piksel, dengan ikon headphone piksel saat terputus dan animasi saat tersambung atau terputus",
-      "source": {
-        "name": "buds pixel",
-        "description": "Pixel-style Bluetooth headphone battery widget: shows charge of the connected device only, and a pixel headphone icon when disconnected, with connect/disconnect animation."
-      }
-    },
     "prashantwosti/upbank-balance": {
       "name": "upbank-balance",
       "description": "Saldo Up Bank Australia (up.com.au) di ubin: spending, saver, joint 2up, atau semua, dirinci per rekening di bawahnya. Ketuk ⚙ untuk token, warna, interval, dan apakah semua termasuk 2up",
       "source": {
         "name": "upbank-balance",
         "description": "Your balance at Up Bank Australia (up.com.au) on a tile: spending, savers, joint 2up or all, split across accounts underneath. Tap ⚙ for the token, colour, interval and if all counts 2up"
-      }
-    },
-    "prathamesr/hourglass": {
-      "name": "jam pasir",
-      "description": "Timer jam pasir piksel dengan simulasi pasir: ketuk untuk membaliknya, 1 sampai 60 menit, miringkan dan goyangkan",
-      "source": {
-        "name": "hourglass",
-        "description": "A pixel hourglass timer with simulated sand: tap to turn it over, 1 to 60 minutes, tilt and shake it"
-      }
-    },
-    "prathamesr/koi-pond-clock": {
-      "name": "jam kolam koi",
-      "description": "Jam dan tanggal di kolam koi pixel-art dalam warna temamu. Ketuk air untuk memberi makan koi, atau daun teratai lima kali dengan cepat untuk kejutan. Berdasarkan koi pond karya SimonSchubert.",
-      "source": {
-        "name": "koi pond clock",
-        "description": "A clock and the date in a pixel-art koi pond in your theme's colors. Tap the water to feed the koi, or a lily pad five times quickly for a surprise. Based on SimonSchubert's koi pond."
-      }
-    },
-    "prathamesr/racetrack": {
-      "name": "lintasan lari",
-      "description": "Lomba lari yang kamu ikuti dengan berjalan kaki, melawan lima pesaing rekaan, dengan podium setelah tengah malam",
-      "source": {
-        "name": "racetrack",
-        "description": "A running race you're in by walking, against five made-up rivals, with the podium after midnight"
-      }
-    },
-    "prathamesr/sky-tonight": {
-      "name": "langit malam ini",
-      "description": "Bintang, planet, Bulan, dan rasi bintang di arah ponselmu, serta kapan langit gelap. Ketuk untuk menggeser, memperbesar, mencari, atau mode merah. Mengunduh peta polusi cahaya 13 MB sekali saja.",
-      "source": {
-        "name": "sky tonight",
-        "description": "Stars, planets, the Moon and constellations where you point the phone, and when it gets dark. Tap to drag, pinch, find things or see it in red. Downloads a 13 MB light pollution map once."
       }
     },
     "punxhouse-lab/weather-art": {
@@ -3334,14 +2750,6 @@
       "source": {
         "name": "social",
         "description": "A themed app folder: pick a theme and Claude Code sorts your apps into it. Add or remove apps by hand."
-      }
-    },
-    "ratefag/prism-pocket": {
-      "name": "prism pocket",
-      "description": "Prism Pocket: emulator gim saku berwarna dalam konsol bergambar dengan kontrol sentuh",
-      "source": {
-        "name": "Prism Pocket",
-        "description": "Prism Pocket: an emulator of pocket color games in a drawn console with touch controls"
       }
     },
     "rcrohmana/breakout": {
@@ -3520,14 +2928,6 @@
         "description": "What's playing, on a pocket player: a click wheel for playback and volume, MENU for music apps, listening history, controls, speakers and settings, and a shell that takes the album art's color"
       }
     },
-    "rzgrozt/kin": {
-      "name": "kin",
-      "description": "Kin • Hutan saku dan chinchilla emas yang tumbuh bersamamu",
-      "source": {
-        "name": "Kin",
-        "description": "Kin • A pocket woodland and a golden chinchilla companion who grows with you"
-      }
-    },
     "sadrec/moscow-air-alert": {
       "name": "peringatan udara moskwa",
       "description": "Peringatan serangan udara untuk kota Moskwa: status saat ini, jenis ancaman, kapan dimulai, dan peringatan terakhir, dari data terbuka errata.page",
@@ -3576,14 +2976,6 @@
         "description": "Your next appointments from all of the phone's calendars, grouped by day, in calm colors."
       }
     },
-    "sedekus/omaprojects-widget": {
-      "name": "omaprojects",
-      "description": "Buka file proyek dan jalankan agen coding pilihanmu dari layar utama.",
-      "source": {
-        "name": "omaprojects",
-        "description": "Open project files and launch your selected coding agent from the home screen."
-      }
-    },
     "sergeylyadov93-collab/school": {
       "name": "jadwal pelajaran",
       "description": "Jadwal pelajaran sekolah mingguan: pelajaran yang sedang berlangsung, berikutnya apa, dan editor",
@@ -3598,46 +2990,6 @@
       "source": {
         "name": "omaprayer",
         "description": "Prayer times timetable and Horizon day strip with Aladhan & Kemenag RI methods, Madhab Asr, ihtiyat tuning, city search, and 7-day schedule"
-      }
-    },
-    "shashmama/calendar-month": {
-      "name": "bulan kalender",
-      "description": "Jelajahi satu bulan dan lihat acara mendatang dari kalender di ponselmu",
-      "source": {
-        "name": "calendar month",
-        "description": "Browse a month and see upcoming events from your phone's calendars"
-      }
-    },
-    "shrekisss/alice-clock": {
-      "name": "jam alice",
-      "description": "Jam gotik ungu dengan ngengat melayang dan bulan bercahaya",
-      "source": {
-        "name": "alice-clock",
-        "description": "Violet gothic clock with a drifting moth and a glowing keyhole"
-      }
-    },
-    "shrekisss/alice-quote": {
-      "name": "kutipan alice",
-      "description": "Sebaris kalimat dari mimpi ungu, berganti saat diketuk atau tiap dua menit",
-      "source": {
-        "name": "alice-quote",
-        "description": "A line from the violet dream, changing on a tap or every two minutes"
-      }
-    },
-    "shrekisss/alice-sys": {
-      "name": "sistem alice",
-      "description": "Memori dan disk dalam mimpi ungu, dengan bilah kabut lembut",
-      "source": {
-        "name": "alice-sys",
-        "description": "Memory and disk in the violet dream, with a soft mist bar"
-      }
-    },
-    "sidorovkos-art/traffic": {
-      "name": "lalu lintas data",
-      "description": "Lalu lintas data seluler dan Wi-Fi bergaya pixel art dengan total harian/bulanan dan grafik",
-      "source": {
-        "name": "traffic",
-        "description": "Pixel-art mobile and Wi-Fi traffic widget with daily/monthly totals and graphs."
       }
     },
     "simonschubert/air-and-pollen": {
@@ -4282,10 +3634,10 @@
     },
     "thamaago/radio": {
       "name": "radio",
-      "description": "Radio dunia dan studio: 40.000+ stasiun, tuner geser, sampul dari Deezer, riwayat lagu dengan tautan Spotify/YT, info keluaran audio, timer tidur, hemat data, dan alarm radio",
+      "description": "Studio radio dunia mandiri dengan 40.000+ stasiun per negara dan genre, dial FM, lagu ICY langsung, preset sendiri, dan Alarm Radio dengan fade-in",
       "source": {
         "name": "radio",
-        "description": "World radio widget & studio: 40,000+ stations, swipe tuner, cover art from Deezer, track history with Spotify/YT links, audio output badge, fade-out sleep timer, data saver & Radio Alarm"
+        "description": "Standalone world radio studio with 40,000+ stations by country & genre, FM tuner dial, live ICY tracks, custom presets, and fade-in Radio Alarm"
       }
     },
     "theaaryanom/cve-sentinel": {
@@ -4350,30 +3702,6 @@
       "source": {
         "name": "spider",
         "description": "A pet jumping spider: it wanders a scrolling meadow, grooms, looks around, courts, blinks, and pounces on a fly you drop with a tap. Left alone, it falls asleep and wakes on a double tap."
-      }
-    },
-    "tlubowe/market-tape": {
-      "name": "pita bursa",
-      "description": "Harga saham dan perubahan persentase dari Yahoo Finance yang bergulir. Ketuk untuk mengubah hingga 12 saham, warna, dan kecepatan.",
-      "source": {
-        "name": "Market Tape",
-        "description": "Scroll through stock prices and percentage changes from Yahoo Finance. Tap to edit up to 12 listings, colors and speed."
-      }
-    },
-    "tlubowe/pixel-art": {
-      "name": "seni piksel",
-      "description": "Ubah foto apa pun menjadi seni piksel retro dengan palet pilihan, dithering, dan pembingkaian",
-      "source": {
-        "name": "pixel art",
-        "description": "Turn any photo into retro pixel art with custom palettes, dithering, and framing"
-      }
-    },
-    "tlubowe/web-search": {
-      "name": "pencarian web",
-      "description": "Bilah pencarian dengan suara dan pilihan mesin pencari",
-      "source": {
-        "name": "web search",
-        "description": "Search bar with voice search and a choice of search engines"
       }
     },
     "toniavanza/agy-limits": {
@@ -4490,10 +3818,10 @@
     },
     "tuchnyak/currency-rate": {
       "name": "kurs mata uang",
-      "description": "Kurs terkini sepasang mata uang, dari ExchangeRate-API",
+      "description": "Kurs pasangan mata uang dari Google Finance, dengan grafik untuk sehari, seminggu, atau sebulan",
       "source": {
         "name": "currency rate",
-        "description": "Current exchange rate of a currency pair, from ExchangeRate-API"
+        "description": "Exchange rate of a currency pair from Google Finance, with a chart for a day, a week or a month"
       }
     },
     "tuchnyak/disk-bars": {
@@ -4514,18 +3842,10 @@
     },
     "tuchnyak/globe": {
       "name": "bola dunia",
-      "description": "Bumi 8-bit dengan siang dan malam langsung, badai, petir, Bulan, Matahari, 5000 bintang asli, dan garis rasi bintang bernama Latin, Inggris, atau Rusia. Kejadian acak.",
+      "description": "Bumi 8-bit dengan siang dan malam langsung, badai, petir, Bulan dan bayangannya, Matahari, dan 5000 bintang asli. Kejadian acak: aurora, asteroid, UFO, roket, ISS, merpati, Ded Moroz.",
       "source": {
         "name": "globe",
-        "description": "An 8-bit Earth with live day and night, hurricanes, lightning, the Moon, the Sun, 5000 real stars and constellation lines named in Latin, English or Russian. Random events."
-      }
-    },
-    "tuchnyak/go": {
-      "name": "go",
-      "description": "Main Go (weiqi, baduk) melawan GNU Go di papan 9x9, 13x13 atau 19x19 dengan handicap dan penghitungan skor, lalu pilih satu dari enam lawan anime dengan adegan hidup di layar penuh.",
-      "source": {
-        "name": "go",
-        "description": "Play Go (weiqi, baduk) against GNU Go on 9x9, 13x13 or 19x19 with handicap and scoring, and pick one of six anime opponents with living scenes on the full screen."
+        "description": "An 8-bit Earth with live day and night, hurricanes, lightning, the Moon and its shadow, the Sun, and 5000 real stars. Random events: aurora, asteroids, UFO, rocket, ISS, a dove, Ded Moroz."
       }
     },
     "tuchnyak/panelka": {
@@ -4608,14 +3928,6 @@
         "description": "Describe a widget in plain words and Claude Code writes and checks it. You see what it runs before you add it to your home screen"
       }
     },
-    "v-neonshift/city-weather": {
-      "name": "cuaca kota",
-      "description": "Jika diaktifkan, membuat wallpaper Pixel Metropolis dari daerahmu. Mengirim perkiraan area ke OpenStreetMap dan Open-Meteo. Butuh Linux.",
-      "source": {
-        "name": "City Weather",
-        "description": "Opt in to make a local Pixel Metropolis wallpaper. Sends approximate area to OpenStreetMap and Open-Meteo. Requires Linux."
-      }
-    },
     "v-yagutkin/alphabet-menu": {
       "name": "Menu Alfabet",
       "description": "Menu aplikasi berurutan abjad dengan pencarian, favorit, folder, dan navigasi cepat dari tepi mana pun",
@@ -4638,14 +3950,6 @@
       "source": {
         "name": "sea battle",
         "description": "Classic 10x10 sea battle against a local bot with an animated idle battle scene, ranks, and skins."
-      }
-    },
-    "vatalasasidhar/daily-pulse": {
-      "name": "denyut harian",
-      "description": "Cuaca, kualitas udara, indeks pasar, dan berita utama (teratas, pasar, AI) beberapa jam terakhir, terbaru dulu. Ketuk untuk ringkasan, kota, dan rentang waktu",
-      "source": {
-        "name": "daily pulse",
-        "description": "Weather, air quality, market indices, and live headlines (top, markets, AI) filtered to the last N hours and sorted newest-first. Tap for full briefing, city, and hours setting."
       }
     },
     "vberson/radio-player": {
@@ -4750,14 +4054,6 @@
       "source": {
         "name": "weather & wear",
         "description": "Local weather and practical outfit suggestions with saved clothing preferences. Requires Codex installed and signed in."
-      }
-    },
-    "vplite/signal-clock": {
-      "name": "jam sinyal",
-      "description": "Jam terminal dengan osiloskop yang menulis lirik lagu di gelombangnya. Judul dan artis dikirim ke LRCLIB untuk lirik, perkiraan lokasimu ke wttr.in untuk cuaca",
-      "source": {
-        "name": "signal-clock",
-        "description": "A terminal clock with an oscilloscope that writes the lyrics of the playing song into its wave. Song and artist go to LRCLIB for the lyrics, your rough location to wttr.in for the weather"
       }
     },
     "w-m-hill/julia-lamp": {
@@ -4872,22 +4168,6 @@
         "description": "A native tty-clock: big block digits in terminal green, live seconds, a full-screen clock, settings, and minutes over hours in portrait"
       }
     },
-    "wowant/battery-live": {
-      "name": "baterai langsung",
-      "description": "Pantau level baterai, tegangan, dan arus pengisian atau pemakaian dengan bilah bersegmen. Arus diperbarui setiap tiga detik.",
-      "source": {
-        "name": "Battery Live",
-        "description": "Track battery level, voltage and charging or discharge current with a segmented charge bar. Current refreshes every three seconds."
-      }
-    },
-    "wowant/code-chat": {
-      "name": "chat kode",
-      "description": "Chat dengan OpenCode 2, lampirkan gambar, pilih model, dan kelola atau hapus sesi. Menjalankan layanan lokal dan menyimpan chat di perangkat.",
-      "source": {
-        "name": "code chat",
-        "description": "Chat with OpenCode 2, attach images, select models and manage or delete sessions. Starts the local service and saves chats on the device."
-      }
-    },
     "yoshkin-code/lexicon": {
       "name": "lexicon",
       "description": "Kata yang sedang kamu pelajari: tambahkan dengan mengetik atau mendikte di ubin, lihat seberapa sering asisten AI memakainya, dan buka untuk daftar lengkap, penjelasan, dan pengeditan.",
@@ -4926,14 +4206,6 @@
       "source": {
         "name": "quran",
         "description": "A daily Quran verse with Arabic, transliteration and an English meaning"
-      }
-    },
-    "zimixin/day-dial": {
-      "name": "jam agenda harian",
-      "description": "Perencana hari melingkar: acara kalender sebagai sektor pada dial 12/24 jam, dengan daftar agenda yang bisa digulir",
-      "source": {
-        "name": "day-dial",
-        "description": "Circular day planner: calendar events as sectors on a 12/24-hour dial with a scrollable agenda list."
       }
     },
     "zshadow168-hub/christmas-snow-globe": {
@@ -5010,20 +4282,12 @@
         "description": "8x8 block puzzle with glossy beveled pieces, combo streaks, multi-line clear bonuses, and procedural audio SFX"
       }
     },
-    "aikudev/doomscroll": {
-      "name": "doomscroll",
-      "description": "Membaca layar di latar belakang sepanjang hari lewat akses aksesibilitas (tidak ada di versi Google Play) untuk menghitung guliran, dengan tema, grafik, dan pengingat.",
-      "source": {
-        "name": "Doomscroll",
-        "description": "Runs in the background all day reading the screen via accessibility access (not in the Google Play build) to count scrolls with themes, charts, and nudges."
-      }
-    },
     "aikudev/rail-rush": {
       "name": "rail rush",
-      "description": "Lari tanpa akhir 3D melewati reruntuhan hutan: geser untuk menghindari kereta, kumpulkan koin, dan tingkatkan boost",
+      "description": "Rail Rush: endless runner 3D layar penuh dengan pahlawan orisinal, drone patroli, hoverboard, upgrade, dan musik synth prosedural",
       "source": {
         "name": "rail rush",
-        "description": "A 3D endless runner through jungle ruins: swipe to dodge trains, collect coins and upgrade your boosts"
+        "description": "Rail Rush: full-screen 3D endless runner with original heroes, patrol drones, hoverboards, upgrades, and procedural synth music"
       }
     },
     "alexanderalimp/video-wallpapers": {
@@ -5180,10 +4444,10 @@
     },
     "dreamucxe/dino-hunter": {
       "name": "pemburu dino",
-      "description": "Game tembak bertahan hidup lawan dino dari atas: 16 stage, Survival, dan Mode Cerita 16 zona dengan 97 misi; 17 dino, bestiari, 14 senjata, tingkat I-V, 18 skill, dan 76 pencapaian. Offline.",
+      "description": "Game tembak bertahan hidup dari atas: lima tahap plus survival, reruntuhan, T. rex, Supersaurus, final jet, bos, delapan senjata, jarak dekat, perk, dan pohon skill. Sepenuhnya offline.",
       "source": {
         "name": "Dino Hunter",
-        "description": "Top-down dino survival shooter: 16 stages, Survival and a 16-zone Story Mode with 97 quests; 17 dinos, a Bestiary, 14 guns, Tiers I-V, 18 skills and 76 achievements. Fully offline."
+        "description": "Top-down dino survival shooter: five stages plus survival, ruins, mounted gun, T. rex, Supersaurus, jet finale, bosses, eight guns, melee, perks, skill trees and a coin armory. Fully offline."
       }
     },
     "ghostonthe3rdfloor/bismuth": {
@@ -5224,14 +4488,6 @@
       "source": {
         "name": "wallpaper cycle",
         "description": "Auto-cycle theme wallpapers with per-theme time, order and resume position; marks the wallpaper on screen; add or exclude images, and save the theme's accent color to Documents"
-      }
-    },
-    "gustig/money-manager": {
-      "name": "pengelola uang",
-      "description": "Pengelola uang sederhana dengan ikon kategori, total, rentang tanggal, dan kategori buatan sendiri",
-      "source": {
-        "name": "money manager",
-        "description": "Simple money manager with category icons, totals, date ranges and custom categories"
       }
     },
     "hermes-os/die-trying": {
@@ -5322,14 +4578,6 @@
         "description": "Pick a file and get its link or its QR code: the whole OWL file travels inside, and the other phone opens it in the launcher"
       }
     },
-    "kotyarastih-droid/wifi-scan": {
-      "name": "pemindai wi-fi",
-      "description": "Hanya memindai jaringan Wi-Fi ponsel ini: perangkat, port terbuka, dan sidik mDNS/Tuya/TLS/HTTP. IP publik dan penyedia lewat ipwho.is hanya saat diketuk.",
-      "source": {
-        "name": "Wi-Fi scan",
-        "description": "Scans only the Wi-Fi network this phone is on: devices, open ports and mDNS/Tuya/TLS/HTTP fingerprints. Public IP and provider via ipwho.is only on tap."
-      }
-    },
     "lev333-loh/pixel-sand": {
       "name": "pasir piksel",
       "description": "Sandbox alkimia pasir jatuh 16-bit dengan reaksi nyata (peleburan kaca, asam, hujan mendidih, hantaran petir), gravitasi miring 4 arah, 4 eksperimen, 5 palet, dan latar sendiri.",
@@ -5356,10 +4604,10 @@
     },
     "mp5k/cube-timer": {
       "name": "timer kubus",
-      "description": "Timer kubus Rubik: inspeksi 15 dtk, acakan 3D, statistik, tema warna, latihan cross, F2L, OLL dan PLL dengan algoritma beranimasi, kuis PLL, dan hiasan Natal di bulan Desember",
+      "description": "Timer kubus Rubik: inspeksi 15 dtk, acakan 3D, statistik, tema warna, dan latihan cross, F2L, OLL, dan PLL dengan algoritma beranimasi yang bisa diganti, pelatih acak, dan kuis PLL",
       "source": {
         "name": "cube timer",
-        "description": "A Rubik's cube timer: 15 s inspection, 3D scrambles, stats, colour themes, practice for cross, F2L, OLL and PLL with animated algorithms, a PLL quiz, and holiday decorations in December"
+        "description": "A Rubik's cube timer: 15 s inspection, 3D scrambles, stats, colour themes, and practice for cross, F2L, OLL and PLL with animated algorithms you can replace, a random trainer and a PLL quiz"
       }
     },
     "nikitaseroun-ux/now-playing": {
@@ -5440,14 +4688,6 @@
       "source": {
         "name": "ISS Live",
         "description": "Shows the ISS position on a world map in real time and visible pass schedule for a chosen city"
-      }
-    },
-    "sedekus/omaprojects": {
-      "name": "omaprojects",
-      "description": "Kelola proyek lokal, branch Git, commit, dan agen Omalauncher untuk tiap proyek.",
-      "source": {
-        "name": "omaprojects",
-        "description": "Manage local projects, Git branches, commits and project-specific Omalauncher agents."
       }
     },
     "serkonnet/full-screen-clock": {
@@ -5882,14 +5122,6 @@
         "description": "A Readeck client for a server or an export: lists, labels, search, a reader with pictures, notes and bulk changes. Summary and tidy-up use Claude Code, which sends the text to Anthropic"
       }
     },
-    "tuchnyak/call-by-phone": {
-      "name": "Call by Phone",
-      "description": "Kontak dan panggilan 8-bit: satu kontak tersemat untuk panggilan sekali ketuk, favorit, panggilan terbaru, semua kontak di alfabet bergelombang, tombol angka, SMS, dan aplikasi kontak",
-      "source": {
-        "name": "Call by Phone",
-        "description": "Contacts and calls in 8-bit: a pinned contact for a one-tap quick call, favorites, recent calls, every contact on a wavy alphabet to slide along, a keypad, texts and the contacts app a tap away"
-      }
-    },
     "tuchnyak/disk-usage": {
       "name": "pemakaian disk",
       "description": "Lihat apa yang memenuhi penyimpanan: treemap dan daftar folder, untuk Linux dan folder ponsel yang dibagikan dengannya",
@@ -6012,44 +5244,12 @@
         "description": "Spanish ASCII face for the Latin community: 3D spin, Matrix rain, swarm, five palettes, clock, news and an editable photo gallery. Remix images and RSS with your agent."
       }
     },
-    "chaitu87/error-cards": {
-      "name": "kartu error",
-      "description": "Proyek sentry.io milikmu sebagai kartu dengan error 24 jam terakhir dan daftar isu tiap proyek. Butuh token dari sentry.io.",
-      "source": {
-        "name": "error cards",
-        "description": "Your sentry.io projects as cards with the last 24 hours of errors, and each project's issues. Needs an auth token from sentry.io."
-      }
-    },
-    "chaitu87/hacker-news": {
-      "name": "hacker news",
-      "description": "Hacker News sebagai terminal: halaman depan, terbaru, Ask dan Show, serta utas yang bisa dibaca",
-      "source": {
-        "name": "hacker news",
-        "description": "Hacker News as a terminal: front page, newest, Ask and Show, and a thread you can read"
-      }
-    },
     "codercat346/hex-nest": {
       "name": "hex nest",
       "description": "Dek perintah yang mengikuti tema di atas sarang heks ala Dragon: seret untuk meluncurkan, ganti mode untuk zoom dan geser. Berdasarkan Hex Command karya druspect.",
       "source": {
         "name": "hex nest",
         "description": "A theme-aware command deck above a Dragon-style hex nest: drag to launch, switch modes to zoom and pan. Based on druspect's Hex Command."
-      }
-    },
-    "cozygalvinism/news": {
-      "name": "berita",
-      "description": "Google News: feed Anda sendiri dari topik, sumber, dan pencarian yang diikuti, plus berita utama dan rubrik",
-      "source": {
-        "name": "news",
-        "description": "Google News: your own feed from followed topics, sources and searches, plus top stories and sections"
-      }
-    },
-    "cyoren/puzzlestack": {
-      "name": "dek puzzlestack",
-      "description": "Puzzlestack: satu dek penuh teka-teki satu menit, bisa dimainkan di dalam launcher",
-      "source": {
-        "name": "puzzlestack deck",
-        "description": "Puzzlestack: the full deck of one-minute puzzles, playable inside your launcher"
       }
     },
     "daniil43ru/digital-eye": {
@@ -6090,14 +5290,6 @@
       "source": {
         "name": "Omagara",
         "description": "Niagara-inspired transparent home face with elastic alphabetical navigation, app and contact search, notifications, calendar, timers and world clocks"
-      }
-    },
-    "djoystick/launch-deck": {
-      "name": "Dek Peluncur",
-      "description": "Dek peluncur untuk proyekmu: tambah, ubah, dan hapus perintah peluncuran, lalu ketuk kartu untuk membukanya di terminal.",
-      "source": {
-        "name": "Launch Deck",
-        "description": "A launch deck for your projects: add, edit and remove launch commands, then tap a card to open one in a terminal."
       }
     },
     "druspect/hex-command": {
@@ -6146,22 +5338,6 @@
       "source": {
         "name": "klipper",
         "description": "Klipper 3D printer monitor over Moonraker: temperatures, print status, fans, MCU load, sensors, output pins and macros"
-      }
-    },
-    "gedankenn/brutalistacyber": {
-      "name": "Brutalistacyber",
-      "description": "Empat halaman cyberdeck berbahasa Portugis: cuaca, agenda, dan Deep Work; pemakaian AI lokal, GitHub, dan radar; osiloskop daya, jaringan, dan sistem; aplikasi, media, dan shell.",
-      "source": {
-        "name": "Brutalistacyber",
-        "description": "Four cyberdeck pages in Portuguese: weather, agenda and Deep Work; local AI usage, GitHub and radar; power, network and system scopes; apps, media and shell."
-      }
-    },
-    "gedankenn/grafite-bruto": {
-      "name": "Grafite Bruto",
-      "description": "Empat halaman dalam bahasa Portugis: cuaca dan agenda, pemakaian AI lokal dan kuota Codex, aplikasi dan statistik sistem, terminal dan koi.",
-      "source": {
-        "name": "Grafite Bruto",
-        "description": "Four pages in Portuguese: weather and agenda, local AI usage and Codex quotas, apps and system stats, terminal and koi."
       }
     },
     "ghostonthe3rdfloor/app-drawer": {
@@ -6244,36 +5420,12 @@
         "description": "The Guide's screen from the 2005 Hitchhiker's film, alive, in four pages: the film's index menu; time, sky and events; Claude Code and Codex; music and notifications"
       }
     },
-    "hermes-os/the-room": {
-      "name": "ruangan",
-      "description": "Rumah cahaya: jam terpotong di dinding depan, dan hari, orang, musik, aplikasi, serta langitmu adalah ruangan di baliknya. Masuklah.",
-      "source": {
-        "name": "the room",
-        "description": "A house of light: the time is cut through the front wall, and your day, people, music, apps and sky are rooms behind it. Walk through."
-      }
-    },
     "hermes-os/tide": {
       "name": "tide · plan",
       "description": "Empat halaman kaca buram bertema: kalender bulanan, tugas dan waktu, notifikasi dan sakelar, kolam koi untuk diberi makan dengan pemutar musik, dan dock yang diatur dengan menahan aplikasi",
       "source": {
         "name": "tide · plan",
         "description": "Four pages of frosted glass in your theme: a month calendar, tasks and the time, notifications and switches, a koi pond to feed with a music player, and a dock you arrange by holding an app"
-      }
-    },
-    "hermes-os/twist": {
-      "name": "twist",
-      "description": "Ponselmu adalah menara: tiap sisi satu halaman, dan tiap lantai berputar sendiri di bawah jarimu",
-      "source": {
-        "name": "twist",
-        "description": "Your phone is a tower: every side is a page, and every floor turns on its own under your finger"
-      }
-    },
-    "hermes-os/unfold": {
-      "name": "unfold",
-      "description": "Ponselmu adalah buku pop-up: balik halaman dengan jempol dan adegan kertas berikutnya berdiri, berisi hari, surat, musik, cuaca, aplikasi, dan sakelar.",
-      "source": {
-        "name": "unfold",
-        "description": "Your phone is a pop-up book: turn the page with your thumb and the next paper scene stands up, with your day, letters, music, weather, apps and switches."
       }
     },
     "howieduhzit/daybook": {
@@ -6330,14 +5482,6 @@
       "source": {
         "name": "old-style newspapers",
         "description": "Curious and tech news set as an old newspaper: Kazakh, Victorian London, Shanghai or Tokyo, in English, Russian or Kazakh"
-      }
-    },
-    "jenekf/amber-player": {
-      "name": "pemutar amber",
-      "description": "Pemutar layar penuh untuk aplikasi Yandex Music: sampul, lagu, suka, bilah putar, kontrol, lirik, perangkat keluaran, dan antrean, dengan tampilan khusus saat tidak ada yang diputar",
-      "source": {
-        "name": "amber player",
-        "description": "A full-screen player for the Yandex Music app: cover, track, like, seek bar, playback controls, lyrics, output device and queue, with a dedicated empty state."
       }
     },
     "jenskock/news": {
@@ -6420,14 +5564,6 @@
         "description": "Air raid alerts by city across Ukraine: status, type and direction of the threat, a rough arrival time and the Air Force's summary. Data: siren.pp.ua, @kpszsu. In Russian"
       }
     },
-    "luciy90/apps-md": {
-      "name": "Apps.md",
-      "description": "Peluncur aplikasi bergaya Markdown dengan kategori bertingkat, palet yang bisa diatur, dan ikon yang bisa disusun ulang. Berdasarkan My Apps oleh schwartztps",
-      "source": {
-        "name": "Apps.md",
-        "description": "Markdown-style app launcher with nested categories, adjustable palettes and icon reordering. Based on My Apps by schwartztps."
-      }
-    },
     "madness807/servers": {
       "name": "server",
       "description": "Jalankan server web lokal dari layar utama: mulai, stop, log, lalu lintas live, peringatan crash dengan agen perbaikan, memori Ollama, dan pelindung baterai",
@@ -6458,14 +5594,6 @@
       "source": {
         "name": "currency",
         "description": "Full-page currency converter for BRL, RUB, USD, EUR, AED, GEL, TRY and ARS: type in any row and all the others update at once"
-      }
-    },
-    "mechneerd/companion-deck": {
-      "name": "dek pendamping",
-      "description": "Dasbor beranda ringkas dengan jam, kalender bulanan, dan kartu baterai, pengisian, penyimpanan, cuaca, musik, memori, alarm, dan jaringan",
-      "source": {
-        "name": "companion-deck",
-        "description": "A compact home dashboard with an overview clock, monthly calendar, and cards for battery, charging, storage, weather, music, memory, alarm and network"
       }
     },
     "melzlord/network": {
@@ -6556,44 +5684,12 @@
         "description": "Your GitHub as a terminal session: contributions, latest commits and repositories, from the gh CLI"
       }
     },
-    "prchchnk/habits": {
-      "name": "kebiasaan",
-      "description": "Pelacak kebiasaan: target dan batas per hari, minggu, bulan, kuartal, dan tahun, dengan rentetan dan kalender. Riwayat tetap di ponsel. Pencarian ikon memakai iconify.design.",
-      "source": {
-        "name": "Habits",
-        "description": "Habit tracker: goals and limits for day, week, month, quarter and year, with streaks and a calendar. History stays on the phone. Searching for an icon asks iconify.design."
-      }
-    },
-    "prchchnk/iguazu": {
-      "name": "iguazu",
-      "description": "Favorit, deret huruf, dan tombol sudut, cuaca di tempatmu, acara berikutnya, dan rentetan Duolingo jika mau. Mengirim perkiraan lokasimu ke wttr.in.",
-      "source": {
-        "name": "Iguazu",
-        "description": "Iguazu: favorites, a letter rail and a corner button, weather from where you are, the next event, and an optional Duolingo streak. Sends your approximate location to wttr.in."
-      }
-    },
     "rat0sh1/tty0": {
       "name": "tty0",
       "description": "Dasbor Arch Linux bergaya sesi tmux: panel dan bar status",
       "source": {
         "name": "tty0",
         "description": "An Arch Linux dashboard styled as a tmux session: panes and a status bar"
-      }
-    },
-    "raushan2015/raushans-phone": {
-      "name": "Raushan's-Phone",
-      "description": "Ponselmu dalam sekali lihat: jam, beban sistem, kesehatan baterai, musik, tombol cepat, notifikasi, dan aplikasi terbaru dalam satu halaman",
-      "source": {
-        "name": "Raushan's-Phone",
-        "description": "Your phone at a glance: clock, system load, battery health, music, quick toggles, notifications and recent apps on one page"
-      }
-    },
-    "rudrakashyap6674-code/solar-system": {
-      "name": "tata surya",
-      "description": "Tata surya yang bergerak: ketuk planet untuk mengunjunginya beserta bulannya, tahan untuk menjeda",
-      "source": {
-        "name": "solar-system",
-        "description": "The solar system in motion: tap a planet to visit it and its moons, hold to pause"
       }
     },
     "rystedtcreative/rivian": {
@@ -6634,22 +5730,6 @@
       "source": {
         "name": "my apps",
         "description": "Your apps in categories: sorted automatically at first, then arranged your way"
-      }
-    },
-    "seanhsimpson/koi-garden": {
-      "name": "taman koi",
-      "description": "Beri makan koi di taman pixel art layar penuh yang mengikuti waktu dan cuaca dari wttr.in. Temukan game tersembunyi: Koi Dive, Frog Crossing, dan Heron Flight.",
-      "source": {
-        "name": "koi garden",
-        "description": "Feed koi in a full-screen pixel art garden that follows the time of day and the weather from wttr.in. Find the hidden games: Koi Dive, Frog Crossing and Heron Flight."
-      }
-    },
-    "seanhsimpson/living-scripture": {
-      "name": "Living Scripture",
-      "description": "42 ayat BSB bergambar berganti enam kali sehari. Hitung mundur, aplikasi cepat, notifikasi, serta cuaca dan aktivitas opsional. Ketuk tanggal untuk pengaturan.",
-      "source": {
-        "name": "Living Scripture",
-        "description": "42 illustrated BSB passages rotate six times daily. Custom countdown, quick apps, notifications, optional weather and activity. Tap the date for settings."
       }
     },
     "sifi11/christmas-tree": {
@@ -6700,46 +5780,6 @@
         "description": "Mission control: live CPU, memory, storage and latency, processes you can kill, a shell, a terminal, your inbox, phone switches and an agent prompt"
       }
     },
-    "simonschubert/copperplate": {
-      "name": "copperplate",
-      "description": "Harimu sebagai peta laut ukiran dari pulau khayalan: pantainya 24 jam, acara jadi pelabuhan, kapal berlayar di jam sekarang, pesan datang dengan perahu. Gelap di malam hari",
-      "source": {
-        "name": "copperplate",
-        "description": "Your day as an engraved chart of an invented island: its coast is the 24 hours, events are harbours, a ship sails at the present time and messages come in by boat. Coloured by hand, dark at night"
-      }
-    },
-    "simonschubert/corner-street": {
-      "name": "corner street",
-      "description": "Sudut jalan isometrik mungil yang hidup bersama ponselmu: cahaya mengikuti matahari, dan di bawah jalan ada stasiun untuk acaramu, ruang surat untuk pesan, dan ruang bawah tanah untuk musik",
-      "source": {
-        "name": "corner-street",
-        "description": "A tiny isometric street corner that lives with your phone: the light follows the sun, and under the street a station shows your events, a mail room your messages and a cellar your music"
-      }
-    },
-    "simonschubert/cutaway": {
-      "name": "cutaway",
-      "description": "Kapal selam yang dibelah: jam jadi nomor di menaranya, pesan ada di ruang radio, acara di peta laut, dan baterai ponsel adalah baterai kapal. Pelat lambungnya bergeser saat kamu datang",
-      "source": {
-        "name": "cutaway",
-        "description": "A submarine cut open: the time is the number on its sail, messages lie in the radio room, events on the chart, and the battery is the battery. The plating slides off as you arrive"
-      }
-    },
-    "simonschubert/flower-cards": {
-      "name": "flower cards",
-      "description": "Kartu bunga Jepang di atas tikar: kartu bulan ini, acara di pita kertas, pesan di kartu polos, tumpukan kartu sebagai baterai, dan kartu hujan yang keluar saat hujan",
-      "source": {
-        "name": "flower cards",
-        "description": "Japanese flower cards dealt on a mat: the card of the month, your events on paper ribbons, messages on plain cards, a draw pile that is your battery, and a rain card when it rains"
-      }
-    },
-    "simonschubert/interchange": {
-      "name": "interchange",
-      "description": "Harimu sebagai peta kereta: acara jadi stasiun, pesan jadi satu jalur, baterai dan lagu jadi rel yang dilalui kereta, cuaca jadi sungai. Jalurnya tergambar sendiri saat kamu datang",
-      "source": {
-        "name": "interchange",
-        "description": "Your day as a transit map: events are stops, messages a line, the battery and your song tracks a train runs along, the weather a river. The lines draw themselves as you arrive"
-      }
-    },
     "simonschubert/letterpress": {
       "name": "letterpress",
       "description": "Poster dua tinta dari setup Paper Launcher u/Every_Comparison_992: waktu hitam-merah, hari tegak, gunung dengan detik di balik puncak, musik, cuaca, baterai, dan aplikasi",
@@ -6764,22 +5804,6 @@
         "description": "A quiet page: a thin clock, the day as a hairline, one line about the phone and your most used apps as plain words"
       }
     },
-    "simonschubert/neon-coast": {
-      "name": "pesisir neon",
-      "description": "Perjalanan malam synthwave: jam krom di atas matahari bergaris, jalan yang melaju bersama musikmu, dan dasbor berisi bensin, kaset, pesan, dan aplikasi. Serasi dengan laci aplikasinya",
-      "source": {
-        "name": "neon coast",
-        "description": "A synthwave night drive: a chrome clock over a striped sun, a road that speeds up with your music, and a dashboard with fuel, tape, messages and apps. Matches the neon coast app drawer"
-      }
-    },
-    "simonschubert/object-chamber": {
-      "name": "object chamber",
-      "description": "Kaleidoskop berisi harimu: acara jadi batang kaca, pesan jadi manik, baterai jadi emas, cuaca jadi minyaknya. Putar, miringkan, atau ketuk, dan kepingnya berjatuhan",
-      "source": {
-        "name": "object-chamber",
-        "description": "A kaleidoscope filled with your day: events are glass canes, messages beads, the battery gold, the weather the oil they drift in. Turn it, tilt it or tap it, and the pieces tumble"
-      }
-    },
     "simonschubert/omarchy": {
       "name": "omarchy",
       "description": "Sesi Omarchy: bar, jendela tiling, fastfetch, commit quattro, dan aplikasimu",
@@ -6788,36 +5812,12 @@
         "description": "An Omarchy session: a bar, tiled windows, fastfetch, quattro commits, and your apps"
       }
     },
-    "simonschubert/paperback": {
-      "name": "paperback",
-      "description": "Selembar halaman buku tua untuk layar e-ink: gravir yang mengikuti jam, harimu dalam satu paragraf, aplikasi sebagai daftar isi, dan pesan sebagai catatan kaki. Hitam di atas putih, tanpa gerakan",
-      "source": {
-        "name": "paperback",
-        "description": "A page of an old book, made for e-ink: an engraving that follows the hour, your day told as a paragraph, your apps as the contents and messages as footnotes. Black on white, and nothing moves"
-      }
-    },
-    "simonschubert/pinstripe": {
-      "name": "garis halus",
-      "description": "Desktop awal 2000-an: jendela bergaris yang bisa digeser dan disimpan ke dock, tombol gel, pemutar logam sikat, dan dock yang membesar di bawah jari. Cocok dengan laci aplikasinya",
-      "source": {
-        "name": "pinstripe",
-        "description": "A desktop from the early 2000s: striped windows you drag, close and shrink into the dock, gel buttons, a brushed metal player and a dock that swells under your finger. Matches the pinstripe app drawer"
-      }
-    },
     "simonschubert/pixel": {
       "name": "pixel",
       "description": "Lanskap 8-bit yang mengikuti hari dan cuaca, dengan baterai sebagai hati, notifikasi sebagai koin, dan aplikasimu sebagai inventaris",
       "source": {
         "name": "pixel",
         "description": "An 8-bit landscape that follows the day and the weather, with the battery as hearts, notifications as coins and your apps as an inventory"
-      }
-    },
-    "simonschubert/scrollwheel": {
-      "name": "scrollwheel",
-      "description": "Ponselmu jadi pemutar musik saku: putar roda besar untuk menyusuri pesan, musik, dan semua aplikasi, tekan untuk membuka, dan main bata dengannya. Enam warna logam. Cocok dengan laci scrollwheel",
-      "source": {
-        "name": "scrollwheel",
-        "description": "Your phone as a pocket music player: spin the big wheel through messages, music and every app, press to open, and play bricks with it. In six metal colors. Matches the scrollwheel app drawer"
       }
     },
     "simonschubert/skywatcher": {
@@ -6834,22 +5834,6 @@
       "source": {
         "name": "sleeve",
         "description": "A fifties record sleeve of a home page: time on side A or B, date, a VU battery meter, an album cover of guitars and a record, what's playing, search and apps as record labels"
-      }
-    },
-    "simonschubert/soft-plaza": {
-      "name": "plaza lembut",
-      "description": "Pelataran vaporwave dari pualam dan lantai catur dengan desktop lama: bola krom, jendela musik, langit, dan pesan, serta jam yang meninggalkan jejak saat diseret. Cocok dengan laci aplikasinya",
-      "source": {
-        "name": "soft plaza",
-        "description": "A vaporwave courtyard of marble and checkerboard with an old desktop on it: a chrome ball, windows for music, sky and mail, and a clock you drag to leave a trail. Matches the soft plaza drawer"
-      }
-    },
-    "simonschubert/star-signal": {
-      "name": "sinyal bintang",
-      "description": "Siaran radio pahlawan ajaib bernuansa pastel: jam besar di belakangnya, musikmu mengudara, notifikasi jadi surat penggemar, dan baterai jadi bintang sumber daya tongkatnya",
-      "source": {
-        "name": "star signal",
-        "description": "A magical heroine's radio show in pastels: a big clock behind her, your music on air, your notifications as fan letters and your battery as the stars that power her staff"
       }
     },
     "simonschubert/terminal": {
@@ -6916,28 +5900,12 @@
         "description": "An 8-bit dialer: a pinned contact with call and SMS buttons, the contacts and dialer apps a tap away, a keypad, and saving a new number as a contact"
       }
     },
-    "v-neonshift/night-run": {
-      "name": "balap malam",
-      "description": "Melaju di lalu lintas neon seiring batas Codex berubah. Menghitung token sesi lokal dan membandingkan pemakaian lima jam dan mingguan di halaman kedua.",
-      "source": {
-        "name": "Night Run",
-        "description": "Race through neon traffic as your Codex limits change. Track local session tokens and compare five-hour and weekly usage on a second page."
-      }
-    },
     "v-yagutkin/holo-engine": {
       "name": "Holo Engine",
       "description": "Face holografik sci-fi layar penuh dengan 8 mode interaktif (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 tema, dan giroskop 3D.",
       "source": {
         "name": "Holo Engine",
         "description": "Modular fullscreen sci-fi holographic face with 8 interactive modes (Clock, Phantom, Singularity, Swarm, Terra, Reactor, Orbital, Cube), 10 themes & 3D gyroscope."
-      }
-    },
-    "v-yagutkin/phosphor": {
-      "name": "PHOSPHOR",
-      "description": "Gurun industri dan kota bersalju dengan kucing, aplikasi favorit, notifikasi berkelompok, agenda dua minggu, dan kontrol sistem.",
-      "source": {
-        "name": "PHOSPHOR",
-        "description": "Industrial desert and snowy city scenes with cats, favorite apps, grouped notifications, a two-week planner and system controls."
       }
     },
     "virrann/daily-learning": {
@@ -6982,30 +5950,6 @@
     }
   },
   "panels": {
-    "2smallblls/cube-drawer": {
-      "name": "laci kubus",
-      "description": "Semua aplikasimu sebagai bentuk 3D dari balok untuk diputar, dicari, dikelompokkan, dan diubah bentuknya, juga dengan bentuk buatanmu sendiri",
-      "source": {
-        "name": "cube drawer",
-        "description": "All your apps as a 3D figure of blocks to turn, search, group and reshape, with your own shapes too."
-      }
-    },
-    "2smallblls/t-300-drawer": {
-      "name": "laci aplikasi",
-      "description": "Laci aplikasi launcher tanpa aplikasi yang kamu simpan di brankas T-300. Daftar brankas perlu Linux",
-      "source": {
-        "name": "app drawer",
-        "description": "The launcher's app drawer, leaving out the apps you put in the T-300 vault. Needs Linux for the vault's list"
-      }
-    },
-    "aikudev/glass-controls": {
-      "name": "kontrol kaca",
-      "description": "Kontrol dan notifikasi di atas kaca buram gelap: koneksi, media, kecerahan dan volume, saluran audio, AirPods, tombol cepat, mode fokus, dan notifikasi yang bisa digeser",
-      "source": {
-        "name": "glass controls",
-        "description": "Controls and notifications on dark frosted glass: connectivity orbs, media deck, brightness & volume capsules, audio streams, AirPods, quick toggles, focus modes, and swipeable notifications."
-      }
-    },
     "bloknayrb/categorized-drawer": {
       "name": "laci berkategori",
       "description": "Laci aplikasi: A sampai Z dengan strip huruf, menurut tanggal pasang, atau satu folder per kategori. Dengan widget app categories, nama aplikasi baru dikirim ke Anthropic lewat Claude Code",
@@ -7030,36 +5974,12 @@
         "description": "Swipe up for most-used apps, recent ones, then every app by letter, with favs in reach above the bar"
       }
     },
-    "electrocrem/holo-control": {
-      "name": "holo kontrol",
-      "description": "Panel kontrol bergaya Ghost in the Shell untuk usapan ke bawah: sakelar, volume, media, notifikasi, dan setelan",
-      "source": {
-        "name": "holo control",
-        "description": "A Ghost in the Shell style control panel for a swipe down: switches, volume, media, notifications and settings"
-      }
-    },
-    "gvarga091/category-dock": {
-      "name": "dock kategori",
-      "description": "Laci aplikasi yang mengurutkan aplikasi ke dalam kategori, satu halaman masing-masing, dengan dock di bawah untuk diketuk atau digeser; bisa buat sendiri",
-      "source": {
-        "name": "category dock",
-        "description": "An app drawer that sorts apps into categories, one page each, with a dock of them at the bottom to tap or swipe; make your own"
-      }
-    },
-    "kgnt7/emberdeck": {
-      "name": "emberdeck",
-      "description": "Laci aplikasi berbentuk konsol saku: tombol panah menelusuri aplikasimu, GO membukanya, dan naga piksel kecil menemanimu. Enam casing",
-      "source": {
-        "name": "emberdeck",
-        "description": "An app drawer as a pocket console: arrow keys run through your apps, GO opens them, and a little pixel dragon keeps you company. Six shells"
-      }
-    },
     "ombhortake/app-drawer-plus": {
       "name": "laci aplikasi plus",
-      "description": "Laci aplikasi dengan pencarian universal: 3 tata letak, konverter mata uang & satuan langsung, kategori otomatis, aplikasi tersembunyi dengan PIN, pengaturan grid & ukuran",
+      "description": "Laci aplikasi dengan pencarian universal: 3 tata letak, konverter mata uang & satuan langsung, kategori otomatis, brankas PIN, pengaturan grid & ukuran",
       "source": {
         "name": "App Drawer Plus",
-        "description": "Universal search app drawer: 3 layouts, live currency & unit converter, auto-categories, PIN-gated hidden apps, grid & size controls"
+        "description": "Universal search app drawer: 3 layouts, live currency & unit converter, auto-categories, PIN vault, grid & size controls"
       }
     },
     "phoenixbyrd/modern-drawer": {
@@ -7078,44 +5998,12 @@
         "description": "A modern Android-style swipe-down shade: quick-settings tiles, brightness and volume, media and notifications"
       }
     },
-    "ratefag/typewriter-calc": {
-      "name": "kalkulator mesin tik",
-      "description": "Kalkulator bergaya mesin tik: usap ke bawah, tombol bulat, nuansa hitam putih",
-      "source": {
-        "name": "typewriter-calc",
-        "description": "Typewriter-style calculator: swipe down, round keys, black-and-white aesthetic"
-      }
-    },
     "simonschubert/bloom": {
       "name": "mekar",
       "description": "Laci aplikasi tempat ikon tumbuh seiring pemakaian: aplikasi yang paling sering kamu buka paling besar, yang tak pernah dibuka kecil di akhir. Mengikuti apa yang kamu pakai sekarang",
       "source": {
         "name": "bloom",
         "description": "An app drawer where icons grow with use: the apps you open most are the biggest, the ones you never open sit small at the end. It follows what you use now"
-      }
-    },
-    "simonschubert/copperplate": {
-      "name": "copperplate",
-      "description": "Laci aplikasi sebagai peta jalan ukiran kuno: satu jalan dari A ke Z dengan aplikasi sebagai tempat di tepinya, yang paling sering dipakai ada di denah atas. Cocok dengan face copperplate",
-      "source": {
-        "name": "copperplate",
-        "description": "The app drawer as an old engraved strip map: one road from A to Z with your apps as the places beside it, and the ones you open most on a plan at the top. Matches the copperplate face"
-      }
-    },
-    "simonschubert/corner-street": {
-      "name": "corner street",
-      "description": "Laci aplikasi sebagai kota isometrik: tiap aplikasi punya rumah kecil dengan ikon di papan namanya, jalan demi jalan dari A sampai Z, menyala di malam hari. Cocok dengan face corner-street",
-      "source": {
-        "name": "corner-street",
-        "description": "The app drawer as an isometric town: every app has its own little house with its icon on the sign, street after street from A to Z, lit up at night. Matches the corner-street face"
-      }
-    },
-    "simonschubert/cutaway": {
-      "name": "cutaway",
-      "description": "Laci aplikasi sebagai denah dek kapal selam: satu ruang untuk tiap huruf, satu ranjang untuk tiap aplikasi, yang paling sering dipakai di haluan. Cocok dengan face cutaway",
-      "source": {
-        "name": "cutaway",
-        "description": "The app drawer as a submarine's deck plan: a compartment for every letter, a berth for every app, and your most used ones in the bow. Matches the cutaway face"
       }
     },
     "simonschubert/day-ahead": {
@@ -7134,28 +6022,12 @@
         "description": "An app drawer for one thumb: apps on arcs around the corner your thumb rests in, letters on the outer ring. Slide along the letters, swing the arcs for more; left or right hand"
       }
     },
-    "simonschubert/flower-cards": {
-      "name": "flower cards",
-      "description": "Laci aplikasi sebagai setumpuk kartu bunga Jepang: satu jenis bunga untuk tiap huruf, satu kartu untuk tiap aplikasi, yang paling sering dipakai di tanganmu. Cocok dengan face flower cards",
-      "source": {
-        "name": "flower cards",
-        "description": "The app drawer as a deck of Japanese flower cards: a suit for every letter, a card for every app and the ones you use most in your hand. Matches the flower cards face"
-      }
-    },
     "simonschubert/hive": {
       "name": "sarang",
       "description": "Aplikasimu di sarang lebah di bawah lensa: yang paling sering dipakai besar di tengah, sisanya mengecil ke tepi. Geser untuk menjelajah, renggangkan dua jari untuk melihat semuanya",
       "source": {
         "name": "hive",
         "description": "Your apps on a honeycomb under a lens: the most used ones big in the middle, the rest shrinking toward the edges. Drag to roam it, pinch out to see them all"
-      }
-    },
-    "simonschubert/interchange": {
-      "name": "interchange",
-      "description": "Laci aplikasi sebagai peta kereta: satu jalur untuk tiap huruf, satu stasiun untuk tiap aplikasi, yang paling sering dipakai di jalur lingkar. Pencarian menggambar rute. Cocok dengan face interchange",
-      "source": {
-        "name": "interchange",
-        "description": "The app drawer as a transit map: a branch line for every letter, a station for every app, and your most used ones on the Circle. Search draws you a route. Matches the interchange face"
       }
     },
     "simonschubert/letters": {
@@ -7166,68 +6038,12 @@
         "description": "An app drawer by first letter: tap a letter for its apps, the ones you used last along the top, and search as you type"
       }
     },
-    "simonschubert/manga": {
-      "name": "manga",
-      "description": "Laci aplikasi berupa halaman manga: aplikasi tersering jadi bintang di panel besar, tiap huruf punya panel sendiri, dan hasil terbaik melesat dari garis kecepatan. Cocok dengan tampilan manga",
-      "source": {
-        "name": "manga",
-        "description": "An app drawer drawn as a manga page: your most used apps star in the splash panels, every letter gets its own panel, and a search's best match bursts out of speed lines. Matches the manga face"
-      }
-    },
-    "simonschubert/neon-coast": {
-      "name": "pesisir neon",
-      "description": "Laci aplikasi seperti radio mobil 80-an: aplikasi jadi tombol neon, yang paling sering dipakai di jalur cepat, dan tuner di dekat jempol untuk mencari huruf. Serasi dengan pesisir neon",
-      "source": {
-        "name": "neon coast",
-        "description": "An app drawer like an 80s car radio: your apps as neon keys, the most used in the fast lane, and a dial by your thumb that tunes the list to a letter. Matches the neon coast face"
-      }
-    },
-    "simonschubert/object-chamber": {
-      "name": "object chamber",
-      "description": "Laci aplikasi sebagai baki pembuat kaleidoskop: tiap aplikasi di bawah kacanya, urut huruf. Pencarian menaruh hasilnya di antara cermin. Cocok dengan face object-chamber",
-      "source": {
-        "name": "object-chamber",
-        "description": "The app drawer as a kaleidoscope maker's tray: every app in its own brass ring, sorted by letter. Search puts the best match between the mirrors. Matches the object-chamber face"
-      }
-    },
-    "simonschubert/paperback": {
-      "name": "paperback",
-      "description": "Indeks di akhir buku untuk layar e-ink: semua aplikasi menurut huruf dalam dua kolom, di halaman yang dibalik, bukan digulir. Hitam di atas putih, tanpa gerakan. Cocok dengan face paperback",
-      "source": {
-        "name": "paperback",
-        "description": "The index at the back of a book, made for e-ink: every app by its letter in two columns, on pages you turn instead of scrolling. Black on white, and nothing moves. Matches the paperback face"
-      }
-    },
-    "simonschubert/pinstripe": {
-      "name": "garis halus",
-      "description": "Laci aplikasi seperti jendela awal 2000-an: daftar bergaris atau ikon, yang paling sering dipakai di atas, dan bilah huruf dari gel biru di dekat jempol. Cocok dengan tampilan garis halus",
-      "source": {
-        "name": "pinstripe",
-        "description": "An app drawer like an early 2000s desktop window: every app in a striped list or as icons, your most used in the toolbar, and a blue gel scrollbar of letters by your thumb. Matches the pinstripe face"
-      }
-    },
     "simonschubert/riffle": {
       "name": "telusuri",
       "description": "Aplikasimu sebagai satu kolom nama yang tenang: geser jempol di huruf-huruf di tepi, huruf itu menggembung ke arahnya dan daftar melompat ke sana. Berbintang di atas, cari sambil mengetik",
       "source": {
         "name": "riffle",
         "description": "Your apps as one quiet column of names: run a thumb down the letters on the edge and they swell toward it, jumping the list there. Starred apps on top, search as you type"
-      }
-    },
-    "simonschubert/scrollwheel": {
-      "name": "scrollwheel",
-      "description": "Laci aplikasi seperti pemutar musik saku: putar roda besar dan aplikasimu meluncur lewat, makin cepat diputar makin cepat, dengan huruf besar. Tekan untuk membuka. Cocok dengan face scrollwheel",
-      "source": {
-        "name": "scrollwheel",
-        "description": "An app drawer like a pocket music player: spin the big wheel and your apps glide past, faster the faster you turn, with their letter shown large. Press to open. Matches the scrollwheel face"
-      }
-    },
-    "simonschubert/soft-plaza": {
-      "name": "plaza lembut",
-      "description": "Laci aplikasi seperti pengelola berkas desktop lama: satu folder per huruf, aplikasi tersering di atas, dan bilah gulir huruf di dekat jempol. Cocok dengan face plaza lembut",
-      "source": {
-        "name": "soft plaza",
-        "description": "An app drawer like an old desktop's file manager: apps in a folder per letter, your most used on top, and a chunky scrollbar of letters by your thumb. Matches the soft plaza face"
       }
     },
     "simonschubert/sorted": {
@@ -7268,104 +6084,6 @@
       "source": {
         "name": "reclight transport",
         "description": "Cassette deck faceplate: clock, VU meters, fader, keys"
-      }
-    }
-  },
-  "wallpapers": {
-    "aikudev/hilltop-2001": {
-      "name": "bukit 2001",
-      "description": "Padang rumput pixel art VGA 90-an terinspirasi desktop awal 2000-an, dengan awan dither, burung terbang, bunga liar, dan langit siang/malam",
-      "source": {
-        "name": "hilltop 2001",
-        "description": "A 90s VGA pixel-art meadow inspired by early-2000s desktops, with billowing ordered-dither clouds, flapping birds, wildflowers and a day/night sky"
-      }
-    },
-    "aikudev/my-cat": {
-      "name": "kucingku",
-      "description": "Kucing piksel bertopi Santa berjalan di tanah bersalju di bawah aurora, dengan pondok bercahaya, pohon Natal, manusia salju, dan salju lembut",
-      "source": {
-        "name": "my cat",
-        "description": "A Santa-hat pixel cat wandering a snowy Christmas clearing under flowing northern lights, with a glowing cabin, tree, snowman, and gentle snowfall"
-      }
-    },
-    "kurai021/japanese-ink": {
-      "name": "tinta jepang",
-      "description": "Kertas washi sepia dengan tinta sumi-e yang hidup: gunung sapuan kuas, koi hitam dan merah, bambu, sakura, dan burung",
-      "source": {
-        "name": "japanese-ink",
-        "description": "Sepia washi paper with living sumi-e ink: brush-painted mountains, black and vermilion koi, bamboo, sakura and birds"
-      }
-    },
-    "shrekisss/alice-violet": {
-      "name": "alice ungu",
-      "description": "Kabut ungu, bulan pucat, siluet gotik, dan ngengat melayang",
-      "source": {
-        "name": "alice-violet",
-        "description": "Violet mist, a pale moon, gothic silhouettes and drifting moths"
-      }
-    },
-    "simonschubert/event-horizon": {
-      "name": "cakrawala peristiwa",
-      "description": "Lubang hitam dengan piringan bercahaya yang berputar mengelilinginya, makin panas saat ponsel diisi daya",
-      "source": {
-        "name": "event horizon",
-        "description": "A black hole with a glowing disk turning around it, hotter while the phone charges"
-      }
-    },
-    "simonschubert/fireflies": {
-      "name": "kunang-kunang",
-      "description": "Kunang-kunang di atas tanah lapang hutan yang berkabut, berkedip bersama saat musik diputar",
-      "source": {
-        "name": "fireflies",
-        "description": "Fireflies over a misty forest clearing, blinking together while music plays"
-      }
-    },
-    "simonschubert/ink-drop": {
-      "name": "tetes tinta",
-      "description": "Setetes tinta mengembang di air setiap menit, lalu melayang diam",
-      "source": {
-        "name": "ink drop",
-        "description": "A drop of ink opens in water every minute, then hangs there"
-      }
-    },
-    "simonschubert/one-line": {
-      "name": "satu garis",
-      "description": "Satu garis bercahaya yang membentuk punggung gunung, bergerak mengikuti musik dan terisi cahaya saat ponsel diisi daya",
-      "source": {
-        "name": "one line",
-        "description": "One glowing line that draws a mountain ridge, moving with music and filling with light as the phone charges"
-      }
-    },
-    "simonschubert/paper-dunes": {
-      "name": "bukit pasir kertas",
-      "description": "Bukit pasir dari potongan kertas di bawah matahari yang mengikuti waktu, bergerak sejenak lalu diam",
-      "source": {
-        "name": "paper dunes",
-        "description": "Dunes of cut paper under a sun that follows the time of day, drifting for a moment, then resting"
-      }
-    },
-    "simonschubert/rainy-window": {
-      "name": "jendela hujan",
-      "description": "Hujan mengalir di jendela pada malam hari, dengan warna tema Anda sebagai lampu kota di belakangnya",
-      "source": {
-        "name": "rainy window",
-        "description": "Rain running down a window at night, with your theme's colors as city lights behind"
-      }
-    },
-    "simonschubert/silk": {
-      "name": "sutra",
-      "description": "Lipatan satin dalam warna aksen tema Anda yang bergerak sejenak, lalu diam",
-      "source": {
-        "name": "silk",
-        "description": "Folds of satin in your theme's accent that shift for a moment, then rest"
-      }
-    },
-    "v-neonshift/pixel-metropolis": {
-      "name": "pixel metropolis",
-      "description": "Kota piksel orisinal dengan jembatan, jendela menyala, dan mobil mungil. Waktu setempat mengubah cahayanya. Pasangkan dengan City Weather untuk peta daerahmu.",
-      "source": {
-        "name": "Pixel Metropolis",
-        "description": "An original pixel city with bridges, glowing windows and tiny cars. Local time shifts the light. Pair with City Weather for a local map."
       }
     }
   }

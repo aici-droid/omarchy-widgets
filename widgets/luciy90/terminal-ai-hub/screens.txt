@@ -1,3 +1,0 @@
-wait = 0
-screen = true; historyTab = false; progress = 0
-historyTab = true; progress = 1
